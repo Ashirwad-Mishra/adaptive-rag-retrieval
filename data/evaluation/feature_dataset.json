@@ -1,0 +1,1194 @@
+[
+    {
+        "id": "train_001",
+        "split": "train",
+        "question": "What is Retrieval-Augmented Generation?",
+        "category": "definition",
+        "features": {
+            "query_length": 4,
+            "unique_terms": 4,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.6151021122932434,
+            "dense_second_score": -0.6274893283843994,
+            "dense_score_gap": 0.012387216091156006,
+            "dense_score_mean": -0.6339059233665466,
+            "dense_score_std": 0.012011065047225255,
+            "bm25_top_score": 6.205448916224168,
+            "bm25_second_score": 6.125571000334558,
+            "bm25_score_gap": 0.07987791588961013,
+            "bm25_score_mean": 5.715516260502639,
+            "bm25_score_std": 0.476521234770906,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.25,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense"
+        ]
+    },
+    {
+        "id": "train_002",
+        "split": "train",
+        "question": "Why do large language models need external knowledge in RAG systems?",
+        "category": "motivation",
+        "features": {
+            "query_length": 11,
+            "unique_terms": 11,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 1,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6137759685516357,
+            "dense_second_score": -0.7153502702713013,
+            "dense_score_gap": 0.10157430171966553,
+            "dense_score_mean": -0.7407861590385437,
+            "dense_score_std": 0.07029900038050774,
+            "bm25_top_score": 12.27377548814779,
+            "bm25_second_score": 12.032178315939488,
+            "bm25_score_gap": 0.24159717220830146,
+            "bm25_score_mean": 11.12694827770528,
+            "bm25_score_std": 0.843069075810663,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_003",
+        "split": "train",
+        "question": "Which phases make up the RAG workflow in the text-generation survey?",
+        "category": "workflow",
+        "features": {
+            "query_length": 11,
+            "unique_terms": 10,
+            "unique_ratio": 0.9090909090909091,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.5888315439224243,
+            "dense_second_score": -0.7585277557373047,
+            "dense_score_gap": 0.16969621181488037,
+            "dense_score_mean": -0.7621247053146363,
+            "dense_score_std": 0.09182196614801345,
+            "bm25_top_score": 21.266886420072193,
+            "bm25_second_score": 18.917198711118747,
+            "bm25_score_gap": 2.3496877089534465,
+            "bm25_score_mean": 18.362605717221705,
+            "bm25_score_std": 1.8276119426492403,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.5,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_004",
+        "split": "train",
+        "question": "What is the purpose of post-retrieval re-ranking in RAG?",
+        "category": "reranking",
+        "features": {
+            "query_length": 9,
+            "unique_terms": 9,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.4833710491657257,
+            "dense_second_score": -0.5589848756790161,
+            "dense_score_gap": 0.0756138265132904,
+            "dense_score_mean": -0.566179221868515,
+            "dense_score_std": 0.044466056499002274,
+            "bm25_top_score": 19.22999405552003,
+            "bm25_second_score": 17.22707826768686,
+            "bm25_score_gap": 2.002915787833171,
+            "bm25_score_mean": 16.57414770696857,
+            "bm25_score_std": 1.707651594569249,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.25
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_005",
+        "split": "train",
+        "question": "Which survey includes an adaptive retrieval algorithm with maximum iterations N?",
+        "category": "adaptive",
+        "features": {
+            "query_length": 11,
+            "unique_terms": 11,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.53679358959198,
+            "dense_second_score": -0.6047450304031372,
+            "dense_score_gap": 0.06795144081115723,
+            "dense_score_mean": -0.6257248520851135,
+            "dense_score_std": 0.050082340033305056,
+            "bm25_top_score": 21.214568240486393,
+            "bm25_second_score": 18.990626524840323,
+            "bm25_score_gap": 2.2239417156460703,
+            "bm25_score_mean": 17.735481408491797,
+            "bm25_score_std": 3.027283765957376,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_006",
+        "split": "train",
+        "question": "Which page compares RAG evaluation frameworks such as RAGAS, ARES, KILT, RECALL, and RGB?",
+        "category": "evaluation",
+        "features": {
+            "query_length": 14,
+            "unique_terms": 14,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.7659462690353394,
+            "dense_second_score": -0.8034430146217346,
+            "dense_score_gap": 0.037496745586395264,
+            "dense_score_mean": -0.8261663913726807,
+            "dense_score_std": 0.036903987809517126,
+            "bm25_top_score": 35.483122195487844,
+            "bm25_second_score": 26.377426304604608,
+            "bm25_score_gap": 9.105695890883236,
+            "bm25_score_mean": 22.749686107555128,
+            "bm25_score_std": 7.437159504812182,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_007",
+        "split": "train",
+        "question": "What is GraphRAG?",
+        "category": "definition",
+        "features": {
+            "query_length": 3,
+            "unique_terms": 3,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.5642997026443481,
+            "dense_second_score": -0.6085457801818848,
+            "dense_score_gap": 0.04424607753753662,
+            "dense_score_mean": -0.6455724239349365,
+            "dense_score_std": 0.05277444363208897,
+            "bm25_top_score": 6.205448916224168,
+            "bm25_second_score": 6.125571000334558,
+            "bm25_score_gap": 0.07987791588961013,
+            "bm25_score_mean": 5.790402060836271,
+            "bm25_score_std": 0.3602212866906115,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 0.5,
+            "bm25_mrr": 0.2,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_008",
+        "split": "train",
+        "question": "How does GraphRAG differ from standard textual RAG in the survey figure?",
+        "category": "comparison",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 12,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 1,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6543642282485962,
+            "dense_second_score": -0.6918700933456421,
+            "dense_score_gap": 0.0375058650970459,
+            "dense_score_mean": -0.761529517173767,
+            "dense_score_std": 0.0782067062088408,
+            "bm25_top_score": 18.754429662305853,
+            "bm25_second_score": 17.246203563642798,
+            "bm25_score_gap": 1.5082260986630551,
+            "bm25_score_mean": 16.593039374396096,
+            "bm25_score_std": 1.4386430822037344,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_009",
+        "split": "train",
+        "question": "What kinds of graph data are used in GraphRAG according to the G-Indexing section?",
+        "category": "graph-data",
+        "features": {
+            "query_length": 14,
+            "unique_terms": 14,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.33515045046806335,
+            "dense_second_score": -0.5196569561958313,
+            "dense_score_gap": 0.18450650572776794,
+            "dense_score_mean": -0.5104882419109344,
+            "dense_score_std": 0.09576266184506155,
+            "bm25_top_score": 23.380729461037568,
+            "bm25_second_score": 22.529445548645764,
+            "bm25_score_gap": 0.8512839123918035,
+            "bm25_score_mean": 22.355314406316726,
+            "bm25_score_std": 0.5688994723011368,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 0.2,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense"
+        ]
+    },
+    {
+        "id": "train_010",
+        "split": "train",
+        "question": "How are language models used as retrievers in GraphRAG?",
+        "category": "retrieval",
+        "features": {
+            "query_length": 9,
+            "unique_terms": 9,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 1,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6477037072181702,
+            "dense_second_score": -0.7099729776382446,
+            "dense_score_gap": 0.06226927042007446,
+            "dense_score_mean": -0.7084716796875,
+            "dense_score_std": 0.0322028469416741,
+            "bm25_top_score": 13.28402782436692,
+            "bm25_second_score": 12.332427738096865,
+            "bm25_score_gap": 0.9516000862700551,
+            "bm25_score_mean": 12.100902541084618,
+            "bm25_score_std": 0.7959126812377487,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 0.2,
+            "bm25_mrr": 0.25,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "hybrid",
+        "acceptable_retrievers": [
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_011",
+        "split": "train",
+        "question": "What is query decomposition in GraphRAG?",
+        "category": "query-processing",
+        "features": {
+            "query_length": 6,
+            "unique_terms": 6,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.57865309715271,
+            "dense_second_score": -0.7644191980361938,
+            "dense_score_gap": 0.1857661008834839,
+            "dense_score_mean": -0.7445563197135925,
+            "dense_score_std": 0.08393090642452818,
+            "bm25_top_score": 13.579575314743636,
+            "bm25_second_score": 13.55076976936395,
+            "bm25_score_gap": 0.028805545379686492,
+            "bm25_score_mean": 11.989518116674262,
+            "bm25_score_std": 1.5976596700342822,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.5,
+            "hybrid_mrr": 0.25
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_012",
+        "split": "train",
+        "question": "Which GraphRAG page lists tasks, benchmarks, methods, and metrics such as WebQSP and Hit@1?",
+        "category": "benchmarks",
+        "features": {
+            "query_length": 15,
+            "unique_terms": 14,
+            "unique_ratio": 0.9333333333333333,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6625559329986572,
+            "dense_second_score": -0.684608519077301,
+            "dense_score_gap": 0.0220525860786438,
+            "dense_score_mean": -0.707794189453125,
+            "dense_score_std": 0.03050656885339935,
+            "bm25_top_score": 26.39137400686606,
+            "bm25_second_score": 25.51445939347327,
+            "bm25_score_gap": 0.8769146133927883,
+            "bm25_score_mean": 22.43394401668192,
+            "bm25_score_std": 3.00331095829199,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_013",
+        "split": "train",
+        "question": "Why are RAG models important for healthcare applications?",
+        "category": "healthcare",
+        "features": {
+            "query_length": 8,
+            "unique_terms": 8,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 1,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.5534234642982483,
+            "dense_second_score": -0.5745307207107544,
+            "dense_score_gap": 0.021107256412506104,
+            "dense_score_mean": -0.625331175327301,
+            "dense_score_std": 0.0601517662912393,
+            "bm25_top_score": 14.784048078077916,
+            "bm25_second_score": 11.44956791282471,
+            "bm25_score_gap": 3.334480165253206,
+            "bm25_score_mean": 11.621599943113058,
+            "bm25_score_std": 1.624023285930009,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.5,
+            "bm25_mrr": 0.25,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_014",
+        "split": "train",
+        "question": "What limitations of traditional LLMs are highlighted for healthcare settings?",
+        "category": "healthcare",
+        "features": {
+            "query_length": 10,
+            "unique_terms": 10,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.7896199226379395,
+            "dense_second_score": -0.9701862931251526,
+            "dense_score_gap": 0.18056637048721313,
+            "dense_score_mean": -0.9751189112663269,
+            "dense_score_std": 0.09648392462005934,
+            "bm25_top_score": 15.806962765869898,
+            "bm25_second_score": 15.604714742775123,
+            "bm25_score_gap": 0.20224802309477496,
+            "bm25_score_mean": 15.112233423258772,
+            "bm25_score_std": 0.6925681581601814,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_015",
+        "split": "train",
+        "question": "What are examples of patient-facing healthcare uses of RAG?",
+        "category": "healthcare",
+        "features": {
+            "query_length": 9,
+            "unique_terms": 8,
+            "unique_ratio": 0.8888888888888888,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.6743268370628357,
+            "dense_second_score": -0.7308526635169983,
+            "dense_score_gap": 0.0565258264541626,
+            "dense_score_mean": -0.7677995681762695,
+            "dense_score_std": 0.056251375837010766,
+            "bm25_top_score": 15.921698071682739,
+            "bm25_second_score": 12.927451897256688,
+            "bm25_score_gap": 2.994246174426051,
+            "bm25_score_mean": 13.118010036290446,
+            "bm25_score_std": 1.4267700172427669,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_016",
+        "split": "train",
+        "question": "What does the Memory module do in modular healthcare RAG systems?",
+        "category": "modular-rag",
+        "features": {
+            "query_length": 11,
+            "unique_terms": 11,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -0.8642051815986633,
+            "dense_second_score": -0.9067260026931763,
+            "dense_score_gap": 0.04252082109451294,
+            "dense_score_mean": -0.9190446376800537,
+            "dense_score_std": 0.03119140577998079,
+            "bm25_top_score": 18.033375856464712,
+            "bm25_second_score": 16.877236846665774,
+            "bm25_score_gap": 1.1561390097989381,
+            "bm25_score_mean": 16.173275492083892,
+            "bm25_score_std": 1.1351930038755869,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.2,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.25
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "train_017",
+        "split": "train",
+        "question": "Why do companies need better information retrieval according to the RAG catchword article?",
+        "category": "enterprise",
+        "features": {
+            "query_length": 13,
+            "unique_terms": 13,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 1,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.7213375568389893,
+            "dense_second_score": -0.7939055562019348,
+            "dense_score_gap": 0.07256799936294556,
+            "dense_score_mean": -0.785595977306366,
+            "dense_score_std": 0.032709907502749436,
+            "bm25_top_score": 22.000491513713886,
+            "bm25_second_score": 13.916346298623091,
+            "bm25_score_gap": 8.084145215090794,
+            "bm25_score_mean": 15.365351966848479,
+            "bm25_score_std": 3.3227248587752967,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "train_018",
+        "split": "train",
+        "question": "What is grounding as an advantage of RAG?",
+        "category": "grounding",
+        "features": {
+            "query_length": 8,
+            "unique_terms": 8,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 1,
+            "contains_definition": 1,
+            "dense_top_score": -0.8854162096977234,
+            "dense_second_score": -0.9696986675262451,
+            "dense_score_gap": 0.08428245782852173,
+            "dense_score_mean": -1.0420560956001281,
+            "dense_score_std": 0.11243925522641718,
+            "bm25_top_score": 17.528758174326452,
+            "bm25_second_score": 14.504085316742316,
+            "bm25_score_gap": 3.024672857584136,
+            "bm25_score_mean": 13.450340840194112,
+            "bm25_score_std": 2.3169162355609187,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 0.2,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense"
+        ]
+    },
+    {
+        "id": "test_001",
+        "split": "test",
+        "question": "Which document explains that GraphRAG can retrieve explicit entity and relationship representations?",
+        "category": "comparison",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 12,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.5452472567558289,
+            "dense_second_score": -0.6460831761360168,
+            "dense_score_gap": 0.10083591938018799,
+            "dense_score_mean": -0.6311051607131958,
+            "dense_score_std": 0.043139648113058995,
+            "bm25_top_score": 22.555183941936328,
+            "bm25_second_score": 15.882746118334047,
+            "bm25_score_gap": 6.67243782360228,
+            "bm25_score_mean": 16.279566555138864,
+            "bm25_score_std": 3.1996855406555627,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.25,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "test_002",
+        "split": "test",
+        "question": "In which RAG workflow phase are retrieved documents filtered or re-ranked before generation?",
+        "category": "adaptive",
+        "features": {
+            "query_length": 13,
+            "unique_terms": 13,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.7691100239753723,
+            "dense_second_score": -0.7837476134300232,
+            "dense_score_gap": 0.014637589454650879,
+            "dense_score_mean": -0.810576069355011,
+            "dense_score_std": 0.03138993955532294,
+            "bm25_top_score": 17.226598508376377,
+            "bm25_second_score": 17.170666407356368,
+            "bm25_score_gap": 0.05593210102000867,
+            "bm25_score_mean": 15.946532305075314,
+            "bm25_score_std": 1.0241540459149079,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "hybrid",
+        "acceptable_retrievers": [
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_003",
+        "split": "test",
+        "question": "What page describes an adaptive adjustment function in an iterative RAG algorithm?",
+        "category": "adaptive",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 11,
+            "unique_ratio": 0.9166666666666666,
+            "question_mark": 1,
+            "contains_what": 1,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 1,
+            "dense_top_score": -1.0330592393875122,
+            "dense_second_score": -1.0657129287719727,
+            "dense_score_gap": 0.03265368938446045,
+            "dense_score_mean": -1.0657519578933716,
+            "dense_score_std": 0.017792650401061393,
+            "bm25_top_score": 27.15890222136212,
+            "bm25_second_score": 17.90414265794672,
+            "bm25_score_gap": 9.254759563415398,
+            "bm25_score_mean": 17.68202098153925,
+            "bm25_score_std": 4.94053646135733,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.3333333333333333
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "test_004",
+        "split": "test",
+        "question": "Where are context relevance, answer relevance, faithfulness, and robustness evaluation metrics discussed?",
+        "category": "evaluation",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 11,
+            "unique_ratio": 0.9166666666666666,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.8673278093338013,
+            "dense_second_score": -0.8765406608581543,
+            "dense_score_gap": 0.009212851524353027,
+            "dense_score_mean": -0.8840148448944092,
+            "dense_score_std": 0.012880546035383737,
+            "bm25_top_score": 35.66957064349979,
+            "bm25_second_score": 23.076047293481917,
+            "bm25_score_gap": 12.593523350017872,
+            "bm25_score_mean": 23.77140997565902,
+            "bm25_score_std": 6.068314770173294,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_005",
+        "split": "test",
+        "question": "Which GraphRAG section distinguishes open knowledge graphs from self-constructed graph data?",
+        "category": "graph-data",
+        "features": {
+            "query_length": 11,
+            "unique_terms": 11,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.5665634274482727,
+            "dense_second_score": -0.5922250151634216,
+            "dense_score_gap": 0.025661587715148926,
+            "dense_score_mean": -0.6913287520408631,
+            "dense_score_std": 0.09208767579726262,
+            "bm25_top_score": 20.451737269907603,
+            "bm25_second_score": 18.54202339936427,
+            "bm25_score_gap": 1.9097138705433352,
+            "bm25_score_mean": 18.485478900783097,
+            "bm25_score_std": 1.0441949997416926,
+            "overlap_count": 0,
+            "overlap_ratio": 0.0
+        },
+        "performance": {
+            "dense_mrr": 0.3333333333333333,
+            "bm25_mrr": 0.0,
+            "hybrid_mrr": 0.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense"
+        ]
+    },
+    {
+        "id": "test_006",
+        "split": "test",
+        "question": "How does query decomposition reduce complex GraphRAG queries?",
+        "category": "query-processing",
+        "features": {
+            "query_length": 8,
+            "unique_terms": 8,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 1,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.542730987071991,
+            "dense_second_score": -0.689221978187561,
+            "dense_score_gap": 0.14649099111557007,
+            "dense_score_mean": -0.7056559085845947,
+            "dense_score_std": 0.0919786609656688,
+            "bm25_top_score": 17.229252349236845,
+            "bm25_second_score": 14.08133113715831,
+            "bm25_score_gap": 3.1479212120785345,
+            "bm25_score_mean": 13.9518834813255,
+            "bm25_score_std": 1.7282101861974979,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.0,
+            "bm25_mrr": 0.5,
+            "hybrid_mrr": 0.25
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "test_007",
+        "split": "test",
+        "question": "Which healthcare RAG survey page discusses static medical knowledge and hallucination risk?",
+        "category": "healthcare",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 12,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.8712114095687866,
+            "dense_second_score": -0.8890773057937622,
+            "dense_score_gap": 0.017865896224975586,
+            "dense_score_mean": -0.9123231410980225,
+            "dense_score_std": 0.02928865729312359,
+            "bm25_top_score": 21.719018074546476,
+            "bm25_second_score": 14.616417764328807,
+            "bm25_score_gap": 7.102600310217669,
+            "bm25_score_mean": 15.625792699836207,
+            "bm25_score_std": 3.078933925727279,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 0.3333333333333333,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_008",
+        "split": "test",
+        "question": "Which medical RAG systems can create patient education, consent, medication, and symptom-checker content?",
+        "category": "healthcare",
+        "features": {
+            "query_length": 13,
+            "unique_terms": 13,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.5828338265419006,
+            "dense_second_score": -0.6926941871643066,
+            "dense_score_gap": 0.109860360622406,
+            "dense_score_mean": -0.6804565191268921,
+            "dense_score_std": 0.050149658969672085,
+            "bm25_top_score": 30.498089734403678,
+            "bm25_second_score": 16.654367022703465,
+            "bm25_score_gap": 13.843722711700213,
+            "bm25_score_mean": 18.968195480695922,
+            "bm25_score_std": 5.7848005631978685,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 0.2,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 0.5
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25"
+        ]
+    },
+    {
+        "id": "test_009",
+        "split": "test",
+        "question": "Which page says modular RAG combines dense and sparse retrieval with knowledge graph integration?",
+        "category": "modular-rag",
+        "features": {
+            "query_length": 14,
+            "unique_terms": 14,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6793113946914673,
+            "dense_second_score": -0.7097734212875366,
+            "dense_score_gap": 0.030462026596069336,
+            "dense_score_mean": -0.7168239116668701,
+            "dense_score_std": 0.02472162122498343,
+            "bm25_top_score": 22.76787102029346,
+            "bm25_second_score": 14.462469935993507,
+            "bm25_score_gap": 8.305401084299952,
+            "bm25_score_mean": 15.284729708727033,
+            "bm25_score_std": 3.7836028831467785,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_010",
+        "split": "test",
+        "question": "Which RAG article mentions dissatisfaction with enterprise search systems?",
+        "category": "enterprise",
+        "features": {
+            "query_length": 9,
+            "unique_terms": 9,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.7976380586624146,
+            "dense_second_score": -1.0497956275939941,
+            "dense_score_gap": 0.2521575689315796,
+            "dense_score_mean": -1.0124518394470214,
+            "dense_score_std": 0.1080923920897372,
+            "bm25_top_score": 12.95125515245465,
+            "bm25_second_score": 9.971843709154971,
+            "bm25_score_gap": 2.9794114432996786,
+            "bm25_score_mean": 9.668177333980212,
+            "bm25_score_std": 1.770515275411253,
+            "overlap_count": 1,
+            "overlap_ratio": 0.1111111111111111
+        },
+        "performance": {
+            "dense_mrr": 0.3333333333333333,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "bm25",
+        "acceptable_retrievers": [
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_011",
+        "split": "test",
+        "question": "How does RAG reduce hallucinations while providing references to stored contextual data?",
+        "category": "grounding",
+        "features": {
+            "query_length": 12,
+            "unique_terms": 12,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 1,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.6910990476608276,
+            "dense_second_score": -0.7045820951461792,
+            "dense_score_gap": 0.013483047485351562,
+            "dense_score_mean": -0.7805607795715332,
+            "dense_score_std": 0.07171346461807433,
+            "bm25_top_score": 22.62971555919757,
+            "bm25_second_score": 22.34661433805068,
+            "bm25_score_gap": 0.2831012211468895,
+            "bm25_score_mean": 20.430575230577166,
+            "bm25_score_std": 2.9904984791471727,
+            "overlap_count": 3,
+            "overlap_ratio": 0.42857142857142855
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    },
+    {
+        "id": "test_012",
+        "split": "test",
+        "question": "Where does the GraphRAG survey list QA benchmarks including WebQSP, CWQ, and GrailQA?",
+        "category": "benchmarks",
+        "features": {
+            "query_length": 13,
+            "unique_terms": 13,
+            "unique_ratio": 1.0,
+            "question_mark": 1,
+            "contains_what": 0,
+            "contains_why": 0,
+            "contains_how": 0,
+            "contains_compare": 0,
+            "contains_advantage": 0,
+            "contains_definition": 0,
+            "dense_top_score": -0.7830457091331482,
+            "dense_second_score": -0.8547549843788147,
+            "dense_score_gap": 0.0717092752456665,
+            "dense_score_mean": -0.899173104763031,
+            "dense_score_std": 0.06954458455403678,
+            "bm25_top_score": 29.065574290526985,
+            "bm25_second_score": 17.182321515190775,
+            "bm25_score_gap": 11.88325277533621,
+            "bm25_score_mean": 18.973429431549853,
+            "bm25_score_std": 5.0618987187314435,
+            "overlap_count": 2,
+            "overlap_ratio": 0.25
+        },
+        "performance": {
+            "dense_mrr": 1.0,
+            "bm25_mrr": 1.0,
+            "hybrid_mrr": 1.0
+        },
+        "best_retriever": "dense",
+        "acceptable_retrievers": [
+            "dense",
+            "bm25",
+            "hybrid"
+        ]
+    }
+]

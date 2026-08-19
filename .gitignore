@@ -1,0 +1,79 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE / Editor
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Chroma / Vector Database
+# ==============================
+
+data/chroma/
+*.sqlite3
+*.sqlite
+chroma.sqlite3
+
+# ==============================
+# Temporary / Cache
+# ==============================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+
+# ==============================
+# Local experiment artifacts
+# ==============================
+
+*.tmp
+*.temp
+
+# ==============================
+# Secrets / credentials
+# ==============================
+
+*.pem
+*.key
+credentials.json
+token.json
+data/documents/*.pdf

@@ -1,0 +1,102 @@
+[
+    {
+        "id": "q01",
+        "question": "What is Retrieval-Augmented Generation (RAG)?",
+        "relevant_pages": [1]
+    },
+    {
+        "id": "q02",
+        "question": "Why is external knowledge important for large language models?",
+        "relevant_pages": [1]
+    },
+    {
+        "id": "q03",
+        "question": "What is GraphRAG?",
+        "relevant_pages": [1, 2]
+    },
+    {
+        "id": "q04",
+        "question": "What are the three main stages of the GraphRAG process?",
+        "relevant_pages": [2]
+    },
+    {
+        "id": "q05",
+        "question": "What is Graph-Based Indexing (G-Indexing)?",
+        "relevant_pages": [2, 3]
+    },
+    {
+        "id": "q06",
+        "question": "What is Graph-Guided Retrieval (G-Retrieval)?",
+        "relevant_pages": [2, 3]
+    },
+    {
+        "id": "q07",
+        "question": "What is Graph-Enhanced Generation (G-Generation)?",
+        "relevant_pages": [2, 3]
+    },
+    {
+        "id": "q08",
+        "question": "What advantages does retrieving subgraphs provide in GraphRAG?",
+        "relevant_pages": [18]
+    },
+    {
+        "id": "q09",
+        "question": "What are the different retrieval granularities used in GraphRAG?",
+        "relevant_pages": [17, 18, 19]
+    },
+    {
+        "id": "q10",
+        "question": "Why can graph structures improve retrieval compared with traditional RAG?",
+        "relevant_pages": [1, 2, 18]
+    },
+    {
+        "id": "q11",
+        "question": "What is entity retrieval in GraphRAG?",
+        "relevant_pages": [17]
+    },
+    {
+        "id": "q12",
+        "question": "What is path retrieval in GraphRAG?",
+        "relevant_pages": [18]
+    },
+    {
+        "id": "q13",
+        "question": "What are the downstream tasks discussed for GraphRAG?",
+        "relevant_pages": [30, 31]
+    },
+    {
+        "id": "q14",
+        "question": "What application domains use GraphRAG?",
+        "relevant_pages": [31, 32]
+    },
+    {
+        "id": "q15",
+        "question": "What are some industrial GraphRAG systems?",
+        "relevant_pages": [35, 36]
+    },
+    {
+        "id": "q16",
+        "question": "What is Nano-GraphRAG?",
+        "relevant_pages": [35]
+    },
+    {
+        "id": "q17",
+        "question": "What are the benefits of multi-modality information integration for GraphRAG?",
+        "relevant_pages": [35]
+    },
+    {
+        "id": "q18",
+        "question": "What challenges does GraphRAG face?",
+        "relevant_pages": [36, 37]
+    },
+    {
+        "id": "q19",
+        "question": "What future research directions are discussed for GraphRAG?",
+        "relevant_pages": [35, 36, 37]
+    },
+    {
+        "id": "q20",
+        "question": "How does GraphRAG help with complex question answering?",
+        "relevant_pages": [18, 30]
+    }
+]

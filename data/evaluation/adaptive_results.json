@@ -1,0 +1,2813 @@
+{
+    "corpus": {
+        "collection_name": "adaptive_rag_experiment",
+        "persist_directory": "data/chroma",
+        "pdf_count": 5,
+        "page_count": 179,
+        "chunk_count": 1187,
+        "indexed_vector_count": 1187,
+        "chunks_per_document": {
+            "3777378.pdf": 355,
+            "3805774.pdf": 256,
+            "s00521-025-11666-9.pdf": 487,
+            "s12599-025-00945-3.pdf": 89
+        }
+    },
+    "question_file": "data\\evaluation\\adaptive_questions.json",
+    "train_question_count": 18,
+    "test_question_count": 12,
+    "feature_names": [
+        "query_length",
+        "unique_terms",
+        "unique_ratio",
+        "question_mark",
+        "contains_what",
+        "contains_why",
+        "contains_how",
+        "contains_compare",
+        "contains_advantage",
+        "contains_definition",
+        "dense_top_score",
+        "dense_second_score",
+        "dense_score_gap",
+        "dense_score_mean",
+        "dense_score_std",
+        "bm25_top_score",
+        "bm25_second_score",
+        "bm25_score_gap",
+        "bm25_score_mean",
+        "bm25_score_std",
+        "overlap_count",
+        "overlap_ratio"
+    ],
+    "router": {
+        "type": "DecisionTreeRouter",
+        "description": "|--- bm25_score_mean <= 15.77\n|   |--- bm25_score_gap <= 0.05\n|   |   |--- class: bm25\n|   |--- bm25_score_gap >  0.05\n|   |   |--- contains_how <= 0.50\n|   |   |   |--- class: dense\n|   |   |--- contains_how >  0.50\n|   |   |   |--- class: hybrid\n|--- bm25_score_mean >  15.77\n|   |--- dense_score_std <= 0.06\n|   |   |--- class: bm25\n|   |--- dense_score_std >  0.06\n|   |   |--- unique_ratio <= 0.95\n|   |   |   |--- class: bm25\n|   |   |--- unique_ratio >  0.95\n|   |   |   |--- class: dense\n"
+    },
+    "summary": {
+        "baselines": {
+            "dense": {
+                "recall@1": 0.25,
+                "recall@5": 0.6667,
+                "mrr": 0.3708,
+                "latency_ms": 9.45
+            },
+            "bm25": {
+                "recall@1": 0.75,
+                "recall@5": 0.8333,
+                "mrr": 0.7917,
+                "latency_ms": 3.09
+            },
+            "hybrid": {
+                "recall@1": 0.5833,
+                "recall@5": 0.9167,
+                "mrr": 0.7153,
+                "latency_ms": 12.86
+            }
+        },
+        "adaptive": {
+            "recall@1": 0.5833,
+            "recall@5": 0.9167,
+            "mrr": 0.6875,
+            "latency_ms": 13.43,
+            "routing_accuracy": 0.6667
+        }
+    },
+    "routing_distribution": {
+        "bm25": 5,
+        "dense": 6,
+        "hybrid": 1
+    },
+    "routing_distribution_by_category": {
+        "comparison": {
+            "bm25": 1
+        },
+        "adaptive": {
+            "bm25": 2
+        },
+        "evaluation": {
+            "bm25": 1
+        },
+        "graph-data": {
+            "dense": 1
+        },
+        "query-processing": {
+            "hybrid": 1
+        },
+        "healthcare": {
+            "dense": 1,
+            "bm25": 1
+        },
+        "modular-rag": {
+            "dense": 1
+        },
+        "enterprise": {
+            "dense": 1
+        },
+        "grounding": {
+            "dense": 1
+        },
+        "benchmarks": {
+            "dense": 1
+        }
+    },
+    "failure_cases": [
+        {
+            "id": "test_002",
+            "question": "In which RAG workflow phase are retrieved documents filtered or re-ranked before generation?",
+            "category": "adaptive",
+            "selected": "bm25",
+            "acceptable": [
+                "hybrid"
+            ],
+            "selected_mrr": 0.0,
+            "best_mrr": 1.0
+        },
+        {
+            "id": "test_006",
+            "question": "How does query decomposition reduce complex GraphRAG queries?",
+            "category": "query-processing",
+            "selected": "hybrid",
+            "acceptable": [
+                "bm25"
+            ],
+            "selected_mrr": 0.25,
+            "best_mrr": 0.5
+        },
+        {
+            "id": "test_007",
+            "question": "Which healthcare RAG survey page discusses static medical knowledge and hallucination risk?",
+            "category": "healthcare",
+            "selected": "dense",
+            "acceptable": [
+                "bm25",
+                "hybrid"
+            ],
+            "selected_mrr": 0.3333333333333333,
+            "best_mrr": 1.0
+        },
+        {
+            "id": "test_010",
+            "question": "Which RAG article mentions dissatisfaction with enterprise search systems?",
+            "category": "enterprise",
+            "selected": "dense",
+            "acceptable": [
+                "bm25",
+                "hybrid"
+            ],
+            "selected_mrr": 0.3333333333333333,
+            "best_mrr": 1.0
+        }
+    ],
+    "test_results": [
+        {
+            "id": "test_001",
+            "split": "test",
+            "question": "Which document explains that GraphRAG can retrieve explicit entity and relationship representations?",
+            "category": "comparison",
+            "relevance": {
+                "documents": [
+                    "3777378.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3777378.pdf",
+                        "page": 3
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 12,
+                "unique_terms": 12,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.5452472567558289,
+                "dense_second_score": -0.6460831761360168,
+                "dense_score_gap": 0.10083591938018799,
+                "dense_score_mean": -0.6311051607131958,
+                "dense_score_std": 0.043139648113058995,
+                "bm25_top_score": 22.555183941936328,
+                "bm25_second_score": 15.882746118334047,
+                "bm25_score_gap": 6.67243782360228,
+                "bm25_score_mean": 16.279566555138864,
+                "bm25_score_std": 3.1996855406555627,
+                "overlap_count": 1,
+                "overlap_ratio": 0.1111111111111111
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.25,
+                "latency_ms": 9.06,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 7,
+                        "chunk_id": "3777378.pdf:p7:c34",
+                        "score": 0.5452472567558289
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 19,
+                        "chunk_id": "3777378.pdf:p19:c111",
+                        "score": 0.6460831761360168
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 6,
+                        "chunk_id": "3777378.pdf:p6:c32",
+                        "score": 0.6508106589317322
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c14",
+                        "score": 0.654293417930603
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c22",
+                        "score": 0.6590912938117981
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.11,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c13",
+                        "score": 22.555183941936328
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c211",
+                        "score": 15.882746118334047
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 19,
+                        "chunk_id": "3777378.pdf:p19:c111",
+                        "score": 14.549587760675337
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c212",
+                        "score": 14.363152853482806
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 35,
+                        "chunk_id": "s00521-025-11666-9.pdf:p35:c813",
+                        "score": 14.047162101265808
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.5,
+                "latency_ms": 13.72,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 19,
+                        "chunk_id": "3777378.pdf:p19:c111",
+                        "score": 0.03200204813108039
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c13",
+                        "score": 0.031544957774465976
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 6,
+                        "chunk_id": "3777378.pdf:p6:c32",
+                        "score": 0.03057889822595705
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 7,
+                        "chunk_id": "3777378.pdf:p7:c34",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c211",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "bm25",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c13",
+                        "score": 22.555183941936328
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c211",
+                        "score": 15.882746118334047
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 19,
+                        "chunk_id": "3777378.pdf:p19:c111",
+                        "score": 14.549587760675337
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c212",
+                        "score": 14.363152853482806
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 35,
+                        "chunk_id": "s00521-025-11666-9.pdf:p35:c813",
+                        "score": 14.047162101265808
+                    }
+                ],
+                "latency_ms": 12.17
+            }
+        },
+        {
+            "id": "test_002",
+            "split": "test",
+            "question": "In which RAG workflow phase are retrieved documents filtered or re-ranked before generation?",
+            "category": "adaptive",
+            "relevance": {
+                "documents": [
+                    "3805774.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3805774.pdf",
+                        "page": 6
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 13,
+                "unique_terms": 13,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.7691100239753723,
+                "dense_second_score": -0.7837476134300232,
+                "dense_score_gap": 0.014637589454650879,
+                "dense_score_mean": -0.810576069355011,
+                "dense_score_std": 0.03138993955532294,
+                "bm25_top_score": 17.226598508376377,
+                "bm25_second_score": 17.170666407356368,
+                "bm25_score_gap": 0.05593210102000867,
+                "bm25_score_mean": 15.946532305075314,
+                "bm25_score_std": 1.0241540459149079,
+                "overlap_count": 0,
+                "overlap_ratio": 0.0
+            },
+            "oracle_label": "hybrid",
+            "acceptable_labels": [
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 9.78,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 8,
+                        "chunk_id": "s12599-025-00945-3.pdf:p8:c1155",
+                        "score": 0.7691100239753723
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 3,
+                        "chunk_id": "3805774.pdf:p3:c370",
+                        "score": 0.7837476134300232
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 27,
+                        "chunk_id": "3805774.pdf:p27:c510",
+                        "score": 0.8126649856567383
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 21,
+                        "chunk_id": "3805774.pdf:p21:c476",
+                        "score": 0.831606388092041
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 17,
+                        "chunk_id": "3805774.pdf:p17:c448",
+                        "score": 0.8557513356208801
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 3.15,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 17.226598508376377
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 15,
+                        "chunk_id": "3805774.pdf:p15:c435",
+                        "score": 17.170666407356368
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 27,
+                        "chunk_id": "3805774.pdf:p27:c514",
+                        "score": 15.215651851179711
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 8,
+                        "chunk_id": "s00521-025-11666-9.pdf:p8:c647",
+                        "score": 15.08067955995111
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 16,
+                        "chunk_id": "3805774.pdf:p16:c440",
+                        "score": 15.039065198513002
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 12.78,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 6,
+                        "chunk_id": "3805774.pdf:p6:c384",
+                        "score": 0.029857397504456328
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 8,
+                        "chunk_id": "s12599-025-00945-3.pdf:p8:c1155",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 3,
+                        "chunk_id": "3805774.pdf:p3:c370",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 15,
+                        "chunk_id": "3805774.pdf:p15:c435",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "bm25",
+                "routing_correct": 0,
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 17.226598508376377
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 15,
+                        "chunk_id": "3805774.pdf:p15:c435",
+                        "score": 17.170666407356368
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 27,
+                        "chunk_id": "3805774.pdf:p27:c514",
+                        "score": 15.215651851179711
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 8,
+                        "chunk_id": "s00521-025-11666-9.pdf:p8:c647",
+                        "score": 15.08067955995111
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 16,
+                        "chunk_id": "3805774.pdf:p16:c440",
+                        "score": 15.039065198513002
+                    }
+                ],
+                "latency_ms": 12.93
+            }
+        },
+        {
+            "id": "test_003",
+            "split": "test",
+            "question": "What page describes an adaptive adjustment function in an iterative RAG algorithm?",
+            "category": "adaptive",
+            "relevance": {
+                "documents": [
+                    "3805774.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3805774.pdf",
+                        "page": 16
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 12,
+                "unique_terms": 11,
+                "unique_ratio": 0.9166666666666666,
+                "question_mark": 1,
+                "contains_what": 1,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 1,
+                "dense_top_score": -1.0330592393875122,
+                "dense_second_score": -1.0657129287719727,
+                "dense_score_gap": 0.03265368938446045,
+                "dense_score_mean": -1.0657519578933716,
+                "dense_score_std": 0.017792650401061393,
+                "bm25_top_score": 27.15890222136212,
+                "bm25_second_score": 17.90414265794672,
+                "bm25_score_gap": 9.254759563415398,
+                "bm25_score_mean": 17.68202098153925,
+                "bm25_score_std": 4.94053646135733,
+                "overlap_count": 0,
+                "overlap_ratio": 0.0
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 9.97,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 11,
+                        "chunk_id": "3805774.pdf:p11:c418",
+                        "score": 1.0330592393875122
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 3,
+                        "chunk_id": "3805774.pdf:p3:c370",
+                        "score": 1.0657129287719727
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 2,
+                        "chunk_id": "3805774.pdf:p2:c364",
+                        "score": 1.0690605640411377
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 3,
+                        "chunk_id": "3805774.pdf:p3:c371",
+                        "score": 1.0745360851287842
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 11,
+                        "chunk_id": "3805774.pdf:p11:c417",
+                        "score": 1.0863909721374512
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.18,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 16,
+                        "chunk_id": "3805774.pdf:p16:c440",
+                        "score": 27.15890222136212
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 17.90414265794672
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 15,
+                        "chunk_id": "3805774.pdf:p15:c435",
+                        "score": 15.130457956428272
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 17,
+                        "chunk_id": "3777378.pdf:p17:c97",
+                        "score": 14.363706779330844
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 9,
+                        "chunk_id": "3805774.pdf:p9:c407",
+                        "score": 13.852895292628293
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "latency_ms": 13.6,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 11,
+                        "chunk_id": "3805774.pdf:p11:c417",
+                        "score": 0.029877369007803793
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 11,
+                        "chunk_id": "3805774.pdf:p11:c418",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 16,
+                        "chunk_id": "3805774.pdf:p16:c440",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 3,
+                        "chunk_id": "3805774.pdf:p3:c370",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "bm25",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 16,
+                        "chunk_id": "3805774.pdf:p16:c440",
+                        "score": 27.15890222136212
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 13,
+                        "chunk_id": "3805774.pdf:p13:c425",
+                        "score": 17.90414265794672
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 15,
+                        "chunk_id": "3805774.pdf:p15:c435",
+                        "score": 15.130457956428272
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 17,
+                        "chunk_id": "3777378.pdf:p17:c97",
+                        "score": 14.363706779330844
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 9,
+                        "chunk_id": "3805774.pdf:p9:c407",
+                        "score": 13.852895292628293
+                    }
+                ],
+                "latency_ms": 13.15
+            }
+        },
+        {
+            "id": "test_004",
+            "split": "test",
+            "question": "Where are context relevance, answer relevance, faithfulness, and robustness evaluation metrics discussed?",
+            "category": "evaluation",
+            "relevance": {
+                "documents": [
+                    "3805774.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3805774.pdf",
+                        "page": 21
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 12,
+                "unique_terms": 11,
+                "unique_ratio": 0.9166666666666666,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.8673278093338013,
+                "dense_second_score": -0.8765406608581543,
+                "dense_score_gap": 0.009212851524353027,
+                "dense_score_mean": -0.8840148448944092,
+                "dense_score_std": 0.012880546035383737,
+                "bm25_top_score": 35.66957064349979,
+                "bm25_second_score": 23.076047293481917,
+                "bm25_score_gap": 12.593523350017872,
+                "bm25_score_mean": 23.77140997565902,
+                "bm25_score_std": 6.068314770173294,
+                "overlap_count": 0,
+                "overlap_ratio": 0.0
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 9.39,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 51,
+                        "chunk_id": "s00521-025-11666-9.pdf:p51:c920",
+                        "score": 0.8673278093338013
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 11,
+                        "chunk_id": "s12599-025-00945-3.pdf:p11:c1182",
+                        "score": 0.8765406608581543
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 28,
+                        "chunk_id": "s00521-025-11666-9.pdf:p28:c759",
+                        "score": 0.8779140710830688
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 3,
+                        "chunk_id": "s12599-025-00945-3.pdf:p3:c1118",
+                        "score": 0.8989132642745972
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 29,
+                        "chunk_id": "3805774.pdf:p29:c528",
+                        "score": 0.8993784189224243
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 4.0,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 21,
+                        "chunk_id": "3805774.pdf:p21:c473",
+                        "score": 35.66957064349979
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c208",
+                        "score": 23.076047293481917
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 27,
+                        "chunk_id": "s00521-025-11666-9.pdf:p27:c754",
+                        "score": 20.424074414267213
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 22,
+                        "chunk_id": "3805774.pdf:p22:c479",
+                        "score": 19.926334379991342
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 27,
+                        "chunk_id": "s00521-025-11666-9.pdf:p27:c753",
+                        "score": 19.761023147054846
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 12.63,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 21,
+                        "chunk_id": "3805774.pdf:p21:c473",
+                        "score": 0.03131881575727918
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 27,
+                        "chunk_id": "s00521-025-11666-9.pdf:p27:c754",
+                        "score": 0.031024531024531024
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 51,
+                        "chunk_id": "s00521-025-11666-9.pdf:p51:c920",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 11,
+                        "chunk_id": "s12599-025-00945-3.pdf:p11:c1182",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c208",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "bm25",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 21,
+                        "chunk_id": "3805774.pdf:p21:c473",
+                        "score": 35.66957064349979
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 35,
+                        "chunk_id": "3777378.pdf:p35:c208",
+                        "score": 23.076047293481917
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 27,
+                        "chunk_id": "s00521-025-11666-9.pdf:p27:c754",
+                        "score": 20.424074414267213
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 22,
+                        "chunk_id": "3805774.pdf:p22:c479",
+                        "score": 19.926334379991342
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 27,
+                        "chunk_id": "s00521-025-11666-9.pdf:p27:c753",
+                        "score": 19.761023147054846
+                    }
+                ],
+                "latency_ms": 13.39
+            }
+        },
+        {
+            "id": "test_005",
+            "split": "test",
+            "question": "Which GraphRAG section distinguishes open knowledge graphs from self-constructed graph data?",
+            "category": "graph-data",
+            "relevance": {
+                "documents": [
+                    "3777378.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3777378.pdf",
+                        "page": 11
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 11,
+                "unique_terms": 11,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.5665634274482727,
+                "dense_second_score": -0.5922250151634216,
+                "dense_score_gap": 0.025661587715148926,
+                "dense_score_mean": -0.6913287520408631,
+                "dense_score_std": 0.09208767579726262,
+                "bm25_top_score": 20.451737269907603,
+                "bm25_second_score": 18.54202339936427,
+                "bm25_score_gap": 1.9097138705433352,
+                "bm25_score_mean": 18.485478900783097,
+                "bm25_score_std": 1.0441949997416926,
+                "overlap_count": 0,
+                "overlap_ratio": 0.0
+            },
+            "oracle_label": "dense",
+            "acceptable_labels": [
+                "dense"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "latency_ms": 9.39,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c14",
+                        "score": 0.5665634274482727
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 12,
+                        "chunk_id": "3777378.pdf:p12:c63",
+                        "score": 0.5922250151634216
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 11,
+                        "chunk_id": "3777378.pdf:p11:c55",
+                        "score": 0.755219042301178
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 7,
+                        "chunk_id": "3777378.pdf:p7:c34",
+                        "score": 0.7631269693374634
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 36,
+                        "chunk_id": "3777378.pdf:p36:c217",
+                        "score": 0.7795093059539795
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 2.86,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c53",
+                        "score": 20.451737269907603
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c50",
+                        "score": 18.54202339936427
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 13,
+                        "chunk_id": "3777378.pdf:p13:c71",
+                        "score": 18.192498358294415
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c51",
+                        "score": 17.634104655646148
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c47",
+                        "score": 17.60703082070304
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 12.72,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 12,
+                        "chunk_id": "3777378.pdf:p12:c63",
+                        "score": 0.03128054740957967
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c47",
+                        "score": 0.030536130536130537
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c14",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c53",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 10,
+                        "chunk_id": "3777378.pdf:p10:c50",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 1,
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 3,
+                        "chunk_id": "3777378.pdf:p3:c14",
+                        "score": 0.5665634274482727
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 12,
+                        "chunk_id": "3777378.pdf:p12:c63",
+                        "score": 0.5922250151634216
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 11,
+                        "chunk_id": "3777378.pdf:p11:c55",
+                        "score": 0.755219042301178
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 7,
+                        "chunk_id": "3777378.pdf:p7:c34",
+                        "score": 0.7631269693374634
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 36,
+                        "chunk_id": "3777378.pdf:p36:c217",
+                        "score": 0.7795093059539795
+                    }
+                ],
+                "latency_ms": 12.25
+            }
+        },
+        {
+            "id": "test_006",
+            "split": "test",
+            "question": "How does query decomposition reduce complex GraphRAG queries?",
+            "category": "query-processing",
+            "relevance": {
+                "documents": [
+                    "3777378.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3777378.pdf",
+                        "page": 21
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 8,
+                "unique_terms": 8,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 1,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.542730987071991,
+                "dense_second_score": -0.689221978187561,
+                "dense_score_gap": 0.14649099111557007,
+                "dense_score_mean": -0.7056559085845947,
+                "dense_score_std": 0.0919786609656688,
+                "bm25_top_score": 17.229252349236845,
+                "bm25_second_score": 14.08133113715831,
+                "bm25_score_gap": 3.1479212120785345,
+                "bm25_score_mean": 13.9518834813255,
+                "bm25_score_std": 1.7282101861974979,
+                "overlap_count": 1,
+                "overlap_ratio": 0.1111111111111111
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 0,
+                "mrr": 0.0,
+                "latency_ms": 8.45,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c118",
+                        "score": 0.542730987071991
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 5,
+                        "chunk_id": "3777378.pdf:p5:c24",
+                        "score": 0.689221978187561
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c220",
+                        "score": 0.7090960741043091
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 9,
+                        "chunk_id": "3777378.pdf:p9:c46",
+                        "score": 0.7932692766189575
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c116",
+                        "score": 0.793961226940155
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.5,
+                "latency_ms": 2.15,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c118",
+                        "score": 17.229252349236845
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 21,
+                        "chunk_id": "3777378.pdf:p21:c122",
+                        "score": 14.08133113715831
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 21,
+                        "chunk_id": "3777378.pdf:p21:c121",
+                        "score": 13.085671055352147
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 5,
+                        "chunk_id": "3777378.pdf:p5:c23",
+                        "score": 12.99621637067276
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c117",
+                        "score": 12.366946494207445
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.25,
+                "latency_ms": 10.68,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c118",
+                        "score": 0.03278688524590164
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 5,
+                        "chunk_id": "3777378.pdf:p5:c24",
+                        "score": 0.03128054740957967
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c117",
+                        "score": 0.030536130536130537
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 21,
+                        "chunk_id": "3777378.pdf:p21:c122",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c220",
+                        "score": 0.015873015873015872
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "hybrid",
+                "routing_correct": 0,
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.25,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c118",
+                        "score": 0.03278688524590164
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 5,
+                        "chunk_id": "3777378.pdf:p5:c24",
+                        "score": 0.03128054740957967
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 20,
+                        "chunk_id": "3777378.pdf:p20:c117",
+                        "score": 0.030536130536130537
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 21,
+                        "chunk_id": "3777378.pdf:p21:c122",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c220",
+                        "score": 0.015873015873015872
+                    }
+                ],
+                "latency_ms": 21.28
+            }
+        },
+        {
+            "id": "test_007",
+            "split": "test",
+            "question": "Which healthcare RAG survey page discusses static medical knowledge and hallucination risk?",
+            "category": "healthcare",
+            "relevance": {
+                "documents": [
+                    "s00521-025-11666-9.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "page": 2
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 12,
+                "unique_terms": 12,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.8712114095687866,
+                "dense_second_score": -0.8890773057937622,
+                "dense_score_gap": 0.017865896224975586,
+                "dense_score_mean": -0.9123231410980225,
+                "dense_score_std": 0.02928865729312359,
+                "bm25_top_score": 21.719018074546476,
+                "bm25_second_score": 14.616417764328807,
+                "bm25_score_gap": 7.102600310217669,
+                "bm25_score_mean": 15.625792699836207,
+                "bm25_score_std": 3.078933925727279,
+                "overlap_count": 2,
+                "overlap_ratio": 0.25
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "latency_ms": 9.12,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.8712114095687866
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c641",
+                        "score": 0.8890773057937622
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 0.917266845703125
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c616",
+                        "score": 0.9304296374320984
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 0.9536305069923401
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.11,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c616",
+                        "score": 21.719018074546476
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 72,
+                        "chunk_id": "s00521-025-11666-9.pdf:p72:c1059",
+                        "score": 14.616417764328807
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 14.579333429834113
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1049",
+                        "score": 13.668727615740071
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 3,
+                        "chunk_id": "s00521-025-11666-9.pdf:p3:c625",
+                        "score": 13.545466614731573
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 13.72,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c616",
+                        "score": 0.032018442622950824
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 0.03125763125763126
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 3,
+                        "chunk_id": "s00521-025-11666-9.pdf:p3:c625",
+                        "score": 0.030536130536130537
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 3,
+                        "chunk_id": "s00521-025-11666-9.pdf:p3:c622",
+                        "score": 0.02919863597612958
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.01639344262295082
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 0,
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.8712114095687866
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c641",
+                        "score": 0.8890773057937622
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 0.917266845703125
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c616",
+                        "score": 0.9304296374320984
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 0.9536305069923401
+                    }
+                ],
+                "latency_ms": 12.23
+            }
+        },
+        {
+            "id": "test_008",
+            "split": "test",
+            "question": "Which medical RAG systems can create patient education, consent, medication, and symptom-checker content?",
+            "category": "healthcare",
+            "relevance": {
+                "documents": [
+                    "s00521-025-11666-9.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "page": 6
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 13,
+                "unique_terms": 13,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.5828338265419006,
+                "dense_second_score": -0.6926941871643066,
+                "dense_score_gap": 0.109860360622406,
+                "dense_score_mean": -0.6804565191268921,
+                "dense_score_std": 0.050149658969672085,
+                "bm25_top_score": 30.498089734403678,
+                "bm25_second_score": 16.654367022703465,
+                "bm25_score_gap": 13.843722711700213,
+                "bm25_score_mean": 18.968195480695922,
+                "bm25_score_std": 5.7848005631978685,
+                "overlap_count": 2,
+                "overlap_ratio": 0.25
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.2,
+                "latency_ms": 9.99,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 0.5828338265419006
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 3,
+                        "chunk_id": "s00521-025-11666-9.pdf:p3:c622",
+                        "score": 0.6926941871643066
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 17,
+                        "chunk_id": "s00521-025-11666-9.pdf:p17:c689",
+                        "score": 0.6935088038444519
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.7092534899711609
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c639",
+                        "score": 0.7239922881126404
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.17,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c639",
+                        "score": 30.498089734403678
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 68,
+                        "chunk_id": "s00521-025-11666-9.pdf:p68:c1039",
+                        "score": 16.654367022703465
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 16.536942770079456
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 52,
+                        "chunk_id": "s00521-025-11666-9.pdf:p52:c935",
+                        "score": 15.798824924512964
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 5,
+                        "chunk_id": "s00521-025-11666-9.pdf:p5:c637",
+                        "score": 15.352752951780047
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.5,
+                "latency_ms": 13.09,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 0.032266458495966696
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c639",
+                        "score": 0.03177805800756621
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 3,
+                        "chunk_id": "s00521-025-11666-9.pdf:p3:c622",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 68,
+                        "chunk_id": "s00521-025-11666-9.pdf:p68:c1039",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 17,
+                        "chunk_id": "s00521-025-11666-9.pdf:p17:c689",
+                        "score": 0.015873015873015872
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "bm25",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 6,
+                        "chunk_id": "s00521-025-11666-9.pdf:p6:c639",
+                        "score": 30.498089734403678
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 68,
+                        "chunk_id": "s00521-025-11666-9.pdf:p68:c1039",
+                        "score": 16.654367022703465
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 2,
+                        "chunk_id": "s00521-025-11666-9.pdf:p2:c618",
+                        "score": 16.536942770079456
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 52,
+                        "chunk_id": "s00521-025-11666-9.pdf:p52:c935",
+                        "score": 15.798824924512964
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 5,
+                        "chunk_id": "s00521-025-11666-9.pdf:p5:c637",
+                        "score": 15.352752951780047
+                    }
+                ],
+                "latency_ms": 13.16
+            }
+        },
+        {
+            "id": "test_009",
+            "split": "test",
+            "question": "Which page says modular RAG combines dense and sparse retrieval with knowledge graph integration?",
+            "category": "modular-rag",
+            "relevance": {
+                "documents": [
+                    "s00521-025-11666-9.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "page": 16
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 14,
+                "unique_terms": 14,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.6793113946914673,
+                "dense_second_score": -0.7097734212875366,
+                "dense_score_gap": 0.030462026596069336,
+                "dense_score_mean": -0.7168239116668701,
+                "dense_score_std": 0.02472162122498343,
+                "bm25_top_score": 22.76787102029346,
+                "bm25_second_score": 14.462469935993507,
+                "bm25_score_gap": 8.305401084299952,
+                "bm25_score_mean": 15.284729708727033,
+                "bm25_score_std": 3.7836028831467785,
+                "overlap_count": 1,
+                "overlap_ratio": 0.1111111111111111
+            },
+            "oracle_label": "dense",
+            "acceptable_labels": [
+                "dense",
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 9.19,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c683",
+                        "score": 0.6793113946914673
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c19",
+                        "score": 0.7097734212875366
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 12,
+                        "chunk_id": "s00521-025-11666-9.pdf:p12:c671",
+                        "score": 0.7108701467514038
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 12,
+                        "chunk_id": "s00521-025-11666-9.pdf:p12:c669",
+                        "score": 0.730093240737915
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 5,
+                        "chunk_id": "3805774.pdf:p5:c378",
+                        "score": 0.7540713548660278
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.57,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c683",
+                        "score": 22.76787102029346
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 47,
+                        "chunk_id": "s00521-025-11666-9.pdf:p47:c891",
+                        "score": 14.462469935993507
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c684",
+                        "score": 13.275687152996515
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 57,
+                        "chunk_id": "s00521-025-11666-9.pdf:p57:c970",
+                        "score": 13.114829304090668
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 26,
+                        "chunk_id": "3805774.pdf:p26:c507",
+                        "score": 12.802791130261014
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 12.99,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c683",
+                        "score": 0.03278688524590164
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 12,
+                        "chunk_id": "s00521-025-11666-9.pdf:p12:c669",
+                        "score": 0.030776515151515152
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c684",
+                        "score": 0.03036576949620428
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c19",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 47,
+                        "chunk_id": "s00521-025-11666-9.pdf:p47:c891",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 16,
+                        "chunk_id": "s00521-025-11666-9.pdf:p16:c683",
+                        "score": 0.6793113946914673
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c19",
+                        "score": 0.7097734212875366
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 12,
+                        "chunk_id": "s00521-025-11666-9.pdf:p12:c671",
+                        "score": 0.7108701467514038
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 12,
+                        "chunk_id": "s00521-025-11666-9.pdf:p12:c669",
+                        "score": 0.730093240737915
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 5,
+                        "chunk_id": "3805774.pdf:p5:c378",
+                        "score": 0.7540713548660278
+                    }
+                ],
+                "latency_ms": 12.76
+            }
+        },
+        {
+            "id": "test_010",
+            "split": "test",
+            "question": "Which RAG article mentions dissatisfaction with enterprise search systems?",
+            "category": "enterprise",
+            "relevance": {
+                "documents": [
+                    "s12599-025-00945-3.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "page": 1
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 9,
+                "unique_terms": 9,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.7976380586624146,
+                "dense_second_score": -1.0497956275939941,
+                "dense_score_gap": 0.2521575689315796,
+                "dense_score_mean": -1.0124518394470214,
+                "dense_score_std": 0.1080923920897372,
+                "bm25_top_score": 12.95125515245465,
+                "bm25_second_score": 9.971843709154971,
+                "bm25_score_gap": 2.9794114432996786,
+                "bm25_score_mean": 9.668177333980212,
+                "bm25_score_std": 1.770515275411253,
+                "overlap_count": 1,
+                "overlap_ratio": 0.1111111111111111
+            },
+            "oracle_label": "bm25",
+            "acceptable_labels": [
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "latency_ms": 8.26,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 9,
+                        "chunk_id": "s12599-025-00945-3.pdf:p9:c1156",
+                        "score": 0.7976380586624146
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1147",
+                        "score": 1.0497956275939941
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1099",
+                        "score": 1.056868076324463
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 28,
+                        "chunk_id": "3805774.pdf:p28:c520",
+                        "score": 1.073694109916687
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1098",
+                        "score": 1.0842633247375488
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 2.44,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1099",
+                        "score": 12.95125515245465
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 9.971843709154971
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c22",
+                        "score": 8.95779033863069
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 5,
+                        "chunk_id": "3805774.pdf:p5:c381",
+                        "score": 8.514114400964237
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 9,
+                        "chunk_id": "s12599-025-00945-3.pdf:p9:c1164",
+                        "score": 7.945883068696512
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 11.42,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1099",
+                        "score": 0.032266458495966696
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 9,
+                        "chunk_id": "s12599-025-00945-3.pdf:p9:c1156",
+                        "score": 0.01639344262295082
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1147",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 70,
+                        "chunk_id": "s00521-025-11666-9.pdf:p70:c1050",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c22",
+                        "score": 0.015873015873015872
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 0,
+                "recall@1": 0,
+                "recall@5": 1,
+                "mrr": 0.3333333333333333,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 9,
+                        "chunk_id": "s12599-025-00945-3.pdf:p9:c1156",
+                        "score": 0.7976380586624146
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1147",
+                        "score": 1.0497956275939941
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1099",
+                        "score": 1.056868076324463
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 28,
+                        "chunk_id": "3805774.pdf:p28:c520",
+                        "score": 1.073694109916687
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 1,
+                        "chunk_id": "s12599-025-00945-3.pdf:p1:c1098",
+                        "score": 1.0842633247375488
+                    }
+                ],
+                "latency_ms": 10.7
+            }
+        },
+        {
+            "id": "test_011",
+            "split": "test",
+            "question": "How does RAG reduce hallucinations while providing references to stored contextual data?",
+            "category": "grounding",
+            "relevance": {
+                "documents": [
+                    "s12599-025-00945-3.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "page": 6
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 12,
+                "unique_terms": 12,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 1,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.6910990476608276,
+                "dense_second_score": -0.7045820951461792,
+                "dense_score_gap": 0.013483047485351562,
+                "dense_score_mean": -0.7805607795715332,
+                "dense_score_std": 0.07171346461807433,
+                "bm25_top_score": 22.62971555919757,
+                "bm25_second_score": 22.34661433805068,
+                "bm25_score_gap": 0.2831012211468895,
+                "bm25_score_mean": 20.430575230577166,
+                "bm25_score_std": 2.9904984791471727,
+                "overlap_count": 3,
+                "overlap_ratio": 0.42857142857142855
+            },
+            "oracle_label": "dense",
+            "acceptable_labels": [
+                "dense",
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 9.64,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 6,
+                        "chunk_id": "s12599-025-00945-3.pdf:p6:c1133",
+                        "score": 0.6910990476608276
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1148",
+                        "score": 0.7045820951461792
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.7929345369338989
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 65,
+                        "chunk_id": "s00521-025-11666-9.pdf:p65:c1021",
+                        "score": 0.8511724472045898
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 28,
+                        "chunk_id": "3805774.pdf:p28:c517",
+                        "score": 0.8630157709121704
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.26,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 6,
+                        "chunk_id": "s12599-025-00945-3.pdf:p6:c1133",
+                        "score": 22.62971555919757
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 8,
+                        "chunk_id": "s12599-025-00945-3.pdf:p8:c1150",
+                        "score": 22.34661433805068
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 6,
+                        "chunk_id": "s12599-025-00945-3.pdf:p6:c1134",
+                        "score": 22.292075114378104
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1148",
+                        "score": 20.170096642857832
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 65,
+                        "chunk_id": "s00521-025-11666-9.pdf:p65:c1021",
+                        "score": 14.71437449840164
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 13.74,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 6,
+                        "chunk_id": "s12599-025-00945-3.pdf:p6:c1133",
+                        "score": 0.03278688524590164
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1148",
+                        "score": 0.031754032258064516
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 65,
+                        "chunk_id": "s00521-025-11666-9.pdf:p65:c1021",
+                        "score": 0.031009615384615385
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 8,
+                        "chunk_id": "s12599-025-00945-3.pdf:p8:c1154",
+                        "score": 0.029418126757516764
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 8,
+                        "chunk_id": "s12599-025-00945-3.pdf:p8:c1150",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 6,
+                        "chunk_id": "s12599-025-00945-3.pdf:p6:c1133",
+                        "score": 0.6910990476608276
+                    },
+                    {
+                        "document": "s12599-025-00945-3.pdf",
+                        "source": "data\\documents\\s12599-025-00945-3.pdf",
+                        "page": 7,
+                        "chunk_id": "s12599-025-00945-3.pdf:p7:c1148",
+                        "score": 0.7045820951461792
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 1,
+                        "chunk_id": "s00521-025-11666-9.pdf:p1:c612",
+                        "score": 0.7929345369338989
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 65,
+                        "chunk_id": "s00521-025-11666-9.pdf:p65:c1021",
+                        "score": 0.8511724472045898
+                    },
+                    {
+                        "document": "3805774.pdf",
+                        "source": "data\\documents\\3805774.pdf",
+                        "page": 28,
+                        "chunk_id": "3805774.pdf:p28:c517",
+                        "score": 0.8630157709121704
+                    }
+                ],
+                "latency_ms": 12.9
+            }
+        },
+        {
+            "id": "test_012",
+            "split": "test",
+            "question": "Where does the GraphRAG survey list QA benchmarks including WebQSP, CWQ, and GrailQA?",
+            "category": "benchmarks",
+            "relevance": {
+                "documents": [
+                    "3777378.pdf"
+                ],
+                "pages": [
+                    {
+                        "document": "3777378.pdf",
+                        "page": 31
+                    }
+                ],
+                "chunks": []
+            },
+            "features": {
+                "query_length": 13,
+                "unique_terms": 13,
+                "unique_ratio": 1.0,
+                "question_mark": 1,
+                "contains_what": 0,
+                "contains_why": 0,
+                "contains_how": 0,
+                "contains_compare": 0,
+                "contains_advantage": 0,
+                "contains_definition": 0,
+                "dense_top_score": -0.7830457091331482,
+                "dense_second_score": -0.8547549843788147,
+                "dense_score_gap": 0.0717092752456665,
+                "dense_score_mean": -0.899173104763031,
+                "dense_score_std": 0.06954458455403678,
+                "bm25_top_score": 29.065574290526985,
+                "bm25_second_score": 17.182321515190775,
+                "bm25_score_gap": 11.88325277533621,
+                "bm25_score_mean": 18.973429431549853,
+                "bm25_score_std": 5.0618987187314435,
+                "overlap_count": 2,
+                "overlap_ratio": 0.25
+            },
+            "oracle_label": "dense",
+            "acceptable_labels": [
+                "dense",
+                "bm25",
+                "hybrid"
+            ],
+            "dense": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 11.16,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 31,
+                        "chunk_id": "3777378.pdf:p31:c184",
+                        "score": 0.7830457091331482
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c224",
+                        "score": 0.8547549843788147
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 34,
+                        "chunk_id": "3777378.pdf:p34:c205",
+                        "score": 0.9457603693008423
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c18",
+                        "score": 0.9506708979606628
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 6,
+                        "chunk_id": "3777378.pdf:p6:c32",
+                        "score": 0.961633563041687
+                    }
+                ]
+            },
+            "bm25": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 3.12,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 31,
+                        "chunk_id": "3777378.pdf:p31:c184",
+                        "score": 29.065574290526985
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 34,
+                        "chunk_id": "3777378.pdf:p34:c204",
+                        "score": 17.182321515190775
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 30,
+                        "chunk_id": "3777378.pdf:p30:c183",
+                        "score": 16.326791411421507
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c18",
+                        "score": 16.324879590983617
+                    },
+                    {
+                        "document": "s00521-025-11666-9.pdf",
+                        "source": "data\\documents\\s00521-025-11666-9.pdf",
+                        "page": 54,
+                        "chunk_id": "s00521-025-11666-9.pdf:p54:c950",
+                        "score": 15.967580349626392
+                    }
+                ]
+            },
+            "hybrid": {
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "latency_ms": 13.21,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 31,
+                        "chunk_id": "3777378.pdf:p31:c184",
+                        "score": 0.03278688524590164
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c18",
+                        "score": 0.03125
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c17",
+                        "score": 0.02964426877470356
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c224",
+                        "score": 0.016129032258064516
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 34,
+                        "chunk_id": "3777378.pdf:p34:c204",
+                        "score": 0.016129032258064516
+                    }
+                ]
+            },
+            "adaptive": {
+                "selected_retriever": "dense",
+                "routing_correct": 1,
+                "recall@1": 1,
+                "recall@5": 1,
+                "mrr": 1.0,
+                "sources": [
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 31,
+                        "chunk_id": "3777378.pdf:p31:c184",
+                        "score": 0.7830457091331482
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 37,
+                        "chunk_id": "3777378.pdf:p37:c224",
+                        "score": 0.8547549843788147
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 34,
+                        "chunk_id": "3777378.pdf:p34:c205",
+                        "score": 0.9457603693008423
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 4,
+                        "chunk_id": "3777378.pdf:p4:c18",
+                        "score": 0.9506708979606628
+                    },
+                    {
+                        "document": "3777378.pdf",
+                        "source": "data\\documents\\3777378.pdf",
+                        "page": 6,
+                        "chunk_id": "3777378.pdf:p6:c32",
+                        "score": 0.961633563041687
+                    }
+                ],
+                "latency_ms": 14.28
+            }
+        }
+    ]
+}

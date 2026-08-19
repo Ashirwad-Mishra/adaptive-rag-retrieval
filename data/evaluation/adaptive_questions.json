@@ -1,0 +1,336 @@
+[
+    {
+        "id": "train_001",
+        "split": "train",
+        "category": "definition",
+        "question": "What is Retrieval-Augmented Generation?",
+        "relevant_documents": ["3805774.pdf", "s12599-025-00945-3.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 1},
+            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        ],
+        "evidence": "Both pages introduce RAG as retrieval-augmented generation."
+    },
+    {
+        "id": "train_002",
+        "split": "train",
+        "category": "motivation",
+        "question": "Why do large language models need external knowledge in RAG systems?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 2},
+            {"document": "3805774.pdf", "page": 3}
+        ],
+        "evidence": "The survey describes static training data, hallucination, and up-to-date information limits."
+    },
+    {
+        "id": "train_003",
+        "split": "train",
+        "category": "workflow",
+        "question": "Which phases make up the RAG workflow in the text-generation survey?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 3}
+        ],
+        "evidence": "The page lists pre-retrieval, retrieval, post-retrieval, and generation phases."
+    },
+    {
+        "id": "train_004",
+        "split": "train",
+        "category": "reranking",
+        "question": "What is the purpose of post-retrieval re-ranking in RAG?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 6}
+        ],
+        "evidence": "The post-retrieval section explains reassessing, scoring, and reorganizing retrieved documents."
+    },
+    {
+        "id": "train_005",
+        "split": "train",
+        "category": "adaptive",
+        "question": "Which survey includes an adaptive retrieval algorithm with maximum iterations N?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 16}
+        ],
+        "evidence": "Page 16 contains Algorithm 4, Adaptive Retrieval Strategy in RAG."
+    },
+    {
+        "id": "train_006",
+        "split": "train",
+        "category": "evaluation",
+        "question": "Which page compares RAG evaluation frameworks such as RAGAS, ARES, KILT, RECALL, and RGB?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 21}
+        ],
+        "evidence": "Table 2 compares different RAG evaluation frameworks."
+    },
+    {
+        "id": "train_007",
+        "split": "train",
+        "category": "definition",
+        "question": "What is GraphRAG?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 1},
+            {"document": "3777378.pdf", "page": 3}
+        ],
+        "evidence": "The GraphRAG survey introduces graph retrieval-augmented generation and contrasts it with RAG."
+    },
+    {
+        "id": "train_008",
+        "split": "train",
+        "category": "comparison",
+        "question": "How does GraphRAG differ from standard textual RAG in the survey figure?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 3}
+        ],
+        "evidence": "Figure 1 compares Direct LLM, RAG, and GraphRAG."
+    },
+    {
+        "id": "train_009",
+        "split": "train",
+        "category": "graph-data",
+        "question": "What kinds of graph data are used in GraphRAG according to the G-Indexing section?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 11}
+        ],
+        "evidence": "The section classifies graph data as open knowledge graphs and self-constructed graph data."
+    },
+    {
+        "id": "train_010",
+        "split": "train",
+        "category": "retrieval",
+        "question": "How are language models used as retrievers in GraphRAG?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 16}
+        ],
+        "evidence": "The LM-Based Retriever section lists encoder, relation path, and retrieval-control uses."
+    },
+    {
+        "id": "train_011",
+        "split": "train",
+        "category": "query-processing",
+        "question": "What is query decomposition in GraphRAG?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 21}
+        ],
+        "evidence": "The page explains breaking a user query into smaller sub-queries."
+    },
+    {
+        "id": "train_012",
+        "split": "train",
+        "category": "benchmarks",
+        "question": "Which GraphRAG page lists tasks, benchmarks, methods, and metrics such as WebQSP and Hit@1?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 31}
+        ],
+        "evidence": "Table 3 lists GraphRAG tasks, benchmarks, methods, and metrics."
+    },
+    {
+        "id": "train_013",
+        "split": "train",
+        "category": "healthcare",
+        "question": "Why are RAG models important for healthcare applications?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 1},
+            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        ],
+        "evidence": "The healthcare survey discusses precision, accountability, hallucination risk, and trusted medical sources."
+    },
+    {
+        "id": "train_014",
+        "split": "train",
+        "category": "healthcare",
+        "question": "What limitations of traditional LLMs are highlighted for healthcare settings?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        ],
+        "evidence": "The page lists static knowledge, hallucination risk, domain-specific nuances, and evidence-based practice."
+    },
+    {
+        "id": "train_015",
+        "split": "train",
+        "category": "healthcare",
+        "question": "What are examples of patient-facing healthcare uses of RAG?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 6}
+        ],
+        "evidence": "The page lists patient education, informed consent, medication counseling, and symptom checker systems."
+    },
+    {
+        "id": "train_016",
+        "split": "train",
+        "category": "modular-rag",
+        "question": "What does the Memory module do in modular healthcare RAG systems?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 11}
+        ],
+        "evidence": "The page describes short-term conversational context and long-term knowledge persistence."
+    },
+    {
+        "id": "train_017",
+        "split": "train",
+        "category": "enterprise",
+        "question": "Why do companies need better information retrieval according to the RAG catchword article?",
+        "relevant_documents": ["s12599-025-00945-3.pdf"],
+        "relevant_pages": [
+            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        ],
+        "evidence": "The article notes extensive company data and dissatisfaction with enterprise search interfaces."
+    },
+    {
+        "id": "train_018",
+        "split": "train",
+        "category": "grounding",
+        "question": "What is grounding as an advantage of RAG?",
+        "relevant_documents": ["s12599-025-00945-3.pdf"],
+        "relevant_pages": [
+            {"document": "s12599-025-00945-3.pdf", "page": 6}
+        ],
+        "evidence": "The page explains references to contextual data stored in the vector database."
+    },
+    {
+        "id": "test_001",
+        "split": "test",
+        "category": "comparison",
+        "question": "Which document explains that GraphRAG can retrieve explicit entity and relationship representations?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 3}
+        ],
+        "evidence": "The figure discussion says GraphRAG uses explicit entity and relationship representations."
+    },
+    {
+        "id": "test_002",
+        "split": "test",
+        "category": "adaptive",
+        "question": "In which RAG workflow phase are retrieved documents filtered or re-ranked before generation?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 6}
+        ],
+        "evidence": "The post-retrieval phase refines retrieved documents through re-ranking and filtering."
+    },
+    {
+        "id": "test_003",
+        "split": "test",
+        "category": "adaptive",
+        "question": "What page describes an adaptive adjustment function in an iterative RAG algorithm?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 16}
+        ],
+        "evidence": "Algorithm 4 includes an adaptive adjustment function."
+    },
+    {
+        "id": "test_004",
+        "split": "test",
+        "category": "evaluation",
+        "question": "Where are context relevance, answer relevance, faithfulness, and robustness evaluation metrics discussed?",
+        "relevant_documents": ["3805774.pdf"],
+        "relevant_pages": [
+            {"document": "3805774.pdf", "page": 21}
+        ],
+        "evidence": "The evaluation table lists those aspects and metrics."
+    },
+    {
+        "id": "test_005",
+        "split": "test",
+        "category": "graph-data",
+        "question": "Which GraphRAG section distinguishes open knowledge graphs from self-constructed graph data?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 11}
+        ],
+        "evidence": "The G-Indexing section classifies graph data by source."
+    },
+    {
+        "id": "test_006",
+        "split": "test",
+        "category": "query-processing",
+        "question": "How does query decomposition reduce complex GraphRAG queries?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 21}
+        ],
+        "evidence": "The page says decomposition breaks original queries into smaller, more specific sub-queries."
+    },
+    {
+        "id": "test_007",
+        "split": "test",
+        "category": "healthcare",
+        "question": "Which healthcare RAG survey page discusses static medical knowledge and hallucination risk?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        ],
+        "evidence": "The page lists those limitations of traditional LLMs."
+    },
+    {
+        "id": "test_008",
+        "split": "test",
+        "category": "healthcare",
+        "question": "Which medical RAG systems can create patient education, consent, medication, and symptom-checker content?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 6}
+        ],
+        "evidence": "The page lists patient-facing applications of healthcare RAG."
+    },
+    {
+        "id": "test_009",
+        "split": "test",
+        "category": "modular-rag",
+        "question": "Which page says modular RAG combines dense and sparse retrieval with knowledge graph integration?",
+        "relevant_documents": ["s00521-025-11666-9.pdf"],
+        "relevant_pages": [
+            {"document": "s00521-025-11666-9.pdf", "page": 16}
+        ],
+        "evidence": "The core characteristics section mentions hybrid retrieval, knowledge graphs, and multi-source retrieval."
+    },
+    {
+        "id": "test_010",
+        "split": "test",
+        "category": "enterprise",
+        "question": "Which RAG article mentions dissatisfaction with enterprise search systems?",
+        "relevant_documents": ["s12599-025-00945-3.pdf"],
+        "relevant_pages": [
+            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        ],
+        "evidence": "The catchword article cites employee dissatisfaction with enterprise search interfaces."
+    },
+    {
+        "id": "test_011",
+        "split": "test",
+        "category": "grounding",
+        "question": "How does RAG reduce hallucinations while providing references to stored contextual data?",
+        "relevant_documents": ["s12599-025-00945-3.pdf"],
+        "relevant_pages": [
+            {"document": "s12599-025-00945-3.pdf", "page": 6}
+        ],
+        "evidence": "The page describes adding contextual information, reducing inaccurate answers, and grounding with references."
+    },
+    {
+        "id": "test_012",
+        "split": "test",
+        "category": "benchmarks",
+        "question": "Where does the GraphRAG survey list QA benchmarks including WebQSP, CWQ, and GrailQA?",
+        "relevant_documents": ["3777378.pdf"],
+        "relevant_pages": [
+            {"document": "3777378.pdf", "page": 31}
+        ],
+        "evidence": "Table 3 includes QA benchmarks such as WebQSP, CWQ, and GrailQA."
+    }
+]
