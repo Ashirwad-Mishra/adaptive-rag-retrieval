@@ -1,0 +1,11 @@
+{
+  "verified_before_and_after_test_change": true,
+  "historical_artifacts": 44,
+  "phase0_archive_entries": 101,
+  "phase2_run_files": 15,
+  "acquired_research_pdfs": 50,
+  "phase3b_entries": 72,
+  "phase3c_entries": 39,
+  "phase4f3a_sealed_entries": 28,
+  "scope": "Both pilots, benchmark expansions, human-review release and protocol inputs, benchmark/index inventories, Phase 4B/C sources, and seals through Phase 4F.3A"
+}

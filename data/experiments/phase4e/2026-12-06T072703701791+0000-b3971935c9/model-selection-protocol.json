@@ -1,0 +1,185 @@
+{
+  "schema": "phase4e-model-selection-v1",
+  "feature_schema": "query-only-v1",
+  "feature_names": [
+    "character_count",
+    "token_count",
+    "unique_token_count",
+    "unique_token_ratio",
+    "mean_token_length",
+    "wh_opening",
+    "starts_what_which",
+    "starts_who_where_when",
+    "starts_why",
+    "starts_how",
+    "numeric_expression_count",
+    "measurement_indicator",
+    "comparison_indicator",
+    "definition_indicator",
+    "causal_indicator",
+    "procedural_indicator",
+    "technical_token_count",
+    "acronym_count",
+    "max_acronym_length",
+    "quoted_span_count",
+    "question_mark_count",
+    "punctuation_count",
+    "compositional_marker_count"
+  ],
+  "model_seed": 42051,
+  "allowed_cv_seeds": [
+    42051,
+    42052,
+    42053,
+    42054,
+    42055,
+    42056,
+    42057,
+    42058
+  ],
+  "grids_in_tie_break_order": {
+    "decision_tree": [
+      {
+        "max_depth": 2,
+        "min_samples_leaf": 5
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5
+      },
+      {
+        "max_depth": 4,
+        "min_samples_leaf": 8
+      }
+    ],
+    "logistic_regression": [
+      {
+        "C": 0.1
+      },
+      {
+        "C": 0.5
+      },
+      {
+        "C": 2.0
+      }
+    ],
+    "random_forest": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 4
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 4
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 8
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "max_depth": 1,
+        "n_estimators": 35
+      },
+      {
+        "max_depth": 2,
+        "n_estimators": 35
+      },
+      {
+        "max_depth": 2,
+        "n_estimators": 60
+      }
+    ],
+    "ridge_utility": [
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 50.0
+      }
+    ],
+    "ridge_quality": [
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 50.0
+      }
+    ]
+  },
+  "utility": {
+    "mrr": 1.0,
+    "complete_group": 1.0,
+    "span_fraction": 0.5,
+    "latency_per_100_ms": 0.1,
+    "backend_call": 0.05
+  },
+  "objective_fields": {
+    "reciprocal_rank": [
+      "reciprocal_rank"
+    ],
+    "complete_evidence": [
+      "complete_group"
+    ],
+    "quality_first": [
+      "complete_group",
+      "partial_coverage",
+      "reciprocal_rank",
+      "-backend_calls",
+      "-rounded_ms"
+    ],
+    "quality_cost_utility": [
+      "utility"
+    ]
+  },
+  "cost_weight_multipliers": [
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "fold_rule": "Largest feasible stratified grouped folds through five, then group-only fallback.",
+  "selection": "Training CV only. Lexicographic mean objective, preferred-set accuracy, then grid order.",
+  "live_models": "Training-CV winners for quality-first and quality-cost direct models, plus utility ridge.",
+  "live_sample_seed": 42052,
+  "live_order_seed": 42053,
+  "live_repetitions": 3,
+  "live_threads": 2,
+  "live_matched_ids": [
+    "question-v1:2a6d7667ca2d5d719392809c4582dbea0e70ad6791334bb921a518b04e61dae2",
+    "question-v1:30a5eda368d06130752acb196da6337218237cc5828af8375e75042bdc29023e",
+    "question-v1:31dd27c36274fa23b04b4656f73ee67e2dd9e9738b4b7f2ec3e2351f75f28988",
+    "question-v1:3601fa6fd17d77fbc1504c4faf9407364fe5836fc6626b73f5c6165123586349",
+    "question-v1:5e1eb766f430af46e173a67cc07a68f7f5e0db990b745748cece8161b76c16b4",
+    "question-v1:7495c68d8d87d7449e7a3985689f806ee0b59ffcee5fde57e71dd25430e91177",
+    "question-v1:77112b7ff22f415f02d0449c3aeb72cc2b85a318789ed6e641b58e8d934f67bc",
+    "question-v1:b5676bd99a7be7af4866ad3e80101f8be0af9b87fa51f88691cc41a42f9a5878",
+    "question-v1:d55f636447e634125a8d777dd6b1b2edc126a16a2976591cbc483578509412cd",
+    "question-v1:fd32b684bcd71332fec2bb62fcd41c95ad010c29768cb1d28c8a2c1ab0005927",
+    "question-v1:0495b00a0ac81cd081c811a4ed33006a10786d00eec6b27a36480cfcc9b9c7e6",
+    "question-v1:04d443eec708bf757a50ada40030191fba9ebcfc0c81d6ed8c883ac27ed5ba3f",
+    "question-v1:33ce4399e20471c5f392fa80a3b65c1b5cbcb866ca2f3349ec986dd5df2ee24a",
+    "question-v1:4efbdc0de90f92e42ecbd743ad322002edc3d77e71c9bec66e86624e981ce855",
+    "question-v1:50a0cd8eb12847370b00400c55c9927b8dac9191be78596a584a2e3894f9c9cc",
+    "question-v1:693e5850f0b1f5f971756a9aaeeaf3a306ab8595bb285ae7552146a9bf1869e6",
+    "question-v1:a1853609e6b505bb77a7a148ec1e3803b19c179ea93e3e6ca611e922d182b5f6",
+    "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+    "question-v1:dda9351baf8e7f76bd9391f1c8521dafeb4a5e7caed1d6fe7befe576d58fe0ec",
+    "question-v1:e5235424fd5b4a6b2f27b2f9625ea57a83d46536a38c9c4870a261c066d22f79"
+  ],
+  "warmup_ids": [
+    "question-v1:d320136fbb6e2f862043844398b7b414dbcf7b6d4075a8301596db44d05b38e7",
+    "question-v1:ff42ea16b76a497316691c23ab3a2c1af8ad573a3af60802728e02663a5fe1ae",
+    "question-v1:240199e3ea575134f4d3a7aa6738318cf55bca29f8448c8bc626da7471d3f492"
+  ],
+  "live_outcome_filter": "No quality or timing filters. Fixed matched IDs excluding the separate warmup queries.",
+  "validation_exposure": "One Phase 4E comparison of training-CV-selected settings, no re-selection. Phase 4D had already published exploratory validation summaries.",
+  "heldout_policy": "All 49 Phase 4D test queries excluded from fitting, scoring, diagnostics and live execution."
+}

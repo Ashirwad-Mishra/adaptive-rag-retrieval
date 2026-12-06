@@ -1,0 +1,65 @@
+{
+  "status": "proposed_not_ready_not_executed",
+  "parent_case": "small",
+  "source_artifact": "data/experiments/phase4f3a/2026-12-06T112804391106+0000-9c40b348c3/proposed-experiment-budgets.json",
+  "source_artifact_sha256": "15461107882a71cb75b648434159e07de1fb2675597debee179a6620442b2a93",
+  "question_ids": {
+    "train": [
+      "question-v1:ef2e4b82bbca310221b9b10699325a189dccc4200340e6cb71ab66f4be0b4d49",
+      "question-v1:d801b90971180937980edcc93513788434fd617ef32f793e440aa671e9b48627",
+      "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "question-v1:fe88dbcd2bbc747f8411bfdb2d8ea8ae9b424ef54917fb7185ee8a809fa147b5",
+      "question-v1:5f3acd215aace95dc0cf49825daef17beafc5864e040c1fba7b6efd6cdf7b963"
+    ],
+    "validation": [
+      "question-v1:ba274ca744ec0b4cf8eff5de89e5c4a94154bd3f42037c704c772a649f11e480",
+      "question-v1:8fbf6f91bfb98456d50f2f70f2f0d6622b65e3f379f284dbe8d9c322095c79a0",
+      "question-v1:b0634ce6cbc14d4d4a8b0f3f3e6eb2f935299866b6045528e7c1e4363fbd12a0",
+      "question-v1:2df59358c9680eac6599c82bccd3e0fae440786bf1fbd04a41804734942fcd3a",
+      "question-v1:368949a55d2e2024b0d51a32f76ae4c4714c981ad990c8c060eb4461d9a43b2e"
+    ]
+  },
+  "partitions": {
+    "train": 5,
+    "validation": 5,
+    "held_out": 0
+  },
+  "jobs": 80,
+  "systems": [
+    "fixed_dense",
+    "fixed_bm25",
+    "fixed_hybrid",
+    "original_retrieval_aware",
+    "query_only",
+    "query_only_assessed",
+    "query_only_escalation",
+    "query_only_strict_abstention"
+  ],
+  "hard_caps": {
+    "total": 150,
+    "assessment": 70,
+    "generation": 80
+  },
+  "nominal_attempts_estimate": 120,
+  "worst_case_without_retries": {
+    "total": 150,
+    "assessment": 70,
+    "generation": 80
+  },
+  "retry_headroom_at_worst_case": 0,
+  "planning_token_estimates": {
+    "nominal_input": 279200,
+    "nominal_output": 42120,
+    "illustrative_input_envelope": 750000,
+    "conditional_output_cap": 88320
+  },
+  "release_conditions": [
+    "Require separately authorized activation after successful micro-pilot and approve exact egress corpus and questions.",
+    "Fix project, endpoint, one model and returned revision if available, prompts, schemas, stage caps, source provenance and request identities.",
+    "Before starting, verify project eligibility, billing disabled, remaining request/token allowances and reset windows. Budget with concurrent project usage in mind.",
+    "Use sequential dispatch and pace by verified request and token windows; reserve worst-case stage output and a conservative input envelope, and reconcile provider-reported usage after each response. Input estimate is not a guaranteed cap.",
+    "Before resuming after a quota pause, observe Retry-After if returned and confirm refreshed quota and unchanged eligibility. Preserve the ledger. Never automatically resend ambiguous or pending dispatches, rotate credentials, or bypass provider limits.",
+    "Completed job/slot replay incurs zero calls. Continue untouched work after a safe pre-dispatch pause. Any approved unsubmitted retry still consumes an attempt reservation.",
+    "Prevent every dispatch past total or stage budgets. Stop and report incomplete matched blocks if verified quota or remaining attempt budget cannot cover them. Worst case leaves zero retry margin."
+  ]
+}

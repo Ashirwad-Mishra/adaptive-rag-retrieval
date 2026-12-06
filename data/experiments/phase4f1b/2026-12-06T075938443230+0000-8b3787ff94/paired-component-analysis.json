@@ -1,0 +1,1244 @@
+[
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.05444444444444445,
+    "wins": 13,
+    "ties": 24,
+    "losses": 8,
+    "bootstrap_95_ci": [
+      -0.039071507760532156,
+      0.14172348484848482
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 5,
+    "ties": 38,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.046539313399778515,
+      0.19170212765957445
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -1.0,
+    "wins": 0,
+    "ties": 0,
+    "losses": 45,
+    "bootstrap_95_ci": [
+      -1.0,
+      -1.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.017777777777777778,
+    "wins": 1,
+    "ties": 42,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.05891666666666667,
+      0.011363636363636364
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.022222222222222223,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.07317073170731707,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "phase4e_cost_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.2222222222222222,
+    "wins": 0,
+    "ties": 35,
+    "losses": 10,
+    "bootstrap_95_ci": [
+      -0.34785136501516684,
+      -0.0975609756097561
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.025555555555555557,
+    "wins": 4,
+    "ties": 39,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.03373017970401691,
+      0.08930357142857143
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 1.6222222222222222,
+    "wins": 45,
+    "ties": 0,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      1.3636363636363638,
+      1.9047619047619044
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.08,
+    "wins": 11,
+    "ties": 30,
+    "losses": 4,
+    "bootstrap_95_ci": [
+      0.004812198067632851,
+      0.15719096334185848
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 5,
+    "ties": 38,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.046539313399778515,
+      0.19170212765957445
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.6222222222222222,
+    "wins": 14,
+    "ties": 31,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.36363636363636365,
+      0.9047619047619048
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.007777777777777778,
+    "wins": 4,
+    "ties": 38,
+    "losses": 3,
+    "bootstrap_95_ci": [
+      -0.044444444444444446,
+      0.06591761363636364
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.022222222222222223,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.07317073170731707,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 1.4,
+    "wins": 40,
+    "ties": 5,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      1.116213002114165,
+      1.721031976744186
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.017777777777777778,
+    "wins": 2,
+    "ties": 42,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.011363636363636364,
+      0.05891666666666667
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.022222222222222223,
+    "wins": 1,
+    "ties": 44,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.07317073170731707
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.2222222222222222,
+    "wins": 10,
+    "ties": 35,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0975609756097561,
+      0.34785136501516684
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.07222222222222223,
+    "wins": 12,
+    "ties": 27,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      -0.02225,
+      0.1622222222222222
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.08888888888888889,
+    "wins": 5,
+    "ties": 39,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.0,
+      0.20454545454545453
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.7777777777777778,
+    "wins": 0,
+    "ties": 10,
+    "losses": 35,
+    "bootstrap_95_ci": [
+      -0.902439024390244,
+      -0.6521486349848332
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.014814814814814817,
+    "wins": 1,
+    "ties": 42,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.05447880371660859,
+      0.013955528355773156
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 1.0,
+    "wins": 45,
+    "ties": 0,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      1.0,
+      1.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.03962962962962963,
+    "wins": 13,
+    "ties": 22,
+    "losses": 10,
+    "bootstrap_95_ci": [
+      -0.05639007092198582,
+      0.13261111111111112
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 5,
+    "ties": 38,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.046539313399778515,
+      0.19170212765957445
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.0325925925925926,
+    "wins": 2,
+    "ties": 39,
+    "losses": 4,
+    "bootstrap_95_ci": [
+      -0.08612847222222222,
+      0.01252840909090909
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.022222222222222223,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.07317073170731707,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_retrieval",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.7777777777777778,
+    "wins": 35,
+    "ties": 10,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.6521486349848332,
+      0.902439024390244
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.11259259259259259,
+    "wins": 1,
+    "ties": 34,
+    "losses": 10,
+    "bootstrap_95_ci": [
+      -0.19750694444444444,
+      -0.04240530303030303
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.13333333333333333,
+    "wins": 0,
+    "ties": 39,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      -0.23687343358395987,
+      -0.047591362126245845
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.022222222222222223,
+    "wins": 1,
+    "ties": 44,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.06666666666666668
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.05814814814814815,
+    "wins": 6,
+    "ties": 27,
+    "losses": 12,
+    "bootstrap_95_ci": [
+      -0.15044536207540124,
+      0.03335365853658537
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.06666666666666667,
+    "wins": 3,
+    "ties": 36,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      -0.1951352067868505,
+      0.07317073170731707
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.9777777777777777,
+    "wins": 0,
+    "ties": 1,
+    "losses": 44,
+    "bootstrap_95_ci": [
+      -1.0,
+      -0.9333333333333332
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.1303703703703704,
+    "wins": 0,
+    "ties": 35,
+    "losses": 10,
+    "bootstrap_95_ci": [
+      -0.21313133232016215,
+      -0.05701255980861244
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.15555555555555556,
+    "wins": 0,
+    "ties": 38,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.2608954451345756,
+      -0.0625
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.2,
+    "wins": 0,
+    "ties": 36,
+    "losses": 9,
+    "bootstrap_95_ci": [
+      -0.3191702127659575,
+      -0.08888888888888889
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.012222222222222223,
+    "wins": 1,
+    "ties": 43,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.015,
+      0.052950980392156864
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.2,
+    "wins": 9,
+    "ties": 36,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.07692307692307693,
+      0.32001886792452827
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 12,
+    "ties": 26,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.026382859603789832,
+      0.15836174242424242
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 5,
+    "ties": 38,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.046539313399778515,
+      0.19170212765957445
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.8,
+    "wins": 0,
+    "ties": 9,
+    "losses": 36,
+    "bootstrap_95_ci": [
+      -0.923076923076923,
+      -0.6799811320754718
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.005555555555555556,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.018292682926829267,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.022222222222222223,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.07317073170731707,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "rr_v1",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.022222222222222223,
+    "wins": 0,
+    "ties": 44,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.07317073170731707,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_bm25",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.04703703703703704,
+    "wins": 2,
+    "ties": 37,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      -0.10724431818181819,
+      1.7730496453900675e-05
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_bm25",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.044444444444444446,
+    "wins": 0,
+    "ties": 43,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.10869565217391304,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_bm25",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 1.0444444444444445,
+    "wins": 45,
+    "ties": 0,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      1.0,
+      1.146341463414634
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0074074074074074086,
+    "wins": 10,
+    "ties": 23,
+    "losses": 12,
+    "bootstrap_95_ci": [
+      -0.08296401515151515,
+      0.09890151515151516
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.022222222222222223,
+    "wins": 4,
+    "ties": 38,
+    "losses": 3,
+    "bootstrap_95_ci": [
+      -0.09307862679955703,
+      0.14294425087108015
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "fixed_hybrid",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.044444444444444446,
+    "wins": 1,
+    "ties": 44,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.14634146341463414
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.06481481481481481,
+    "wins": 2,
+    "ties": 36,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.12889583333333332,
+      -0.010972537341652487
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.06666666666666667,
+    "wins": 0,
+    "ties": 42,
+    "losses": 3,
+    "bootstrap_95_ci": [
+      -0.14634146341463414,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "original_retrieval_aware",
+    "control": "phase4e_rr_ridge",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.8222222222222222,
+    "wins": 35,
+    "ties": 10,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.660377358490566,
+      1.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "matched_tree_retrieval",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.09777777777777778,
+    "wins": 2,
+    "ties": 33,
+    "losses": 10,
+    "bootstrap_95_ci": [
+      -0.18676870748299318,
+      -0.027516580534022395
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "matched_tree_retrieval",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.13333333333333333,
+    "wins": 0,
+    "ties": 39,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      -0.23687343358395987,
+      -0.047591362126245845
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_tree_v1",
+    "control": "matched_tree_retrieval",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.9777777777777777,
+    "wins": 0,
+    "ties": 1,
+    "losses": 44,
+    "bootstrap_95_ci": [
+      -1.0,
+      -0.9333333333333332
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "matched_ridge_retrieval",
+    "endpoint": "mrr5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -0.007777777777777778,
+    "wins": 3,
+    "ties": 38,
+    "losses": 4,
+    "bootstrap_95_ci": [
+      -0.06591761363636364,
+      0.044444444444444446
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "matched_ridge_retrieval",
+    "endpoint": "complete_group5",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.022222222222222223,
+    "wins": 1,
+    "ties": 44,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.07317073170731707
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "model": "matched_ridge_v1",
+    "control": "matched_ridge_retrieval",
+    "endpoint": "backend_calls",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": -1.4,
+    "wins": 0,
+    "ties": 5,
+    "losses": 40,
+    "bootstrap_95_ci": [
+      -1.721031976744186,
+      -1.116213002114165
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  }
+]

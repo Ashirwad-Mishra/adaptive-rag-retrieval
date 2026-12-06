@@ -1,0 +1,1759 @@
+[
+  {
+    "id": "acl:2026.acl-long.38",
+    "title": "FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.38/",
+    "author": [
+      {
+        "literal": "Gen Li"
+      },
+      {
+        "literal": "Peiyu Liu"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.38"
+  },
+  {
+    "id": "acl:2026.acl-long.103",
+    "title": "ChatR1: Reinforcement Learning for Conversational Reasoning and Retrieval Augmented Question Answering",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.103/",
+    "author": [
+      {
+        "literal": "Simon Lupart"
+      },
+      {
+        "literal": "Mohammad Aliannejadi"
+      },
+      {
+        "literal": "Evangelos Kanoulas"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.103"
+  },
+  {
+    "id": "acl:2026.acl-long.177",
+    "title": "UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.177/",
+    "author": [
+      {
+        "literal": "Woongyeong Yeo"
+      },
+      {
+        "literal": "Kangsan Kim"
+      },
+      {
+        "literal": "Soyeong Jeong"
+      },
+      {
+        "literal": "Jinheon Baek"
+      },
+      {
+        "literal": "Sung Ju Hwang"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.177"
+  },
+  {
+    "id": "acl:2026.acl-long.189",
+    "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.189/",
+    "author": [
+      {
+        "literal": "Dongqi Liu"
+      },
+      {
+        "literal": "Hang Ding"
+      },
+      {
+        "literal": "Qiming Feng"
+      },
+      {
+        "literal": "Xurong Xie"
+      },
+      {
+        "literal": "Zhucun Xue"
+      },
+      {
+        "literal": "Chengjie Wang"
+      },
+      {
+        "literal": "Jian Li"
+      },
+      {
+        "literal": "Jiangning Zhang"
+      },
+      {
+        "literal": "Yabiao Wang"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.189"
+  },
+  {
+    "id": "acl:2026.acl-long.282",
+    "title": "CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.282/",
+    "author": [
+      {
+        "literal": "Yee Man Choi"
+      },
+      {
+        "literal": "Xuehang Guo"
+      },
+      {
+        "literal": "Yi R. Fung"
+      },
+      {
+        "literal": "Qingyun Wang"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.282"
+  },
+  {
+    "id": "acl:2026.acl-long.445",
+    "title": "TRACE: Traversal Retrieval-Augmented Chain of Evidence for Document Understanding",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "ACL (Long Papers)",
+    "URL": "https://aclanthology.org/2026.acl-long.445/",
+    "author": [
+      {
+        "literal": "Liqi He"
+      },
+      {
+        "literal": "Zuchao Li"
+      },
+      {
+        "literal": "Hao Huang"
+      },
+      {
+        "literal": "Ping Wang"
+      }
+    ],
+    "DOI": "10.18653/v1/2026.acl-long.445"
+  },
+  {
+    "id": "acl:2025.emnlp-main.33",
+    "title": "Training a Utility-based Retriever Through Shared Context Attribution for Retrieval-Augmented Language Models",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "EMNLP (Main Conference)",
+    "URL": "https://aclanthology.org/2025.emnlp-main.33/",
+    "author": [
+      {
+        "literal": "Yilong Xu"
+      },
+      {
+        "literal": "Jinhua Gao"
+      },
+      {
+        "literal": "Xiaoming Yu"
+      },
+      {
+        "literal": "Yuanhai Xue"
+      },
+      {
+        "literal": "Baolong Bi"
+      },
+      {
+        "literal": "Huawei Shen (沈华伟)"
+      },
+      {
+        "literal": "Xueqi Cheng (程学旗)"
+      }
+    ],
+    "DOI": "10.18653/v1/2025.emnlp-main.33"
+  },
+  {
+    "id": "acl:2025.emnlp-main.95",
+    "title": "Unstructured Evidence Attribution for Long Context Query Focused Summarization",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "EMNLP (Main Conference)",
+    "URL": "https://aclanthology.org/2025.emnlp-main.95/",
+    "author": [
+      {
+        "literal": "Dustin Wright"
+      },
+      {
+        "literal": "Zain Muhammad Mujahid"
+      },
+      {
+        "literal": "Lu Wang"
+      },
+      {
+        "literal": "Isabelle Augenstein"
+      },
+      {
+        "literal": "David Jurgens"
+      }
+    ],
+    "DOI": "10.18653/v1/2025.emnlp-main.95"
+  },
+  {
+    "id": "acl:2025.emnlp-main.365",
+    "title": "InfoGain-RAG: Boosting Retrieval-Augmented Generation through Document Information Gain-based Reranking and Filtering",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "EMNLP (Main Conference)",
+    "URL": "https://aclanthology.org/2025.emnlp-main.365/",
+    "author": [
+      {
+        "literal": "Zihan Wang"
+      },
+      {
+        "literal": "Zihan Liang"
+      },
+      {
+        "literal": "Zhou Shao"
+      },
+      {
+        "literal": "Yufei Ma"
+      },
+      {
+        "literal": "Huangyu Dai"
+      },
+      {
+        "literal": "Ben Chen"
+      },
+      {
+        "literal": "Lingtao Mao"
+      },
+      {
+        "literal": "Chenyi Lei"
+      },
+      {
+        "literal": "Yuqing Ding"
+      },
+      {
+        "literal": "Han Li"
+      }
+    ],
+    "DOI": "10.18653/v1/2025.emnlp-main.365"
+  },
+  {
+    "id": "arXiv:2602.00296",
+    "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+    "type": "report",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2602.00296",
+    "author": [
+      {
+        "literal": "Wang, Ziqi"
+      },
+      {
+        "literal": "Zhu, Xi"
+      },
+      {
+        "literal": "Lin, Shuhang"
+      },
+      {
+        "literal": "Xue, Haochen"
+      },
+      {
+        "literal": "Guo, Minghao"
+      },
+      {
+        "literal": "Zhang, Yongfeng"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:abbahaddou25a",
+    "title": "Graph Neural Network Generalization With Gaussian Mixture Model Based Augmentation",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/abbahaddou25a.html",
+    "author": [
+      {
+        "literal": "Yassine Abbahaddou"
+      },
+      {
+        "literal": "Fragkiskos D. Malliaros"
+      },
+      {
+        "literal": "Johannes F. Lutzeyer"
+      },
+      {
+        "literal": "Amine M. Aboussalah"
+      },
+      {
+        "literal": "Michalis Vazirgiannis"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:agarwal25c",
+    "title": "FedECADO: A Dynamical System Model of Federated Learning",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/agarwal25c.html",
+    "author": [
+      {
+        "literal": "Aayushya Agarwal"
+      },
+      {
+        "literal": "Gauri Joshi"
+      },
+      {
+        "literal": "Lawrence Pileggi"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:alkhouri25b",
+    "title": "SITCOM: Step-wise Triple-Consistent Diffusion Sampling For Inverse Problems",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/alkhouri25b.html",
+    "author": [
+      {
+        "literal": "Ismail Alkhouri"
+      },
+      {
+        "literal": "Shijun Liang"
+      },
+      {
+        "literal": "Cheng-Han Huang"
+      },
+      {
+        "literal": "Jimmy Dai"
+      },
+      {
+        "literal": "Qing Qu"
+      },
+      {
+        "literal": "Saiprasad Ravishankar"
+      },
+      {
+        "literal": "Rongrong Wang"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:arad25a",
+    "title": "Improving Multi-Class Calibration through Normalization-Aware Isotonic Techniques",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/arad25a.html",
+    "author": [
+      {
+        "literal": "Alon Arad"
+      },
+      {
+        "literal": "Saharon Rosset"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:areces25a",
+    "title": "Online Conformal Prediction via Online Optimization",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/areces25a.html",
+    "author": [
+      {
+        "literal": "Felipe Areces"
+      },
+      {
+        "literal": "Christopher Mohri"
+      },
+      {
+        "literal": "Tatsunori Hashimoto"
+      },
+      {
+        "literal": "John Duchi"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:busbridge25a",
+    "title": "Distillation Scaling Laws",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/busbridge25a.html",
+    "author": [
+      {
+        "literal": "Dan Busbridge"
+      },
+      {
+        "literal": "Amitis Shidani"
+      },
+      {
+        "literal": "Floris Weers"
+      },
+      {
+        "literal": "Jason Ramapuram"
+      },
+      {
+        "literal": "Etai Littwin"
+      },
+      {
+        "literal": "Russell Webb"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:buitrago25a",
+    "title": "Understanding and Improving Length Generalization in Recurrent Models",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/buitrago25a.html",
+    "author": [
+      {
+        "literal": "Ricardo Buitrago"
+      },
+      {
+        "literal": "Albert Gu"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:chavhan25a",
+    "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/chavhan25a.html",
+    "author": [
+      {
+        "literal": "Ruchika Chavhan"
+      },
+      {
+        "literal": "Abhinav Mehrotra"
+      },
+      {
+        "literal": "Malcolm Chadwick"
+      },
+      {
+        "literal": "Alberto Gil Couto Pimentel Ramos"
+      },
+      {
+        "literal": "Luca Morreale"
+      },
+      {
+        "literal": "Mehdi Noroozi"
+      },
+      {
+        "literal": "Sourav Bhattacharya"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:fuhrer25a",
+    "title": "Gradient Boosting Reinforcement Learning",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/fuhrer25a.html",
+    "author": [
+      {
+        "literal": "Benjamin Fuhrer"
+      },
+      {
+        "literal": "Chen Tessler"
+      },
+      {
+        "literal": "Gal Dalal"
+      }
+    ]
+  },
+  {
+    "id": "pmlr:v267:gao25i",
+    "title": "Model Uncertainty Quantification by Conformal Prediction in Continual Learning",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICML (PMLR 267)",
+    "URL": "https://proceedings.mlr.press/v267/gao25i.html",
+    "author": [
+      {
+        "literal": "Rui Gao"
+      },
+      {
+        "literal": "Weiwei Liu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:diaa",
+    "title": "FastLloyd: Federated, Accurate, Secure, and Tunable k-Means Clustering with Differential Privacy",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/diaa",
+    "author": [
+      {
+        "literal": "Abdulrahman Diaa"
+      },
+      {
+        "literal": "Thomas Humphries"
+      },
+      {
+        "literal": "Florian Kerschbaum"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:he-xingyu",
+    "title": "Addressing Sensitivity Distinction in Local Differential Privacy: A General Utility-Optimized Framework",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/he-xingyu",
+    "author": [
+      {
+        "literal": "Xingyu He"
+      },
+      {
+        "literal": "Youwen Zhu"
+      },
+      {
+        "literal": "Rongke Liu"
+      },
+      {
+        "literal": "Gaoning Pan"
+      },
+      {
+        "literal": "Changyu Dong"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:fang",
+    "title": "Further Study on Frequency Estimation under Local Differential Privacy",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/fang",
+    "author": [
+      {
+        "literal": "Huiyu Fang"
+      },
+      {
+        "literal": "Liquan Chen"
+      },
+      {
+        "literal": "Suhui Liu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:agarwal-shubham",
+    "title": "\"I have no idea how to make it safer\": Studying Security and Privacy Mindsets of Browser Extension Developers",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+    "author": [
+      {
+        "literal": "Shubham Agarwal"
+      },
+      {
+        "literal": "Rafael Mrowczynski"
+      },
+      {
+        "literal": "Maria Hellenthal"
+      },
+      {
+        "literal": "Ben Stock"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:wang-zhiqiang",
+    "title": "Task-Oriented Training Data Privacy Protection for Cloud-based Model Training",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/wang-zhiqiang",
+    "author": [
+      {
+        "literal": "Zhiqiang Wang"
+      },
+      {
+        "literal": "Jiahui Hou"
+      },
+      {
+        "literal": "Haifeng Sun"
+      },
+      {
+        "literal": "Jingmiao Zhang"
+      },
+      {
+        "literal": "Yunhao Yao"
+      },
+      {
+        "literal": "Haikuo Yu"
+      },
+      {
+        "literal": "Xiang-Yang Li"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:hausladen",
+    "title": "Websites' Global Privacy Control Compliance at Scale and over Time",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+    "author": [
+      {
+        "literal": "Katherine Hausladen"
+      },
+      {
+        "literal": "Oliver Wang"
+      },
+      {
+        "literal": "Sophie Eng"
+      },
+      {
+        "literal": "Jocelyn Wang"
+      },
+      {
+        "literal": "Francisca Wijaya"
+      },
+      {
+        "literal": "Matthew May"
+      },
+      {
+        "literal": "Sebastian Zimmeck"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:netter",
+    "title": "A Stakeholder-Based Framework to Highlight Tensions when Implementing Privacy Features",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+    "author": [
+      {
+        "literal": "Julia Netter"
+      },
+      {
+        "literal": "Tim Nelson"
+      },
+      {
+        "literal": "Skyler Austen"
+      },
+      {
+        "literal": "Eva Lau"
+      },
+      {
+        "literal": "Colton Rusch"
+      },
+      {
+        "literal": "Malte Schwarzkopf"
+      },
+      {
+        "literal": "Kathi Fisler"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:song-lushan",
+    "title": "Suda: An Efficient and Secure Unbalanced Data Alignment Framework for Vertical Privacy-Preserving Machine Learning",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/song-lushan",
+    "author": [
+      {
+        "literal": "Lushan Song"
+      },
+      {
+        "literal": "Qizhi Zhang"
+      },
+      {
+        "literal": "Yu Lin"
+      },
+      {
+        "literal": "Haoyu Niu"
+      },
+      {
+        "literal": "Daode Zhang"
+      },
+      {
+        "literal": "Zheng Qu"
+      },
+      {
+        "literal": "Weili Han"
+      },
+      {
+        "literal": "Jue Hong"
+      },
+      {
+        "literal": "Quanwei Cai"
+      },
+      {
+        "literal": "Ye Wu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:zhang-jingmiao",
+    "title": "SpeechGuard: Recoverable and Customizable Speech Privacy Protection",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+    "author": [
+      {
+        "literal": "Jingmiao Zhang"
+      },
+      {
+        "literal": "Suyuan Liu"
+      },
+      {
+        "literal": "Jiahui Hou"
+      },
+      {
+        "literal": "Zhiqiang Wang"
+      },
+      {
+        "literal": "Haikuo Yu"
+      },
+      {
+        "literal": "Xiang-Yang Li"
+      }
+    ]
+  },
+  {
+    "id": "usenix:security25:xie",
+    "title": "Evaluating Privacy Policies under Modern Privacy Laws At Scale: An LLM-Based Automated Approach",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX Security",
+    "URL": "https://www.usenix.org/conference/usenixsecurity25/presentation/xie",
+    "author": [
+      {
+        "literal": "Qinge Xie"
+      },
+      {
+        "literal": "Karthik Ramakrishnan"
+      },
+      {
+        "literal": "Frank Li"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:chang",
+    "title": "Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/chang",
+    "author": [
+      {
+        "literal": "Zihao Chang"
+      },
+      {
+        "literal": "Jiaqi Zhu"
+      },
+      {
+        "literal": "Haifeng Sun"
+      },
+      {
+        "literal": "Yunlong Xie"
+      },
+      {
+        "literal": "Kan Shi"
+      },
+      {
+        "literal": "Ninghui Sun"
+      },
+      {
+        "literal": "Yungang Bao"
+      },
+      {
+        "literal": "Sa Wang"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:barcelona-pons",
+    "title": "Burst Computing: Quick, Sudden, Massively Parallel Processing on Serverless Resources",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+    "author": [
+      {
+        "literal": "Daniel Barcelona-Pons"
+      },
+      {
+        "literal": "Aitor Arjona"
+      },
+      {
+        "literal": "Pedro García-López"
+      },
+      {
+        "literal": "Enrique Molina-Giménez"
+      },
+      {
+        "literal": "Stepan Klymonchuk"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:fan",
+    "title": "GPREEMPT: GPU Preemptive Scheduling Made General and Efficient",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/fan",
+    "author": [
+      {
+        "literal": "Ruwen Fan"
+      },
+      {
+        "literal": "Tingxu Ren"
+      },
+      {
+        "literal": "Minhui Xie"
+      },
+      {
+        "literal": "Shiwei Gao"
+      },
+      {
+        "literal": "Jiwu Shu"
+      },
+      {
+        "literal": "Youyou Lu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:qiu",
+    "title": "HotRAP: Hot Record Retention and Promotion for LSM-trees with Tiered Storage",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/qiu",
+    "author": [
+      {
+        "literal": "Jiansheng Qiu"
+      },
+      {
+        "literal": "Fangzhou Yuan"
+      },
+      {
+        "literal": "Mingyu Gao"
+      },
+      {
+        "literal": "Huanchen Zhang"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:pan",
+    "title": "SolFS: An Operation-Log Versioning File System for Hash-free Efficient Mobile Cloud Backup",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/pan",
+    "author": [
+      {
+        "literal": "Riwei Pan"
+      },
+      {
+        "literal": "Yu Liang"
+      },
+      {
+        "literal": "Lei Li"
+      },
+      {
+        "literal": "Hongchao Du"
+      },
+      {
+        "literal": "Tei-Wei Kuo"
+      },
+      {
+        "literal": "Chun Jason Xue"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:huang-rongji",
+    "title": "Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+    "author": [
+      {
+        "literal": "Rongji Huang"
+      },
+      {
+        "literal": "Xiangzhe Wang"
+      },
+      {
+        "literal": "Xiaofeng Yan"
+      },
+      {
+        "literal": "Lei Fan"
+      },
+      {
+        "literal": "Guangtao Xue"
+      },
+      {
+        "literal": "Shengyun Liu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:lu",
+    "title": "Fast Distributed Transactions for RDMA-based Disaggregated Memory",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/lu",
+    "author": [
+      {
+        "literal": "Haodi Lu"
+      },
+      {
+        "literal": "Haikun Liu"
+      },
+      {
+        "literal": "Yujian Zhang"
+      },
+      {
+        "literal": "Zhuohui Duan"
+      },
+      {
+        "literal": "Xiaofei Liao"
+      },
+      {
+        "literal": "Hai Jin"
+      },
+      {
+        "literal": "Yu Zhang"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:dong",
+    "title": "Understanding and Detecting Fail-Slow Hardware Failure Bugs in Cloud Systems",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/dong",
+    "author": [
+      {
+        "literal": "Gen Dong"
+      },
+      {
+        "literal": "Yu Hua"
+      },
+      {
+        "literal": "Yongle Zhang"
+      },
+      {
+        "literal": "Zhangyu Chen"
+      },
+      {
+        "literal": "Menglei Chen"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:lian",
+    "title": "Universal Checkpointing: A Flexible and Efficient Distributed Checkpointing System for Large-Scale DNN Training with Reconfigurable Parallelism",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/lian",
+    "author": [
+      {
+        "literal": "Xinyu Lian"
+      },
+      {
+        "literal": "Sam Ade Jacobs"
+      },
+      {
+        "literal": "Lev Kurilenko"
+      },
+      {
+        "literal": "Masahiro Tanaka"
+      },
+      {
+        "literal": "Stas Bekman"
+      },
+      {
+        "literal": "Olatunji Ruwase"
+      },
+      {
+        "literal": "Minjia Zhang"
+      }
+    ]
+  },
+  {
+    "id": "usenix:atc25:zhao-jianjun",
+    "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "USENIX ATC",
+    "URL": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+    "author": [
+      {
+        "literal": "Jianjun Zhao"
+      },
+      {
+        "literal": "Haikun Liu"
+      },
+      {
+        "literal": "Shuhao Zhang"
+      },
+      {
+        "literal": "Haodi Lu"
+      },
+      {
+        "literal": "Yancan Mao"
+      },
+      {
+        "literal": "Zhuohui Duan"
+      },
+      {
+        "literal": "Xiaofei Liao"
+      },
+      {
+        "literal": "Hai Jin"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:chen-jiayi",
+    "title": "UNUM: A New Framework for Network Control",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/chen-jiayi",
+    "author": [
+      {
+        "literal": "Jiayi Chen"
+      },
+      {
+        "literal": "Nihal Sharma"
+      },
+      {
+        "literal": "Debajit Chakraborty"
+      },
+      {
+        "literal": "Saurabh Agarwal"
+      },
+      {
+        "literal": "Jeffrey Zhou"
+      },
+      {
+        "literal": "Aditya Akella"
+      },
+      {
+        "literal": "Sanjay Shakkottai"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:guo-fengqian",
+    "title": "BLADE: Adaptive Wi-Fi Contention Control for Next-Generation Real-Time Communication",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+    "author": [
+      {
+        "literal": "Fengqian Guo"
+      },
+      {
+        "literal": "Yuhan Zhou"
+      },
+      {
+        "literal": "Longwei Jiang"
+      },
+      {
+        "literal": "Congcong Miao"
+      },
+      {
+        "literal": "Yuxin Liu"
+      },
+      {
+        "literal": "Chenren Xu"
+      },
+      {
+        "literal": "Hancheng Lu"
+      },
+      {
+        "literal": "Chang Wen Chen"
+      },
+      {
+        "literal": "Yaxiong Xie"
+      },
+      {
+        "literal": "Honghao Liu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:miao",
+    "title": "MirrorNet: High-fidelity and Scalable Network Emulation for Software-defined WAN",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/miao",
+    "author": [
+      {
+        "literal": "Congcong Miao"
+      },
+      {
+        "literal": "Yuejie Wang"
+      },
+      {
+        "literal": "Jianming Wang"
+      },
+      {
+        "literal": "Xuefeng Ji"
+      },
+      {
+        "literal": "Guozhi Shan"
+      },
+      {
+        "literal": "Sirui Li"
+      },
+      {
+        "literal": "Pan Fang"
+      },
+      {
+        "literal": "Yanke Zhang"
+      },
+      {
+        "literal": "Jialin Li"
+      },
+      {
+        "literal": "Xianneng Zou"
+      },
+      {
+        "literal": "Guyue Liu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:liu-jia",
+    "title": "Decoding RSSI Compression in RFID: Dynamic RCS Modeling and Tag-Intrinsic Power Metrics for Reliable Backscatter Networks",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/liu-jia",
+    "author": [
+      {
+        "literal": "Jia Liu"
+      },
+      {
+        "literal": "Yifei Ma"
+      },
+      {
+        "literal": "Xingyu Chen"
+      },
+      {
+        "literal": "Haipeng Dai"
+      },
+      {
+        "literal": "He Huang"
+      },
+      {
+        "literal": "Zihao Lin"
+      },
+      {
+        "literal": "Wei Zheng"
+      },
+      {
+        "literal": "Junzhao Du"
+      },
+      {
+        "literal": "Guihai Chen"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:fan",
+    "title": "Bifrost: Alibaba's Next-Generation VPC Network with High-Performance Multipath Reliable Transport",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/fan",
+    "author": [
+      {
+        "literal": "Zihao Fan"
+      },
+      {
+        "literal": "Xing Li"
+      },
+      {
+        "literal": "Ye Yang"
+      },
+      {
+        "literal": "Bo Jiang"
+      },
+      {
+        "literal": "Bowen Yang"
+      },
+      {
+        "literal": "Yilong Lv"
+      },
+      {
+        "literal": "Yuke Hong"
+      },
+      {
+        "literal": "Yinian Zhou"
+      },
+      {
+        "literal": "Junnan Cai"
+      },
+      {
+        "literal": "Jiayue Xu"
+      },
+      {
+        "literal": "Yunrui Hu"
+      },
+      {
+        "literal": "Zhao Gao"
+      },
+      {
+        "literal": "Ke Sun"
+      },
+      {
+        "literal": "Yimin Liu"
+      },
+      {
+        "literal": "Xiangdong Zhang"
+      },
+      {
+        "literal": "Enge Song"
+      },
+      {
+        "literal": "Jianyuan Lu"
+      },
+      {
+        "literal": "Xiaoqing Sun"
+      },
+      {
+        "literal": "Shize Zhang"
+      },
+      {
+        "literal": "Haonan Li"
+      },
+      {
+        "literal": "Mingxin Li"
+      },
+      {
+        "literal": "Changgang Zheng"
+      },
+      {
+        "literal": "Yang Song"
+      },
+      {
+        "literal": "Jun Liang"
+      },
+      {
+        "literal": "Biao Lyu"
+      },
+      {
+        "literal": "Rong Wen"
+      },
+      {
+        "literal": "Zhigang Zong"
+      },
+      {
+        "literal": "Shunmin Zhu"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:chen-xiang",
+    "title": "SketchPipe: Toward Accurate Sketch-based Network Measurement on Multi-Pipeline Switches with Splitless Sketch Placement",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/chen-xiang",
+    "author": [
+      {
+        "literal": "Xiang Chen"
+      },
+      {
+        "literal": "Longlong Zhu"
+      },
+      {
+        "literal": "Linying Zheng"
+      },
+      {
+        "literal": "Hongyang Du"
+      },
+      {
+        "literal": "Dong Zhang"
+      },
+      {
+        "literal": "Jianshan Zhang"
+      },
+      {
+        "literal": "Xuan Liu"
+      },
+      {
+        "literal": "Qun Huang"
+      },
+      {
+        "literal": "Dusit Niyato"
+      },
+      {
+        "literal": "Haifeng Zhou"
+      },
+      {
+        "literal": "Chunming Wu"
+      },
+      {
+        "literal": "Hongyan Liu"
+      },
+      {
+        "literal": "Kui Ren"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:lei-syncwise",
+    "title": "SyncWise: Error-Aware Time Synchronization for Reconfigurable Data Center Networks",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+    "author": [
+      {
+        "literal": "Yiming Lei"
+      },
+      {
+        "literal": "Jialong Li"
+      },
+      {
+        "literal": "Zhengqing Liu"
+      },
+      {
+        "literal": "Raj Joshi"
+      },
+      {
+        "literal": "Yiting Xia"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:lee",
+    "title": "QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/lee",
+    "author": [
+      {
+        "literal": "Goodsol Lee"
+      },
+      {
+        "literal": "Junhong Min"
+      },
+      {
+        "literal": "Seyeon Kim"
+      },
+      {
+        "literal": "Juheon Yi"
+      },
+      {
+        "literal": "Kwang Taik Kim"
+      },
+      {
+        "literal": "Mung Chiang"
+      },
+      {
+        "literal": "Sangtae Ha"
+      },
+      {
+        "literal": "Kyunghan Lee"
+      },
+      {
+        "literal": "Saewoong Bahk"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:kataria",
+    "title": "Learning to Tune Optical WANs: A Field Deployment of Noise Models in Optical Networks",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/kataria",
+    "author": [
+      {
+        "literal": "Bhaskar Kataria"
+      },
+      {
+        "literal": "Howard Hua"
+      },
+      {
+        "literal": "Andrea D Amico"
+      },
+      {
+        "literal": "Bill Owens"
+      },
+      {
+        "literal": "Rachee Singh"
+      }
+    ]
+  },
+  {
+    "id": "usenix:nsdi26:mishra",
+    "title": "Managing Congestion Control Heterogeneity on the Internet with Approximate Performance Isolation",
+    "type": "paper-conference",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "USENIX NSDI",
+    "URL": "https://www.usenix.org/conference/nsdi26/presentation/mishra",
+    "author": [
+      {
+        "literal": "Ayush Mishra"
+      },
+      {
+        "literal": "Archit Bhatnagar"
+      },
+      {
+        "literal": "Yixuan Zhang"
+      },
+      {
+        "literal": "Ben Leong"
+      },
+      {
+        "literal": "Ya Gao"
+      },
+      {
+        "literal": "Raj Joshi"
+      }
+    ]
+  }
+]

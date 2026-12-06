@@ -1,0 +1,367 @@
+{
+  "schema": "exploratory-context-workload-v2",
+  "parent_run": "2026-12-06T071019962344+0000-01e26082da",
+  "parent_seal_sha256": "0b749e913e3b798cde42450d6e65c40d0e1129deb6cc1446d1c6535c235898fc",
+  "sampling_code_sha256": "992e718ab86d4170d6fc5c58f202db8a61d21aedbc7f400d5a2074ccf886b80d",
+  "joint_pool": 102,
+  "seed": 42049,
+  "parent_unique_sample": 29,
+  "unique_sample": 39,
+  "joint_evidence_selected": 13,
+  "joint_draw": 10,
+  "new_joint_contexts": 10,
+  "judgments_populated": 0,
+  "git": {
+    "branch": "research/phase-1-correctness",
+    "commit": "098d267c5c5f47c5997affb9e3818b6a9ccc749e",
+    "status_porcelain_normal": [
+      " M .gitignore",
+      " M app/adaptive/analyze_features.py",
+      " M app/adaptive/build_feature_dataset.py",
+      " M app/adaptive/features.py",
+      " M app/adaptive/router.py",
+      " M app/adaptive/test_router.py",
+      " M app/chunking/text_splitter.py",
+      " M app/embeddings/embedder.py",
+      " M app/evaluation/evaluate_retrievers.py",
+      " M app/evaluation/generate_questions.py",
+      " M app/evaluation/inspect_questions.py",
+      " M app/evaluation/prepare_evaluation_dataset.py",
+      " M app/generation/factory.py",
+      " M app/generation/groq_provider.py",
+      " M app/rag/pipeline.py",
+      " M app/rag/test_pipeline.py",
+      " M app/retrieval/bm25_retriever.py",
+      " M app/retrieval/corpus.py",
+      " M app/retrieval/dense_retriever.py",
+      " M app/retrieval/hybrid_retriever.py",
+      " M app/retrieval/verify_corpus.py",
+      " M data/evaluation/adaptive_questions.json",
+      " M data/evaluation/adaptive_results.json",
+      " M data/evaluation/evaluate_retrievers.py",
+      " M data/evaluation/feature_dataset.json",
+      " M data/evaluation_runs.jsonl",
+      " M requirements.txt",
+      "?? PHASE2-METHODOLOGY.md",
+      "?? PHASE3A-BENCHMARK-DESIGN.md",
+      "?? PHASE3C-INDEXING.md",
+      "?? PHASE4A-QUERY-ROUTING.md",
+      "?? PHASE4BC-ADAPTIVE-RAG.md",
+      "?? PHASE4D-EXPLORATORY-RETRIEVAL.md",
+      "?? REPRODUCIBILITY.md",
+      "?? app/adaptive/CopyCheck.py",
+      "?? app/adaptive/feature_dataset.py",
+      "?? app/adaptive/query_features.py",
+      "?? app/adaptive/query_routing.py",
+      "?? app/adaptive/routing_objectives.py",
+      "?? app/benchmark_data/",
+      "?? app/evaluation/analysis.py",
+      "?? app/evaluation/benchmark.py",
+      "?? app/evaluation/context_review.py",
+      "?? app/evaluation/exploratory_data.py",
+      "?? app/evaluation/exploratory_metrics.py",
+      "?? app/evaluation/exploratory_report.py",
+      "?? app/evaluation/local_retrieval.py",
+      "?? app/evaluation/metrics.py",
+      "?? app/evaluation/phase4d.py",
+      "?? app/evaluation/reporting.py",
+      "?? app/evaluation/review_workload.py",
+      "?? app/evaluation/run_manifest.py",
+      "?? app/evaluation/sufficiency_metrics.py",
+      "?? app/evaluation/timing.py",
+      "?? app/generation/grounded.py",
+      "?? app/generation/structured.py",
+      "?? app/rag/adaptive_pipeline.py",
+      "?? app/rag/comparators.py",
+      "?? app/rag/escalation.py",
+      "?? app/rag/evidence_context.py",
+      "?? app/rag/query_routed.py",
+      "?? app/rag/sufficiency.py",
+      "?? app/research_config.py",
+      "?? app/retrieval/existing_index.py",
+      "?? data/benchmarks/",
+      "?? data/evaluation/candidate_questions.json",
+      "?? data/experiments/",
+      "?? docs/",
+      "?? environment-snapshot.json",
+      "?? requirements-dev.txt",
+      "?? tests/"
+    ],
+    "staged": []
+  },
+  "selected": [
+    {
+      "context_id": "0bb518fd6897e9093ecffadcc6770641b1c91f165a20f5637cf075bc0d42fcff",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "0c8de78e8e4f124037709f24133c433893b0e67e1e49f384fe54c97d1ad4b494",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "0ebe7525c45aea164f953645fcc5cdc21ab327d5dd921188f4136efcfef567c5",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "10856672957a1d016e04e1d29782a3b8dc70557f3b63be51db691c1c34575bca",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "10c42ba09257976fe8e9d919bb82f6af2bdf32e035bbc83d7430fb97ef341cf9",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "17131d4b92d04c39976eea722fea22087a1058f3a7fcca1277dec2f3b2ef4f50",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "17638fc62bab85d8b8ea187c1131acc53ff8e97ecbf73e95be088ca31037412a",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "1987c83c3d1e540ccdf46ca2d84d2f2c663acec829723020599341d9ad0860ac",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "19a876fa1793cd2d2aab6cc391a6c893d763e2275abaf633fb05675c2c5ef1a4",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "1c492eb9b4fffb04e2425cfd2466ed4e0373dd2927e333e362fbc11ed6e55ba0",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "244c2abcf38aa9936b45f28ddc4b544d4009ed9f241acf2fb707ab92f0c95182",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.03316749585406298
+    },
+    {
+      "context_id": "28805621fb578ccc8994c54c7541b0976fda95b90fe7a569f317d05fcfede304",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.03316749585406298
+    },
+    {
+      "context_id": "2ba6c01ffadd9892bd92ac5c1566c209143510860577e2eac95977e81ce61924",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "2c7cfc5b3a332a259e80c9770d575fd7a6582f5bbf76c77cf82e0436da4aa474",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "2d2d8fdf29f31e0c58a442c91ea1aad8e1a90b6a85dc39087fcd764c528f50c5",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "4e626f0fdea9c727e2704848261d059a52a46bff0fbbf6a5d6e3bff947aefa5b",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "4ec7a1bda3fcf7532ec5742465b8ae83166e603e5649dde0b851842eff6a9410",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "512d599c375d8d28c5855f1bfe5568e23a07ce5399926f61ebdc0a02bb69c4a5",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "573518aa18acb45a671a9354e68383c111b7370c3438759c11243cc37491cfae",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "5a07181288a983b1046fe17801b0ef8982296859883ca52df9a015194d75b500",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.03316749585406298
+    },
+    {
+      "context_id": "5ebbe1a2b103f1d1f82698f1a0350ac350925a54249bbf07c2ef83f1224c278a",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "624ece9e5408713b3fd1150fcab8e7b47c99333d5e8da320f5a06da2dbbe8676",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "73f558869a28d040af82b184c2683dd05fe1f6a1755e2f73ab5e0ae416d287c9",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "755aea4fd63d06f9f57d26e8765013783765f43261061fa38109096f422916cb",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "780b87afeb45a3dcaf350a2a1ce036c7959730b6d39e4acedd30248093d34527",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "818bbc437746d193b3efff9bd8d1915777af6c856571a0c5ad687df18a239043",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "8c2a0fbdf3a5857f41f5e220d1374806b7ea247f00cb36eb676481156eec70ad",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.03316749585406298
+    },
+    {
+      "context_id": "97786c8d864501b5e20e4e99fd01bef1db421f53caa80ac136f9e51b1ece9450",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "ad3ab0a5b0225ec4dd81676b4762669628ba31f6653690fa3464a2298e5d1b07",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "afad0ac0656a4d14a5d4f4308194724146109ade7e2c3374cd3fd09ddf7048e1",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "c13ff18b1e7a7c32b4e21908be01fe3a4b9e98963efd706654ce48389a19bc79",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.03316749585406298
+    },
+    {
+      "context_id": "c258004e00a61586e1e9d2639d603960d75cd20754b3cfe5a4d55ae14a026e8c",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "c483f086688b868319440c76eabfd66e67cb7de19630db26c523395cc83b980b",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "d4a326600fdbab9ee66638f67d7c8b82b40abd60b6fbc2194d9f83f9fbf6abe2",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    },
+    {
+      "context_id": "d99928503e0d211c7af1f556326fd1cdc3d15d4fbe82084d3b5c0000af20c87f",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "daa489b04ff7bed3476f4bcf1ac856d47ed489240ab386b44c4cf9df451efc10",
+      "parent_draw": false,
+      "joint_draw": true,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "e28544b70edb81aac11c29083e39586261b8a85fbac7992385256762c88e2183",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "e896bc7901124e92d885996aa6300dbf8afcef491c6f5d01d30b4fee5ee4e8ee",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": true,
+      "inclusion_probability": 0.14635257017908154
+    },
+    {
+      "context_id": "f779d2bf9d8608b5ccec2e97ed9f64f46e0eacd334023d9557e2b60c5a8e8719",
+      "parent_draw": true,
+      "joint_draw": false,
+      "joint_evidence": false,
+      "inclusion_probability": 0.0535648060681122
+    }
+  ]
+}

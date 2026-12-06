@@ -1,0 +1,3380 @@
+[
+  {
+    "local_filename": "3777378.pdf",
+    "sha256": "d3512d1ee6c8a106302765df89ef05a0779356cd0089831dd0128c615abb5639",
+    "file_bytes": 42079419,
+    "page_count": 52,
+    "usable_page_count": 52,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 220733,
+      "words": 32732,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 15
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 4505,
+        "words": 640,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 3963,
+        "words": 573,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 2715,
+        "words": 385,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 3941,
+        "words": 569,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 2483,
+        "words": 343,
+        "displayed_images": 6,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 3995,
+        "words": 605,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 3466,
+        "words": 581,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 2333,
+        "words": 386,
+        "displayed_images": 168,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 3239,
+        "words": 514,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 4726,
+        "words": 677,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 2879,
+        "words": 416,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 4120,
+        "words": 569,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 4085,
+        "words": 554,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 4420,
+        "words": 635,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 2963,
+        "words": 418,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 4355,
+        "words": 648,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 4193,
+        "words": 638,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 4253,
+        "words": 638,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 4366,
+        "words": 676,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 4215,
+        "words": 618,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 4413,
+        "words": 624,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 3383,
+        "words": 519,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 4426,
+        "words": 680,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 4056,
+        "words": 607,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 3192,
+        "words": 483,
+        "displayed_images": 64,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 4308,
+        "words": 619,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 4373,
+        "words": 639,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 4230,
+        "words": 642,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 4238,
+        "words": 630,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 30,
+        "characters": 3396,
+        "words": 490,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 31,
+        "characters": 2342,
+        "words": 392,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 32,
+        "characters": 3676,
+        "words": 517,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 33,
+        "characters": 4438,
+        "words": 622,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 34,
+        "characters": 4001,
+        "words": 591,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 35,
+        "characters": 3785,
+        "words": 545,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 36,
+        "characters": 3600,
+        "words": 533,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 37,
+        "characters": 3957,
+        "words": 545,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 38,
+        "characters": 4031,
+        "words": 548,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 39,
+        "characters": 5446,
+        "words": 821,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 40,
+        "characters": 5475,
+        "words": 824,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 41,
+        "characters": 5501,
+        "words": 832,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 42,
+        "characters": 5521,
+        "words": 839,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 43,
+        "characters": 5582,
+        "words": 851,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 44,
+        "characters": 5795,
+        "words": 884,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 45,
+        "characters": 5350,
+        "words": 814,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 46,
+        "characters": 5207,
+        "words": 777,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 47,
+        "characters": 5529,
+        "words": 827,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 48,
+        "characters": 5342,
+        "words": 783,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 49,
+        "characters": 5747,
+        "words": 859,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 50,
+        "characters": 5361,
+        "words": 825,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 51,
+        "characters": 5689,
+        "words": 858,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 52,
+        "characters": 4128,
+        "words": 629,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "31",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "39",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "40",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "41",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "42",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "43",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "44",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "45",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "46",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "47",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "48",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "49",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "50",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "51",
+        "detail": "3777378.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "52",
+        "detail": "3777378.pdf"
+      }
+    ],
+    "title": "Graph Retrieval-Augmented Generation: A Survey",
+    "authors": [
+      "Boci Peng",
+      "Yun Zhu",
+      "Yongchao Liu",
+      "Xiaohe Bo",
+      "Haizhou Shi",
+      "Chuntao Hong",
+      "Yan Zhang",
+      "Siliang Tang"
+    ],
+    "year": 2025,
+    "venue": "ACM Transactions on Information Systems",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Graph RAG survey",
+    "source_identifier": "10.1145/3777378",
+    "official_url": "https://dl.acm.org/doi/10.1145/3777378",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1145/3777378",
+    "publisher_registered_licenses": null,
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "3805774.pdf",
+    "sha256": "afb3844a75c3be9296a83bdb8c9407062cb1e3daa8e4a3da16a94caa84bc29b7",
+    "file_bytes": 2480561,
+    "page_count": 38,
+    "usable_page_count": 38,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 159650,
+      "words": 24117,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 10
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 2980,
+        "words": 413,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 4385,
+        "words": 662,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 3064,
+        "words": 459,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 2691,
+        "words": 398,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 4048,
+        "words": 613,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 3816,
+        "words": 578,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 4195,
+        "words": 621,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 4207,
+        "words": 664,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 4308,
+        "words": 696,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 4412,
+        "words": 686,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 1531,
+        "words": 236,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 4066,
+        "words": 622,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 3222,
+        "words": 497,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 3219,
+        "words": 525,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 2832,
+        "words": 460,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 3003,
+        "words": 482,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 4350,
+        "words": 680,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 4285,
+        "words": 659,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 4522,
+        "words": 688,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 4316,
+        "words": 663,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 3606,
+        "words": 523,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 4119,
+        "words": 628,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 3041,
+        "words": 402,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 2969,
+        "words": 511,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 4039,
+        "words": 606,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 4139,
+        "words": 643,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 4281,
+        "words": 671,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 4054,
+        "words": 629,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 5816,
+        "words": 837,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 30,
+        "characters": 5731,
+        "words": 842,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 31,
+        "characters": 5648,
+        "words": 833,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 32,
+        "characters": 5352,
+        "words": 792,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 33,
+        "characters": 5669,
+        "words": 816,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 34,
+        "characters": 5234,
+        "words": 783,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 35,
+        "characters": 5494,
+        "words": 796,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 36,
+        "characters": 5614,
+        "words": 811,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 37,
+        "characters": 5662,
+        "words": 812,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 38,
+        "characters": 5730,
+        "words": 880,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "29",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "30",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "31",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "32",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "33",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "34",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "35",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "36",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "37",
+        "detail": "3805774.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "38",
+        "detail": "3805774.pdf"
+      }
+    ],
+    "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+    "authors": [
+      "Yizheng Huang",
+      "Jimmy Xiangji Huang"
+    ],
+    "year": 2026,
+    "venue": "ACM Computing Surveys",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Retrieval-augmented text generation survey",
+    "source_identifier": "10.1145/3805774",
+    "official_url": "https://dl.acm.org/doi/10.1145/3805774",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1145/3805774",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by/4.0/legalcode"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "8119_RAGRouter_Bench_A_Dataset.pdf",
+    "sha256": "c62253b32ecabbac45d761877d13bebc3d26aede73a0e30b2cfc03a2a74700bb",
+    "file_bytes": 2678475,
+    "page_count": 32,
+    "usable_page_count": 32,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 107972,
+      "words": 17654,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 1
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 4115,
+        "words": 658,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 5192,
+        "words": 741,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 4357,
+        "words": 661,
+        "displayed_images": 11,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 4182,
+        "words": 619,
+        "displayed_images": 33,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 5510,
+        "words": 825,
+        "displayed_images": 5,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 5033,
+        "words": 951,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 4951,
+        "words": 806,
+        "displayed_images": 5,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 4604,
+        "words": 697,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 5543,
+        "words": 868,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 5535,
+        "words": 862,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 1599,
+        "words": 253,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 5075,
+        "words": 812,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 3191,
+        "words": 523,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 4465,
+        "words": 733,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 3882,
+        "words": 621,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 4229,
+        "words": 673,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 4376,
+        "words": 673,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 4388,
+        "words": 695,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 4570,
+        "words": 682,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 3718,
+        "words": 670,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 3853,
+        "words": 703,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 4062,
+        "words": 622,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 95,
+        "words": 14,
+        "displayed_images": 1,
+        "flags": [
+          "short_text"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 1767,
+        "words": 307,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 132,
+        "words": 19,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 117,
+        "words": 18,
+        "displayed_images": 2,
+        "flags": [
+          "short_text"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 1563,
+        "words": 293,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 1713,
+        "words": 284,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 106,
+        "words": 17,
+        "displayed_images": 2,
+        "flags": [
+          "short_text"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 30,
+        "characters": 84,
+        "words": 14,
+        "displayed_images": 1,
+        "flags": [
+          "short_text"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 31,
+        "characters": 2464,
+        "words": 705,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 32,
+        "characters": 3501,
+        "words": 635,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "9",
+        "detail": "8119_RAGRouter_Bench_A_Dataset.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "short_text",
+        "record": "23",
+        "detail": "8119_RAGRouter_Bench_A_Dataset.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "short_text",
+        "record": "26",
+        "detail": "8119_RAGRouter_Bench_A_Dataset.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "short_text",
+        "record": "29",
+        "detail": "8119_RAGRouter_Bench_A_Dataset.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "short_text",
+        "record": "30",
+        "detail": "8119_RAGRouter_Bench_A_Dataset.pdf"
+      }
+    ],
+    "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+    "authors": null,
+    "year": null,
+    "venue": null,
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Adaptive routing benchmark",
+    "source_identifier": "OpenReview:rkqlwYNaUp",
+    "official_url": "https://openreview.net/forum?id=rkqlwYNaUp",
+    "bibliographic_verification_url": "https://openreview.net/pdf?id=rkqlwYNaUp",
+    "publisher_registered_licenses": null,
+    "local_edition": "Anonymous submission; date and identity for these exact bytes are unverified",
+    "reused": false,
+    "suitability": "Do not treat the anonymous submission as a published edition. Use the independently identified public arXiv version as a new candidate.",
+    "public_related_version": "https://arxiv.org/abs/2602.00296"
+  },
+  {
+    "local_filename": "RAG2 IEEE.pdf",
+    "sha256": "160fb87d591921e6f0e007dacc27905341d13765f256cb9a8dbdacf71b3b9900",
+    "file_bytes": 727869,
+    "page_count": 1,
+    "usable_page_count": 0,
+    "extraction_status": "no_usable_text",
+    "text_statistics": {
+      "characters": 0,
+      "words": 0,
+      "empty_pages": 1,
+      "image_only_pages": 1,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 0
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 0,
+        "words": 0,
+        "displayed_images": 2,
+        "flags": [
+          "empty_text",
+          "image_only"
+        ],
+        "usable_by_heuristic": false
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "pdf_no_usable_text",
+        "record": "RAG2 IEEE.pdf",
+        "detail": "Review the source and extracted pages manually"
+      },
+      {
+        "severity": "warning",
+        "code": "empty_text",
+        "record": "1",
+        "detail": "RAG2 IEEE.pdf"
+      },
+      {
+        "severity": "warning",
+        "code": "image_only",
+        "record": "1",
+        "detail": "RAG2 IEEE.pdf"
+      }
+    ],
+    "title": "Enhancing the Precision and Interpretability of Retrieval-Augmented Generation (RAG) in Legal Technology: A Survey",
+    "authors": [
+      "Mahd Hindi",
+      "Linda Mohammed",
+      "Ommama Maaz",
+      "Abdulmalik Alwarafy"
+    ],
+    "year": 2025,
+    "venue": "IEEE Access",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Legal technology RAG survey",
+    "source_identifier": "10.1109/access.2025.3550145",
+    "official_url": "https://ieeexplore.ieee.org/document/10921633/",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1109/access.2025.3550145",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by/4.0/legalcode"
+    ],
+    "local_edition": "One-page image-only screenshot",
+    "reused": false,
+    "suitability": "Excluded: image-only screenshot; underlying survey is not primary research",
+    "official_full_text_url": "https://ieeexplore.ieee.org/iel8/6287639/10820123/10921633.pdf",
+    "full_text_access_note": "IEEE registered the version of record as CC BY 4.0. Automated publisher access may display an anti-bot challenge; no automated download or workaround was used."
+  },
+  {
+    "local_filename": "s00521-025-11666-9.pdf",
+    "sha256": "afabb5cb8d2784de1ba2d4749defb2c7833644b0b4247512a4118b4ede9ce77d",
+    "file_bytes": 1994836,
+    "page_count": 77,
+    "usable_page_count": 77,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 300018,
+      "words": 42949,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 1
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 3335,
+        "words": 451,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 3662,
+        "words": 469,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 3449,
+        "words": 450,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 3378,
+        "words": 432,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 2872,
+        "words": 365,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 2472,
+        "words": 307,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 1891,
+        "words": 261,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 3844,
+        "words": 544,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 3706,
+        "words": 483,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 3417,
+        "words": 466,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 1850,
+        "words": 267,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 3879,
+        "words": 536,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 767,
+        "words": 107,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 2603,
+        "words": 338,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 2759,
+        "words": 369,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 3284,
+        "words": 407,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 2714,
+        "words": 355,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 3813,
+        "words": 507,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 4419,
+        "words": 616,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 4494,
+        "words": 642,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 4997,
+        "words": 706,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 5073,
+        "words": 709,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 3981,
+        "words": 592,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 4767,
+        "words": 723,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 4004,
+        "words": 569,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 2212,
+        "words": 361,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 2129,
+        "words": 343,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 3564,
+        "words": 500,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 5058,
+        "words": 723,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 30,
+        "characters": 4718,
+        "words": 692,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 31,
+        "characters": 4513,
+        "words": 652,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 32,
+        "characters": 4759,
+        "words": 692,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 33,
+        "characters": 4722,
+        "words": 676,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 34,
+        "characters": 4048,
+        "words": 562,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 35,
+        "characters": 4095,
+        "words": 618,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 36,
+        "characters": 1608,
+        "words": 218,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 37,
+        "characters": 5049,
+        "words": 717,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 38,
+        "characters": 4676,
+        "words": 682,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 39,
+        "characters": 4733,
+        "words": 675,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 40,
+        "characters": 4856,
+        "words": 678,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 41,
+        "characters": 4173,
+        "words": 589,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 42,
+        "characters": 3713,
+        "words": 555,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 43,
+        "characters": 2578,
+        "words": 374,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 44,
+        "characters": 4872,
+        "words": 689,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 45,
+        "characters": 4561,
+        "words": 656,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 46,
+        "characters": 4737,
+        "words": 697,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 47,
+        "characters": 5010,
+        "words": 738,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 48,
+        "characters": 4865,
+        "words": 694,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 49,
+        "characters": 4941,
+        "words": 717,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 50,
+        "characters": 4991,
+        "words": 727,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 51,
+        "characters": 4982,
+        "words": 700,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 52,
+        "characters": 4984,
+        "words": 692,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 53,
+        "characters": 4874,
+        "words": 694,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 54,
+        "characters": 4710,
+        "words": 667,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 55,
+        "characters": 4818,
+        "words": 719,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 56,
+        "characters": 5010,
+        "words": 697,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 57,
+        "characters": 4864,
+        "words": 685,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 58,
+        "characters": 5041,
+        "words": 743,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 59,
+        "characters": 4726,
+        "words": 683,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 60,
+        "characters": 3693,
+        "words": 582,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 61,
+        "characters": 3713,
+        "words": 569,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 62,
+        "characters": 3385,
+        "words": 527,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 63,
+        "characters": 3522,
+        "words": 565,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 64,
+        "characters": 2921,
+        "words": 408,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 65,
+        "characters": 3839,
+        "words": 550,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 66,
+        "characters": 3922,
+        "words": 541,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 67,
+        "characters": 920,
+        "words": 132,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 68,
+        "characters": 3714,
+        "words": 483,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 69,
+        "characters": 3652,
+        "words": 480,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 70,
+        "characters": 3491,
+        "words": 462,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 71,
+        "characters": 3742,
+        "words": 491,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 72,
+        "characters": 4466,
+        "words": 669,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 73,
+        "characters": 4478,
+        "words": 747,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 74,
+        "characters": 4810,
+        "words": 799,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 75,
+        "characters": 4880,
+        "words": 791,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 76,
+        "characters": 5343,
+        "words": 834,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 77,
+        "characters": 907,
+        "words": 143,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "73",
+        "detail": "s00521-025-11666-9.pdf"
+      }
+    ],
+    "title": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+    "authors": [
+      "Mohamed Abo El-Enen",
+      "Sally Saad",
+      "Taymoor Nazmy"
+    ],
+    "year": 2025,
+    "venue": "Neural Computing and Applications",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Healthcare RAG survey",
+    "source_identifier": "10.1007/s00521-025-11666-9",
+    "official_url": "https://link.springer.com/10.1007/s00521-025-11666-9",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s00521-025-11666-9",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "s10462-026-11605-7.pdf",
+    "sha256": "93fe0a165f1ae423edc061899dd0c9faff0a5377c37fc13a6b440210adb389d9",
+    "file_bytes": 3475825,
+    "page_count": 53,
+    "usable_page_count": 53,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 190899,
+      "words": 29405,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 0
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 2269,
+        "words": 319,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 3687,
+        "words": 568,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 3491,
+        "words": 564,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 5775,
+        "words": 854,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 3757,
+        "words": 657,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 3432,
+        "words": 542,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 3389,
+        "words": 500,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 3549,
+        "words": 538,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 3243,
+        "words": 510,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 2073,
+        "words": 353,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 2148,
+        "words": 332,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 2948,
+        "words": 468,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 2630,
+        "words": 429,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 1712,
+        "words": 280,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 3070,
+        "words": 488,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 3732,
+        "words": 576,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 3035,
+        "words": 421,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 3455,
+        "words": 513,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 3573,
+        "words": 516,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 3157,
+        "words": 467,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 2824,
+        "words": 414,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 3452,
+        "words": 550,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 3870,
+        "words": 589,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 3643,
+        "words": 563,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 3892,
+        "words": 581,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 3635,
+        "words": 539,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 3422,
+        "words": 465,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 1760,
+        "words": 249,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 3889,
+        "words": 563,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 30,
+        "characters": 3747,
+        "words": 563,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 31,
+        "characters": 3728,
+        "words": 533,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 32,
+        "characters": 3319,
+        "words": 510,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 33,
+        "characters": 2585,
+        "words": 375,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 34,
+        "characters": 3387,
+        "words": 536,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 35,
+        "characters": 3773,
+        "words": 530,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 36,
+        "characters": 3258,
+        "words": 440,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 37,
+        "characters": 4004,
+        "words": 573,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 38,
+        "characters": 3824,
+        "words": 567,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 39,
+        "characters": 3495,
+        "words": 539,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 40,
+        "characters": 3507,
+        "words": 547,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 41,
+        "characters": 3711,
+        "words": 545,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 42,
+        "characters": 3286,
+        "words": 584,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 43,
+        "characters": 5170,
+        "words": 813,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 44,
+        "characters": 4880,
+        "words": 778,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 45,
+        "characters": 4882,
+        "words": 770,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 46,
+        "characters": 4966,
+        "words": 802,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 47,
+        "characters": 5011,
+        "words": 824,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 48,
+        "characters": 4999,
+        "words": 812,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 49,
+        "characters": 4795,
+        "words": 774,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 50,
+        "characters": 4846,
+        "words": 775,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 51,
+        "characters": 4958,
+        "words": 796,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 52,
+        "characters": 4573,
+        "words": 728,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 53,
+        "characters": 1683,
+        "words": 283,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [],
+    "title": "Retrieval-augmented generation for natural language processing: a survey",
+    "authors": [
+      "Shangyu Wu",
+      "Ying Xiong",
+      "Yufei Cui",
+      "Haolun Wu",
+      "Can Chen",
+      "Ye Yuan",
+      "Lianming Huang",
+      "Xue Liu",
+      "Tei-Wei Kuo",
+      "Nan Guan",
+      "Chun Jason Xue"
+    ],
+    "year": 2026,
+    "venue": "Artificial Intelligence Review",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "NLP retrieval and fusion survey",
+    "source_identifier": "10.1007/s10462-026-11605-7",
+    "official_url": "https://link.springer.com/10.1007/s10462-026-11605-7",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s10462-026-11605-7",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "s12599-025-00945-3.pdf",
+    "sha256": "b7b37f4cd2a5748b923a189079a6f7191ee9e1086e54c90cb2cd2784218a9ed7",
+    "file_bytes": 559837,
+    "page_count": 11,
+    "usable_page_count": 11,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 55897,
+      "words": 9124,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 0
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 3779,
+        "words": 587,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 5619,
+        "words": 913,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 3577,
+        "words": 583,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 3598,
+        "words": 569,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 4811,
+        "words": 757,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 5726,
+        "words": 937,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 5010,
+        "words": 779,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 3683,
+        "words": 573,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 6491,
+        "words": 1081,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 7221,
+        "words": 1242,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 6382,
+        "words": 1103,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [],
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "authors": [
+      "Michael Klesel",
+      "H. Felix Wittmann"
+    ],
+    "year": 2025,
+    "venue": "Business & Information Systems Engineering",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Enterprise RAG catchword/overview",
+    "source_identifier": "10.1007/s12599-025-00945-3",
+    "official_url": "https://link.springer.com/10.1007/s12599-025-00945-3",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s12599-025-00945-3",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "s41019-025-00335-5 (1).pdf",
+    "sha256": "54306651ac9507422872be106a126df628f71b968d36b47419d52e4051e4ce24",
+    "file_bytes": 4202487,
+    "page_count": 29,
+    "usable_page_count": 29,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 147180,
+      "words": 23510,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 0
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 2698,
+        "words": 386,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 4181,
+        "words": 626,
+        "displayed_images": 48,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 4972,
+        "words": 739,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 4759,
+        "words": 724,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 1198,
+        "words": 183,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 3119,
+        "words": 480,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 5583,
+        "words": 820,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 3675,
+        "words": 558,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 5627,
+        "words": 838,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 4832,
+        "words": 740,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 5337,
+        "words": 809,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 2044,
+        "words": 312,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 5320,
+        "words": 775,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 5120,
+        "words": 756,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 5379,
+        "words": 808,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 5126,
+        "words": 758,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 5288,
+        "words": 786,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 4502,
+        "words": 676,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 4954,
+        "words": 691,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 4415,
+        "words": 653,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 4929,
+        "words": 733,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 6941,
+        "words": 1257,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 7123,
+        "words": 1293,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 7189,
+        "words": 1238,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 7592,
+        "words": 1358,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 7477,
+        "words": 1332,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 7083,
+        "words": 1189,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 7222,
+        "words": 1270,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 29,
+        "characters": 3495,
+        "words": 722,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [],
+    "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+    "authors": [
+      "Penghao Zhao",
+      "Hailin Zhang",
+      "Qinhan Yu",
+      "Zhengren Wang",
+      "Yunteng Geng",
+      "Fangcheng Fu",
+      "Ling Yang",
+      "Wentao Zhang",
+      "Jie Jiang",
+      "Bin Cui"
+    ],
+    "year": 2026,
+    "venue": "Data Science and Engineering",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "AI-generated content RAG survey",
+    "source_identifier": "10.1007/s41019-025-00335-5",
+    "official_url": "https://link.springer.com/10.1007/s41019-025-00335-5",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s41019-025-00335-5",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "s42979-026-05134-x.pdf",
+    "sha256": "0b6500406aba8064ef55acc27a6fcf474321cde7490c6923a18ef9e637a91a39",
+    "file_bytes": 2222216,
+    "page_count": 16,
+    "usable_page_count": 16,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 72660,
+      "words": 11605,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 1
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 2923,
+        "words": 384,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 5403,
+        "words": 747,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 4272,
+        "words": 608,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 4220,
+        "words": 597,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 5230,
+        "words": 773,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 3939,
+        "words": 598,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 3667,
+        "words": 594,
+        "displayed_images": 0,
+        "flags": [
+          "metadata_or_references"
+        ],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 3916,
+        "words": 616,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 4831,
+        "words": 748,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 5248,
+        "words": 776,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 4241,
+        "words": 655,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 4008,
+        "words": 588,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 4161,
+        "words": 594,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 7145,
+        "words": 1351,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 8555,
+        "words": 1793,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 901,
+        "words": 183,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "metadata_or_references",
+        "record": "7",
+        "detail": "s42979-026-05134-x.pdf"
+      }
+    ],
+    "title": "Evaluating Retrieval Augmented Generation: A Comprehensive Review of Evaluation Dimensions, Question Types, and Application",
+    "authors": [
+      "Simon Knollmeyer",
+      "Oğuz Caymazer",
+      "Leonid Koval",
+      "Muhammad Uzair Akmal",
+      "Saara Asif",
+      "Selvine G. Mathias",
+      "Daniel Großmann"
+    ],
+    "year": 2026,
+    "venue": "SN Computer Science",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "RAG evaluation survey",
+    "source_identifier": "10.1007/s42979-026-05134-x",
+    "official_url": "https://link.springer.com/10.1007/s42979-026-05134-x",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s42979-026-05134-x",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  },
+  {
+    "local_filename": "s44163-024-00175-8 (1).pdf",
+    "sha256": "06c7fabdd9dab1c5881673520067b20d4f1b1031c08f40db75fbd4625bef9b87",
+    "file_bytes": 1380624,
+    "page_count": 28,
+    "usable_page_count": 28,
+    "extraction_status": "ok",
+    "text_statistics": {
+      "characters": 112553,
+      "words": 16425,
+      "empty_pages": 0,
+      "image_only_pages": 0,
+      "poor_extraction_pages": 0,
+      "metadata_or_reference_pages": 0
+    },
+    "pages": [
+      {
+        "page_number": 1,
+        "characters": 3356,
+        "words": 433,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 2,
+        "characters": 4804,
+        "words": 675,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 3,
+        "characters": 5035,
+        "words": 686,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 4,
+        "characters": 5025,
+        "words": 766,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 5,
+        "characters": 2142,
+        "words": 282,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 6,
+        "characters": 5465,
+        "words": 807,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 7,
+        "characters": 711,
+        "words": 109,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 8,
+        "characters": 958,
+        "words": 133,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 9,
+        "characters": 5201,
+        "words": 729,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 10,
+        "characters": 4983,
+        "words": 700,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 11,
+        "characters": 1195,
+        "words": 161,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 12,
+        "characters": 3977,
+        "words": 534,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 13,
+        "characters": 4925,
+        "words": 714,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 14,
+        "characters": 1382,
+        "words": 206,
+        "displayed_images": 2,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 15,
+        "characters": 3611,
+        "words": 548,
+        "displayed_images": 1,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 16,
+        "characters": 4748,
+        "words": 673,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 17,
+        "characters": 5263,
+        "words": 757,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 18,
+        "characters": 4624,
+        "words": 657,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 19,
+        "characters": 3627,
+        "words": 575,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 20,
+        "characters": 3199,
+        "words": 495,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 21,
+        "characters": 4951,
+        "words": 700,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 22,
+        "characters": 4143,
+        "words": 575,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 23,
+        "characters": 2241,
+        "words": 281,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 24,
+        "characters": 4661,
+        "words": 658,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 25,
+        "characters": 5059,
+        "words": 690,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 26,
+        "characters": 5750,
+        "words": 967,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 27,
+        "characters": 6536,
+        "words": 1110,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      },
+      {
+        "page_number": 28,
+        "characters": 4981,
+        "words": 804,
+        "displayed_images": 0,
+        "flags": [],
+        "usable_by_heuristic": true
+      }
+    ],
+    "findings": [],
+    "title": "A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",
+    "authors": [
+      "Nourhan Ibrahim",
+      "Samar Aboulela",
+      "Ahmed Ibrahim",
+      "Rasha Kashef"
+    ],
+    "year": 2024,
+    "venue": "Discover Artificial Intelligence",
+    "domain": "NLP, LLMs and RAG",
+    "topic": "Knowledge graphs and LLMs survey",
+    "source_identifier": "10.1007/s44163-024-00175-8",
+    "official_url": "https://link.springer.com/10.1007/s44163-024-00175-8",
+    "bibliographic_verification_url": "https://api.crossref.org/works/10.1007/s44163-024-00175-8",
+    "publisher_registered_licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "local_edition": "Locally preserved paper",
+    "reused": false,
+    "suitability": "Background reading; this release prioritizes primary research"
+  }
+]

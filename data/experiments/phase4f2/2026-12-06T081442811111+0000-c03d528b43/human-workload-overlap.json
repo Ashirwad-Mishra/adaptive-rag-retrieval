@@ -1,0 +1,13 @@
+{
+  "benchmark_candidate_questions": 250,
+  "semantic_context_units": 39,
+  "semantic_distinct_question_versions": 36,
+  "dense_candidate_targets": 21,
+  "shared_question_versions": 3,
+  "shared_context_ids_exact_ordered_evidence": 0,
+  "exact_shared_context_ids": [],
+  "dense_targets_without_workload_question": 18,
+  "semantic_contexts_linked_to_dense_targets": 3,
+  "human_semantic_labels_imported": 0,
+  "dense_verifications_imported": 0
+}

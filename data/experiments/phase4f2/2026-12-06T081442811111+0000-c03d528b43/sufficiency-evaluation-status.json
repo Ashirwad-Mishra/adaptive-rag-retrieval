@@ -1,0 +1,21 @@
+{
+  "contexts_verified": 39,
+  "machine_assessment_counts": {
+    "always_sufficient": {
+      "sufficient": 39
+    },
+    "always_insufficient": {
+      "insufficient": 39
+    },
+    "lexical_default": {
+      "uncertain": 39
+    }
+  },
+  "human_semantic_evaluation": {
+    "semantic_judgment_count": 0,
+    "reviewer_summaries": [],
+    "aggregation": "Per-reviewer unweighted descriptive metrics. No artificial consensus or agreement."
+  },
+  "structured_llm": "Adapter compatible; local tests only, no external provider was called",
+  "future_classifier": "Adapter compatible; no fitting or predictions on real contexts"
+}

@@ -1,0 +1,2 @@
+candidate_id,title,primary_domain,publication_url,pdf_url,status,reason,local_path,sha256
+security25:liu-yuxin,Scoop: Mitigation of Recapture Attacks on Provenance-Based Media Authentication,cybersecurity_privacy,https://www.usenix.org/conference/usenixsecurity25/presentation/liu-yuxin,https://www.usenix.org/system/files/usenixsecurity25-liu-yuxin.pdf,failed,Empty PDF or response size exceeded the configured limit,,

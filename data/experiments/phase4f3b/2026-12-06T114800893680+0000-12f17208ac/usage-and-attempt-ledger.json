@@ -1,0 +1,18 @@
+{
+  "financial_cap_inr": 0,
+  "actual_expenditure_inr": 0,
+  "attempt_caps": {
+    "global": 30,
+    "synthetic_live_verification": 6,
+    "micro_pilot": 24
+  },
+  "attempts": {
+    "global": 0,
+    "synthetic_live_verification": 0,
+    "micro_pilot": 0
+  },
+  "total_tokens_consumed": 0,
+  "provider_reported_token_totals": null,
+  "request_receipts": [],
+  "provider_errors": []
+}

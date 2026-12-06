@@ -77,3 +77,6 @@ chroma.sqlite3
 credentials.json
 token.json
 data/documents/*.pdf
+
+# Run-specific evaluation outputs
+/data/runs/

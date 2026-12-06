@@ -1,0 +1,309 @@
+:root
+{
+  color-scheme: light;
+  --ink: #15332d;
+  --muted: #47605a;
+  --line: #c7d8d2;
+  --paper: #ffffff;
+  --ground: #eff5f2;
+  --accent: #155b48;
+  --pale: #e5f3ec;
+  --warning: #8c311e;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+  line-height: 1.55;
+}
+*
+{
+  box-sizing: border-box;
+}
+body
+{
+  margin: 0;
+}
+.site-header
+{
+  background: #173c32;
+  color: white;
+}
+.header-inner
+{
+  max-width: 74rem;
+  margin: auto;
+  min-height: 4.6rem;
+  padding: 0.75rem clamp(1rem, 4vw, 2rem);
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+}
+.header-inner small
+{
+  color: #d1e5dd;
+  display: block;
+}
+.mark
+{
+  background: #cfecdc;
+  color: #173c32;
+  border-radius: 0.7rem;
+  display: grid;
+  place-items: center;
+  inline-size: 2.45rem;
+  block-size: 2.45rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.identity
+{
+  flex: 1;
+}
+main
+{
+  max-width: 74rem;
+  padding: clamp(1rem, 4vw, 2.25rem);
+  margin: auto;
+}
+.skip
+{
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+}
+.skip:focus
+{
+  z-index: 2;
+  top: .5rem;
+  padding: .5rem;
+  background: white;
+}
+h1, h2, h3
+{
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+h1
+{
+  font-size: clamp(1.65rem, 4vw, 2.35rem);
+  margin: 0 0 .65rem;
+}
+h2
+{
+  font-size: 1.23rem;
+  margin: 0 0 .6rem;
+}
+h3
+{
+  font-size: 1.02rem;
+}
+.card
+{
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 1rem;
+  padding: clamp(1rem, 4vw, 1.6rem);
+  margin: 0 0 1rem;
+}
+.narrow
+{
+  max-width: 40rem;
+}
+.muted
+{
+  color: var(--muted);
+}
+.question
+{
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-weight: 650;
+}
+button, input, textarea, select
+{
+  font: inherit;
+}
+button, .link-button
+{
+  border: 1px solid var(--accent);
+  color: white;
+  background: var(--accent);
+  padding: .5rem .85rem;
+  min-height: 44px;
+  border-radius: .5rem;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+button.secondary, .link-button.secondary
+{
+  color: var(--accent);
+  background: white;
+}
+.site-header button
+{
+  padding: .4rem .7rem;
+}
+button:disabled
+{
+  opacity: .55;
+  cursor: wait;
+}
+:focus-visible
+{
+  outline: 3px solid #b75a12;
+  outline-offset: 3px;
+}
+input:not([type=checkbox]):not([type=radio]), textarea, select
+{
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #809e93;
+  border-radius: .45rem;
+  padding: .45rem .65rem;
+  color: inherit;
+  background: white;
+  margin-top: .25rem;
+}
+textarea
+{
+  min-height: 5rem;
+  resize: vertical;
+}
+.field
+{
+  display: block;
+  margin: .75rem 0;
+}
+.check
+{
+  display: flex;
+  gap: .55rem;
+  align-items: start;
+  margin: .75rem 0;
+}
+.check input
+{
+  margin-top: .4rem;
+}
+.actions, .toolbar
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+}
+.grid
+{
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.evaluation
+{
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 900px)
+{
+  .evaluation
+  {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+.sample, .notice
+{
+  background: var(--pale);
+  padding: .8rem;
+  border-left: .25rem solid var(--accent);
+  border-radius: .3rem;
+  white-space: pre-wrap;
+}
+.passage
+{
+  margin: .75rem 0;
+  padding-left: .8rem;
+  border-left: .25rem solid #9ab9ad;
+  overflow-wrap: anywhere;
+}
+.passage p, .preserve
+{
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+fieldset
+{
+  border: 0;
+  margin: .9rem 0;
+  min-inline-size: 0;
+  padding: 0;
+}
+legend
+{
+  font-weight: 700;
+  margin-bottom: .4rem;
+}
+.choice
+{
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  margin: .25rem 0;
+  padding: .5rem;
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+.choice:has(input:checked)
+{
+  border-color: var(--accent);
+  background: var(--pale);
+}
+progress
+{
+  width: 100%;
+  accent-color: var(--accent);
+}
+#announcement:empty
+{
+  display: none;
+}
+#announcement.error
+{
+  color: var(--warning);
+}
+.table-wrap
+{
+  overflow-x: auto;
+}
+table
+{
+  width: 100%;
+  border-collapse: collapse;
+}
+td, th
+{
+  text-align: left;
+  padding: .45rem .6rem;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+pre
+{
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+}
+details
+{
+  margin: .6rem 0;
+}
+summary
+{
+  cursor: pointer;
+  font-weight: 650;
+}

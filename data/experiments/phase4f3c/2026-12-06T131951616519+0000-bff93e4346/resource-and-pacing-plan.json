@@ -1,0 +1,333 @@
+{
+  "primary_micro_pilot_measurement": {
+    "observed_jobs": 16,
+    "attempts": 25,
+    "input_tokens": 74399,
+    "completion_tokens": 4533,
+    "total_tokens": 78932
+  },
+  "point_projection_80_jobs": {
+    "first_attempts": 125,
+    "input_tokens": 371995,
+    "completion_tokens": 22665,
+    "total_tokens": 394660
+  },
+  "point_projection_limitation": "Two pilot questions and different diagnostic strata. These are scaling estimates, not measured diagnostic demand.",
+  "first_attempt_ceiling_mean_scaled_tokens": 473592,
+  "total_attempt_ceiling_mean_scaled_tokens": 520952,
+  "planned_per_request_tokens": {
+    "min_provisional_estimate": 3805,
+    "max_provisional_estimate": 8582,
+    "formula": "ceil(exact serialized outbound UTF-8 bytes / 2.35) + 150 framing + max completion tokens. This is a conservative estimate, not a tokenizer guarantee.",
+    "max_provider_window_for_unfilled_slots_planning": 8000
+  },
+  "screened_job_first_attempt_stage_upper_bounds": {
+    "assessment": 56,
+    "generation": 64
+  },
+  "screened_job_token_envelope_estimate": 682862,
+  "provisional_daily_batches": [
+    {
+      "job_ids_in_order": [
+        "841c171c4bc60aa811b00ded465319ce8e3eabc9f7aac9391681b25069c32f43",
+        "e3f99086004270d2a917af21bfa7fc985554a17c84a7b57b0416feb37ada18e4",
+        "05f6d8e4f63801fafd60fdc9f9910409bbcbdf88a49d50b43d5cb2bc6e7da626",
+        "3396d243b207dc4d51c2bfa2a25d818d51b21c2db80d1a5f598d6998b0685227",
+        "d8c175b305fd6584e81178f6c2ac82a1c11d75a6de14caacd11c0068a1b4b840",
+        "e35c1bc195f4f86af304e0c86bfcd8e4861e96b0a1d9d8af15f17a01cb1d4abb",
+        "0ed7fb999b625783fdcd490d882048008086aaaa3433cab43e52bdff01188222",
+        "4c58da1fbe47e86b2edfddc5a8cc900b202e8974c739c4f597ad5a86d04a645b",
+        "963c7b262e2486d5e13d960368c872643aef102a1446c74eefb97e653a21290c",
+        "564610e88662be806c78cd0dfe5c74a313f8c5dc8f6178fba01c4e851979847a",
+        "94eaac02fa432f4e300cbdf7a920ba3d76ea3e2b57a89756563ae8cdc920f8d1",
+        "07000c7b971ff51098372ae14e566dddf286b56ff538edd9938f2ddab7c08285",
+        "9c56ba03bbd7775c8ae780236793728ee34dd1e35054b04c77a7ee7d676c5bec"
+      ],
+      "first_attempt_token_envelope_estimate": 131630,
+      "max_first_attempts": 24,
+      "contingency_attempts_planning_allocation": 3,
+      "planned_token_ceiling": 157376,
+      "verified_available_daily_headroom": null
+    },
+    {
+      "job_ids_in_order": [
+        "bdd70b45fa2eca13c05c916f5320fbcb811f37d9babf2e107c47d8ccf1339659",
+        "05fe44233fcddfc31fc25c0097c5a4ff08b48603dbe7850096decaa0566f6144",
+        "194de9566e6ec06f09d42ff031afbdc6ae1baba88c45e790f92d726e726877d8",
+        "e8c4a8f452b507dd68c04c3f2caa1256eb442d584146d966e47c4793858d0ca8",
+        "f6fd5cdcab762141596f81b9edf1a7e7150f87c761d8898780134894ba2dd013",
+        "161a4ead28a48e67252281584d7a92aaac5fcba0e86b705f0afb751fa3b02fd6",
+        "2fdc343af62f90c6c9475a7e75f59fce33105ab5e7ac838cb9eebcfcbd60c380",
+        "ea7e33cb44beac4876d16bf9837499e13c83ea4e586d6532be26c7082b3cb942",
+        "8741e132870a9cd359bc0c8bce58041a9aa1e6b865272d92d545dc38cc0cce88",
+        "1819157469ba66a4c02fbac7de87b2f1dc187cee19bf097fd4f890ffd9bfa115",
+        "f48569449a882db5e8777c3621fe256e341a03f9efe3d41e2e349ee1774af4cf"
+      ],
+      "first_attempt_token_envelope_estimate": 119825,
+      "max_first_attempts": 21,
+      "contingency_attempts_planning_allocation": 3,
+      "planned_token_ceiling": 145571,
+      "verified_available_daily_headroom": null
+    },
+    {
+      "job_ids_in_order": [
+        "0af0a5253cf15eb90e23312979f00d269d60ff7de9d42adb50ebd3f587cf4d50",
+        "dfa78b3f736ec95397c953efeb8da95a9acf2502688e442a786a489ea31db9df",
+        "46161fa5f91fdd4ed6a761b763257e576f41d83cbc98f9b8e60419caa2b40c00",
+        "3ede3593d22eda7c20809f33808bff0e5b96e34dd8b992b2bd6bb3ca246c7007",
+        "aa6202030614c3657764fd95237066d2e90722a067fed349262e175e30f47210",
+        "7b69f5a988812028c1bbafb98bed7025def30027674207eaebacbaab27e3048f",
+        "1faab8f1d2e4f3f39dac809511b952afb891b5918440886abe1c2e9073fd4172",
+        "293832d0c555b10dc6f6bdee1fbb62d17d758d6b73a12dc01d88a0717311abdb",
+        "62908135d8c916d9aa955bc90f2d4aff5535a14a674342ae890d40c310e3aa8e",
+        "a0bf1cf875b1e951bc79a47c133b3e15cfbdc04ce5db972858b5f91dae4d18bd",
+        "47dd62dd474621ddf5b9771c1e3d7bd9941f1de8ccfde2692417f7b7ecc37460",
+        "d5dae59034e637e44a8af80accebd494865ed3fad5b43949d48ad997a61b1b8b",
+        "241e6702e704167b6bf88dcfedf482ccc990095eb56054657d8f2842fb600989"
+      ],
+      "first_attempt_token_envelope_estimate": 131280,
+      "max_first_attempts": 23,
+      "contingency_attempts_planning_allocation": 3,
+      "planned_token_ceiling": 157026,
+      "verified_available_daily_headroom": null
+    },
+    {
+      "job_ids_in_order": [
+        "46c268999a40aa23ca3d11e0c2ee951287ad58321a136049405d95c3d935c3dc",
+        "802e01d93d23d564cd187c21e35db8887b0d99843d4dc78963a09a59312a65c4",
+        "8db2af75467b4e68638b075d00aaaa93cba65942d6ba19b718c5748af5554a1f",
+        "beb98897424e71d0418058a5fb40c1a1008ed7125f4a44bde7a466ca46f16ecc",
+        "1fad9d5325e3c8e2a583f610a1c20787d3e279fc2bfffaa4aa4ef27025e20378",
+        "64a4bdb5a98aeaf41a14033d286948284cac5127d8c5f8984230fdc81d3c4fc1",
+        "367ddf10fa66e3eda67f2cda0177d71fc5f56c8a96d80d2173829090b99ef155",
+        "0252dac00b4f1cbdad884457196af2a8896b888e97cfd25d7336992f6e07c28e",
+        "45c48c6ec18d0dd826f3c06897e63eb375e74492577de7f1adbc512210f5a513",
+        "93be8e73a49a07bcc8d0446042c5ee91a430fcfac88af2d7ae880726bcd4fc86",
+        "09b42dd8060db79058b89cd0295eefc2ad33a3dec1b4eacb4ce85746377c26f7"
+      ],
+      "first_attempt_token_envelope_estimate": 126374,
+      "max_first_attempts": 22,
+      "contingency_attempts_planning_allocation": 3,
+      "planned_token_ceiling": 152120,
+      "verified_available_daily_headroom": null
+    },
+    {
+      "job_ids_in_order": [
+        "9b042ee822851abc3d7ec1cecdd7f9a1f9d8624637083a972743cd9e95c820d9",
+        "fbff840e47ff9be0964b37c4101485656bd60fee1e966cecd782aa25c0b92031",
+        "3ac7ab6f999bad75a4a8ebc3943eb9da01c1739f45210ecb396155b19b4a4a3c",
+        "83c97d708f16a4b349a09418fed96d106df2d9a784359378a535ee4c79c3c92b",
+        "bb992ef2619d0f8a7dd1bd74afb96070610ac14688901edc249c9ec7a2c961ce",
+        "7c0721877883afbf3a9885fc3cafccf7dc454288535819ed624fe14899c054fe",
+        "445349ad5d3e1f24be3de9da9724bd578679fd82af4f28a4a4a234367aa2877a",
+        "d5170d4e30b4292a607621fa6b781f98d63cdf8402ee7a4e8216d561450232a9",
+        "4f42babbf90a475345423ea0365b54d73e9a65b9a6dd278813f1c8d9a9e7bc5d",
+        "b96fb6e910c34c2f6246951039df1975fff30b5204436f2f15519e90c90092ab",
+        "104298a65cd46cce395f1a02b1b30442031348464586949dc1b713980ef4aece",
+        "71e32bc5a9f8d9d3c8f54a4ebebc60c2d47221de0ad6e850a790f11ed534ee18"
+      ],
+      "first_attempt_token_envelope_estimate": 131161,
+      "max_first_attempts": 23,
+      "contingency_attempts_planning_allocation": 3,
+      "planned_token_ceiling": 156907,
+      "verified_available_daily_headroom": null
+    },
+    {
+      "job_ids_in_order": [
+        "29bb2774d97322e8b92dc2118584d5bff18e01e6f56000c715bd6804c0115ef0",
+        "c5fc64f5617c177098d2524de985d8587d4c15c9c49fced25385399e67a2225c",
+        "bfbc7914b366e9340e8d47484a34e08527f9b3c482d98ae87eaffc22dcd98156",
+        "0b8a7cbbbae11c6cb627bd41aa7d290fe66e39d1ecb3f875a9b06758de59f89b"
+      ],
+      "first_attempt_token_envelope_estimate": 42592,
+      "max_first_attempts": 7,
+      "contingency_attempts_planning_allocation": 0,
+      "planned_token_ceiling": 42592,
+      "verified_available_daily_headroom": null
+    }
+  ],
+  "unassigned_contingency_attempts": 0,
+  "internal_planning_ceiling_tokens_per_day": 160000,
+  "daily_headroom_reported": null,
+  "request_variants_requiring_tokenizer_or_admission_check": [
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8582
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "assessment",
+      "token_envelope_estimate": 8253
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8582
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "assessment",
+      "token_envelope_estimate": 8254
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8582
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "assessment",
+      "token_envelope_estimate": 8253
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8582
+    },
+    {
+      "question_id": "question-v1:a4304f77b66fe9b0619d99e35eca9b00f28b1c4fe667d9b4e195183a377135aa",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "assessment",
+      "token_envelope_estimate": 8254
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8550
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "assessment",
+      "token_envelope_estimate": 8222
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8544
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "assessment",
+      "token_envelope_estimate": 8215
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8550
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "assessment",
+      "token_envelope_estimate": 8222
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8544
+    },
+    {
+      "question_id": "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "assessment",
+      "token_envelope_estimate": 8215
+    },
+    {
+      "question_id": "question-v1:4664826213c50d8de304a956b1a7f52cce93b83da5cf734b07120d1fb2aca067",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8136
+    },
+    {
+      "question_id": "question-v1:4664826213c50d8de304a956b1a7f52cce93b83da5cf734b07120d1fb2aca067",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8024
+    },
+    {
+      "question_id": "question-v1:4664826213c50d8de304a956b1a7f52cce93b83da5cf734b07120d1fb2aca067",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8136
+    },
+    {
+      "question_id": "question-v1:4664826213c50d8de304a956b1a7f52cce93b83da5cf734b07120d1fb2aca067",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8024
+    },
+    {
+      "question_id": "question-v1:86a21290b49d1ac7c6a09a0d7daa3e6be89f12c1c827ee484b602db8ed39ffad",
+      "system": "query_only_escalation",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8202
+    },
+    {
+      "question_id": "question-v1:86a21290b49d1ac7c6a09a0d7daa3e6be89f12c1c827ee484b602db8ed39ffad",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "stage": "generation",
+      "token_envelope_estimate": 8202
+    },
+    {
+      "question_id": "question-v1:7be6f11975abe183f1e05640182bca6e6c97eb79f73d126121cc7ab30e0d3b84",
+      "system": "query_only_escalation",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8203
+    },
+    {
+      "question_id": "question-v1:7be6f11975abe183f1e05640182bca6e6c97eb79f73d126121cc7ab30e0d3b84",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "stage": "generation",
+      "token_envelope_estimate": 8203
+    }
+  ],
+  "full_target_daily_batch_bound": {
+    "planning_envelope_tokens": 1320000,
+    "estimated_minimum_batches_at_internal_ceiling": 9,
+    "qualification": "Ceiling envelope for the unfilled complete run; final balanced batches depend on two missing questions. Current organization quota can be lower. No quota was probed."
+  },
+  "phase4f3b_ledger": "Historical and unchanged",
+  "phase4f3c_ledger": {
+    "provider_attempts": 0,
+    "tokens": 0,
+    "cost_inr": 0
+  }
+}

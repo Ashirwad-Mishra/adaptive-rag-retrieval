@@ -1,7 +1,5 @@
 from collections import Counter
 
-from app.chunking.text_splitter import split_documents
-from app.ingestion.pdf_loader import load_pdfs
 from app.retrieval.bm25_retriever import BM25Retriever
 from app.retrieval.dense_retriever import (
     PERSIST_DIRECTORY,
@@ -18,8 +16,14 @@ EXPERIMENT_PERSIST_DIRECTORY = PERSIST_DIRECTORY
 def build_corpus(
     documents_dir="data/documents",
     collection_name=EXPERIMENT_COLLECTION_NAME,
-    persist_directory=EXPERIMENT_PERSIST_DIRECTORY
+    persist_directory=EXPERIMENT_PERSIST_DIRECTORY,
+    *,
+    use_existing_index: bool = False,
+    local_revision: str | None = None,
 ):
+    from app.chunking.text_splitter import split_documents
+    from app.ingestion.pdf_loader import load_pdfs
+
     pages = load_pdfs(documents_dir)
     chunks = [
         chunk
@@ -33,16 +37,16 @@ def build_corpus(
         collection_name=collection_name,
         delete_stale=(
             collection_name == EXPERIMENT_COLLECTION_NAME
-        )
+            and not use_existing_index
+        ),
+        use_existing_index=use_existing_index,
+        local_revision=local_revision,
     )
 
     bm25 = BM25Retriever(chunks)
     hybrid = HybridRetriever(
         documents=chunks,
         dense_retriever=vector_store,
-        dense_k=10,
-        bm25_k=10,
-        rrf_k=60
     )
 
     return {

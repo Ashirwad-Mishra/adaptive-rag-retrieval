@@ -1,0 +1,45 @@
+{
+  "pilot_accounting": {
+    "reserved_attempts": 25,
+    "confirmed_provider_calls": 25,
+    "unknown_dispatch_attempts": 0,
+    "certified_not_sent": 0,
+    "explicit_retries": 0
+  },
+  "attempt_caps": {
+    "total": 30,
+    "assessment": 14,
+    "generation": 16
+  },
+  "contingency_attempts_used": 0,
+  "http_responses_by_stage": {
+    "generation": 15,
+    "assessment": 10
+  },
+  "http_responses": 25,
+  "pilot_reported_usage": {
+    "prompt_tokens": 74399,
+    "completion_tokens": 4533,
+    "total_tokens": 78932,
+    "reasoning_tokens_included_in_completion": 1433
+  },
+  "cumulative_attempts": 29,
+  "cumulative_reported_usage": {
+    "prompt_tokens": 75954,
+    "completion_tokens": 4972,
+    "total_tokens": 80926,
+    "reasoning_tokens_included_in_completion": 1550
+  },
+  "daily_token_headroom": null,
+  "financial_cap_inr": 0,
+  "last_reported_headers": {
+    "x-ratelimit-limit-requests": "1000",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "975",
+    "x-ratelimit-remaining-tokens": "2730",
+    "x-ratelimit-reset-requests": "36m0s",
+    "x-ratelimit-reset-tokens": "39.525s",
+    "x-request-id": "req_01m95q2sf9e2bs47prwjkkgmrc"
+  },
+  "usage_receipt_count": 25
+}

@@ -1,0 +1,68 @@
+{
+  "assessment": {
+    "structured_fixture_passed": true,
+    "decision": "sufficient",
+    "supporting_ids": [
+      "synthetic-evidence-1"
+    ],
+    "receipt": {
+      "slot": "6074e707b710cdb625d012a1b5e5ca1c4979be94dc9c8309ecd2a825bd3c2ded",
+      "request_fingerprint": "a5ef170d893c71c54a1235b371f627959fa3984ae40310c8826c1fb82ed5ebab",
+      "stage": "assessment",
+      "prompt_version": "evidence-assessment-prompt-v2",
+      "provider_request_id": "req_01m95njsxqe0ws494ccvsvjb8p",
+      "provider_wall_ns": 823812500,
+      "reported_input_tokens": 494,
+      "reported_output_tokens": 147,
+      "estimated_input_tokens": 332,
+      "estimated_output_tokens": 100,
+      "reused": false,
+      "attempts_this_run": 1,
+      "provider_calls_this_run": 1
+    },
+    "checkpoint_replay_network_calls": 0,
+    "body_preserved": true
+  },
+  "additional_attempts": 1,
+  "cumulative_attempts": 4,
+  "cumulative_usage": {
+    "prompt_tokens": 1555,
+    "completion_tokens": 439,
+    "total_tokens": 1994,
+    "reasoning_tokens_included_in_completion": 117
+  },
+  "additional_usage": {
+    "queue_time": 0.371957472,
+    "prompt_tokens": 494,
+    "prompt_time": 0.020525641,
+    "completion_tokens": 147,
+    "completion_time": 0.309933743,
+    "total_tokens": 641,
+    "total_time": 0.330459384,
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  },
+  "additional_reasoning_tokens": 33,
+  "additional_model": "openai/gpt-oss-120b",
+  "additional_fingerprint": "fp_93703442d9",
+  "additional_fingerprint_warning": "backend_fingerprint_changed",
+  "finish_reason": "stop",
+  "last_rate_headers": {
+    "x-ratelimit-limit-requests": "1000",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "999",
+    "x-ratelimit-remaining-tokens": "7122",
+    "x-ratelimit-reset-requests": "1m26.4s",
+    "x-ratelimit-reset-tokens": "6.585s",
+    "x-request-id": "req_01m95njsxqe0ws494ccvsvjb8p"
+  },
+  "daily_token_headroom": null,
+  "checkpoint_accounting": {
+    "reserved_attempts": 1,
+    "confirmed_provider_calls": 1,
+    "unknown_dispatch_attempts": 0,
+    "certified_not_sent": 0,
+    "explicit_retries": 0
+  }
+}

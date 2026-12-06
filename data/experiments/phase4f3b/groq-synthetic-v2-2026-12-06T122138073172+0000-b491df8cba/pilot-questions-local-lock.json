@@ -1,0 +1,17 @@
+{
+  "rule": "Lexicographically first authorized training ID per answerability with only CC BY recorded nominated source documents. Selected before local retrieval or generated outcomes.",
+  "questions": [
+    {
+      "id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+      "query_sha256": "bfbcafe0a4c1559f6c404685680bffcd67ef5c271dac727406d92980986f1970",
+      "answerability_draft": "single_passage"
+    },
+    {
+      "id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "version": "annotation-question-v1:3f591e141db314aec7da5227dbfe78a3ca0eeddc18ed359fd7ff3b19c6513284",
+      "query_sha256": "278c02dd366a0f59b132a1c8a633352e449d066df1cb29f63e1edb03ac453b2e",
+      "answerability_draft": "unanswerable"
+    }
+  ]
+}

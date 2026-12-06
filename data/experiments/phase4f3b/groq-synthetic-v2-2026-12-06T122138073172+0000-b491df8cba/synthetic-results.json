@@ -1,0 +1,65 @@
+{
+  "guard_policy_version": "groq-receipt-guard-v2",
+  "recovered_assessment_passed": null,
+  "generation": {
+    "stage": "generation",
+    "structured_fixture_passed": true,
+    "receipt": {
+      "slot": "509ceb3d502853d60babd67b2b4212e686ccfba5a937817fd19d868c20e5c508",
+      "request_fingerprint": "90eb8c17fe9bfbb6c67febc599546eb2bd60b7ee83f672d4ad805fb331b0b512",
+      "stage": "generation",
+      "prompt_version": "grounded-generation-prompt-v2",
+      "provider_request_id": "req_01m95mxdzqe41tbk33k5cg1v5k",
+      "provider_wall_ns": 691078300,
+      "reported_input_tokens": 445,
+      "reported_output_tokens": 114,
+      "estimated_input_tokens": 299,
+      "estimated_output_tokens": 46,
+      "reused": false,
+      "attempts_this_run": 1,
+      "provider_calls_this_run": 1
+    },
+    "citation_audit": {
+      "parseable": true,
+      "valid": 1,
+      "total": 1,
+      "claims_with_citation": 1,
+      "claims": 1
+    },
+    "checkpoint_replay_network_calls": 0
+  },
+  "stop": null,
+  "checkpoint_accounting": {
+    "reserved_attempts": 1,
+    "confirmed_provider_calls": 1,
+    "unknown_dispatch_attempts": 0,
+    "certified_not_sent": 0,
+    "explicit_retries": 0
+  },
+  "cumulative_reserved_attempts": 3,
+  "new_provider_attempts": 1,
+  "provider_http_responses": 3,
+  "usage_response_count": 3,
+  "cumulative_usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 292,
+    "total_tokens": 1353,
+    "reasoning_tokens_included_in_completion": 84
+  },
+  "fingerprints": [
+    "fp_27194a498a",
+    "fp_e1a78f200e",
+    "fp_fe269835c7"
+  ],
+  "last_headers": {
+    "x-ratelimit-limit-requests": "1000",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "999",
+    "x-ratelimit-remaining-tokens": "7105",
+    "x-ratelimit-reset-requests": "1m26.4s",
+    "x-ratelimit-reset-tokens": "6.712s",
+    "x-request-id": "req_01m95mxdzqe41tbk33k5cg1v5k"
+  },
+  "daily_token_headroom": null,
+  "synthetic_only": true
+}

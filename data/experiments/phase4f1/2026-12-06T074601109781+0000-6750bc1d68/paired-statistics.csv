@@ -1,0 +1,78 @@
+population,n,model,control,endpoint,queries,groups,mean_difference,wins,ties,losses,bootstrap_95_ci,seed,resamples,minimum_groups
+full_validation,45,query_only_tree,original_retrieval_aware,mrr5,45,33,0.0007407407407407431,6,34,5,"[-0.07501524390243902, 0.06818362193362196]",42044,1000,10
+full_validation,45,query_only_tree,original_retrieval_aware,complete_group5,45,33,-0.022222222222222223,2,40,3,"[-0.11912020905923344, 0.06670454545454546]",42044,1000,10
+full_validation,45,query_only_tree,original_retrieval_aware,backend_calls,45,33,-0.9333333333333333,0,5,40,"[-1.0714285714285714, -0.8124577702702703]",42044,1000,10
+full_validation,45,query_only_tree,fixed_bm25,mrr5,45,33,-0.046296296296296294,1,40,4,"[-0.11538825757575757, 0.01334013605442177]",42044,1000,10
+full_validation,45,query_only_tree,fixed_bm25,complete_group5,45,33,-0.06666666666666667,0,42,3,"[-0.1489627659574468, 0.0]",42044,1000,10
+full_validation,45,query_only_tree,fixed_bm25,backend_calls,45,33,0.1111111111111111,5,40,0,"[0.024375725900116146, 0.20835755813953488]",42044,1000,10
+full_validation,45,query_only_tree,fixed_hybrid,mrr5,45,33,0.008148148148148147,10,25,10,"[-0.07003442028985508, 0.09261679292929295]",42044,1000,10
+full_validation,45,query_only_tree,fixed_hybrid,complete_group5,45,33,0.0,4,37,4,"[-0.1364429175475687, 0.1305072463768116]",42044,1000,10
+full_validation,45,query_only_tree,fixed_hybrid,backend_calls,45,33,-0.8888888888888888,0,5,40,"[-0.9756242740998837, -0.7916424418604652]",42044,1000,10
+full_validation,45,query_only_rr_ridge,original_retrieval_aware,mrr5,45,33,0.06481481481481481,7,36,2,"[0.010972537341652487, 0.12889583333333332]",42044,1000,10
+full_validation,45,query_only_rr_ridge,original_retrieval_aware,complete_group5,45,33,0.06666666666666667,3,42,0,"[0.0, 0.14634146341463414]",42044,1000,10
+full_validation,45,query_only_rr_ridge,original_retrieval_aware,backend_calls,45,33,-0.8222222222222222,0,10,35,"[-1.0, -0.660377358490566]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_bm25,mrr5,45,33,0.017777777777777778,2,42,1,"[-0.011363636363636364, 0.05891666666666667]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_bm25,complete_group5,45,33,0.022222222222222223,1,44,0,"[0.0, 0.07317073170731707]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_bm25,backend_calls,45,33,0.2222222222222222,10,35,0,"[0.0975609756097561, 0.34785136501516684]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_hybrid,mrr5,45,33,0.07222222222222223,12,27,6,"[-0.02225, 0.1622222222222222]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_hybrid,complete_group5,45,33,0.08888888888888889,5,39,1,"[0.0, 0.20454545454545453]",42044,1000,10
+full_validation,45,query_only_rr_ridge,fixed_hybrid,backend_calls,45,33,-0.7777777777777778,0,10,35,"[-0.902439024390244, -0.6521486349848332]",42044,1000,10
+full_validation,45,query_only_cost_aware,original_retrieval_aware,mrr5,45,33,0.04703703703703704,6,37,2,"[-1.7730496453900675e-05, 0.10724431818181819]",42044,1000,10
+full_validation,45,query_only_cost_aware,original_retrieval_aware,complete_group5,45,33,0.044444444444444446,2,43,0,"[0.0, 0.10869565217391304]",42044,1000,10
+full_validation,45,query_only_cost_aware,original_retrieval_aware,backend_calls,45,33,-1.0444444444444445,0,0,45,"[-1.146341463414634, -1.0]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_bm25,mrr5,45,33,0.0,0,45,0,"[0.0, 0.0]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_bm25,complete_group5,45,33,0.0,0,45,0,"[0.0, 0.0]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_bm25,backend_calls,45,33,0.0,0,45,0,"[0.0, 0.0]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_hybrid,mrr5,45,33,0.05444444444444445,13,24,8,"[-0.039071507760532156, 0.14172348484848482]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_hybrid,complete_group5,45,33,0.06666666666666667,5,38,2,"[-0.046539313399778515, 0.19170212765957445]",42044,1000,10
+full_validation,45,query_only_cost_aware,fixed_hybrid,backend_calls,45,33,-1.0,0,0,45,"[-1.0, -1.0]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_bm25,mrr5,45,33,-0.04703703703703704,2,37,6,"[-0.10724431818181819, 1.7730496453900675e-05]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_bm25,complete_group5,45,33,-0.044444444444444446,0,43,2,"[-0.10869565217391304, 0.0]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_bm25,backend_calls,45,33,1.0444444444444445,45,0,0,"[1.0, 1.146341463414634]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_hybrid,mrr5,45,33,0.0074074074074074086,10,23,12,"[-0.08296401515151515, 0.09890151515151516]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_hybrid,complete_group5,45,33,0.022222222222222223,4,38,3,"[-0.09307862679955703, 0.14294425087108015]",42044,1000,10
+full_validation,45,original_retrieval_aware,fixed_hybrid,backend_calls,45,33,0.044444444444444446,1,44,0,"[0.0, 0.14634146341463414]",42044,1000,10
+matched_validation,10,query_only_tree,original_retrieval_aware,mrr5,10,9,0.07,3,6,1,,42044,1000,10
+matched_validation,10,query_only_tree,original_retrieval_aware,complete_group5,10,9,0.1,1,9,0,,42044,1000,10
+matched_validation,10,query_only_tree,original_retrieval_aware,backend_calls,10,9,-0.8,0,2,8,,42044,1000,10
+matched_validation,10,query_only_tree,original_retrieval_aware,median_initial_ms,10,9,-11.40723,2,0,8,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_bm25,mrr5,10,9,0.05,1,9,0,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_bm25,complete_group5,10,9,0.0,0,10,0,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_bm25,backend_calls,10,9,0.2,2,8,0,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_bm25,median_initial_ms,10,9,3.1099699999999997,7,0,3,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_hybrid,mrr5,10,9,0.003333333333333327,2,7,1,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_hybrid,complete_group5,10,9,0.2,2,8,0,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_hybrid,backend_calls,10,9,-0.8,0,2,8,,42044,1000,10
+matched_validation,10,query_only_tree,fixed_hybrid,median_initial_ms,10,9,-11.54833,1,0,9,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,original_retrieval_aware,mrr5,10,9,0.1,2,8,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,original_retrieval_aware,complete_group5,10,9,0.1,1,9,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,original_retrieval_aware,backend_calls,10,9,-0.8,0,2,8,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,original_retrieval_aware,median_initial_ms,10,9,-10.97364,2,0,8,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_bm25,mrr5,10,9,0.08,1,9,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_bm25,complete_group5,10,9,0.0,0,10,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_bm25,backend_calls,10,9,0.2,2,8,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_bm25,median_initial_ms,10,9,3.54356,9,0,1,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_hybrid,mrr5,10,9,0.03333333333333333,2,7,1,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_hybrid,complete_group5,10,9,0.2,2,8,0,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_hybrid,backend_calls,10,9,-0.8,0,2,8,,42044,1000,10
+matched_validation,10,query_only_rr_ridge,fixed_hybrid,median_initial_ms,10,9,-11.11474,2,0,8,,42044,1000,10
+matched_validation,10,query_only_cost_aware,original_retrieval_aware,mrr5,10,9,0.02,2,7,1,,42044,1000,10
+matched_validation,10,query_only_cost_aware,original_retrieval_aware,complete_group5,10,9,0.1,1,9,0,,42044,1000,10
+matched_validation,10,query_only_cost_aware,original_retrieval_aware,backend_calls,10,9,-1,0,0,10,,42044,1000,10
+matched_validation,10,query_only_cost_aware,original_retrieval_aware,median_initial_ms,10,9,-13.08226,0,0,10,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_bm25,mrr5,10,9,0.0,0,10,0,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_bm25,complete_group5,10,9,0.0,0,10,0,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_bm25,backend_calls,10,9,0,0,10,0,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_bm25,median_initial_ms,10,9,1.4349399999999994,8,0,2,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_hybrid,mrr5,10,9,-0.046666666666666676,2,6,2,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_hybrid,complete_group5,10,9,0.2,2,8,0,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_hybrid,backend_calls,10,9,-1,0,0,10,,42044,1000,10
+matched_validation,10,query_only_cost_aware,fixed_hybrid,median_initial_ms,10,9,-13.22336,0,0,10,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_bm25,mrr5,10,9,-0.02,1,7,2,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_bm25,complete_group5,10,9,-0.1,0,9,1,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_bm25,backend_calls,10,9,1,10,0,0,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_bm25,median_initial_ms,10,9,14.517199999999999,10,0,0,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_hybrid,mrr5,10,9,-0.06666666666666668,1,7,2,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_hybrid,complete_group5,10,9,0.1,1,9,0,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_hybrid,backend_calls,10,9,0,0,10,0,,42044,1000,10
+matched_validation,10,original_retrieval_aware,fixed_hybrid,median_initial_ms,10,9,-0.14109999999999978,6,0,4,,42044,1000,10

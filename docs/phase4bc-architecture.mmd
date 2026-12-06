@@ -1,0 +1,24 @@
+flowchart TD
+    Q["Original user query"] --> P["Normalize and extract query-only features"]
+    P --> R["Select dense, BM25, or hybrid"]
+    R --> B["Check call and elapsed budgets"]
+    B -->|permitted| F["Retrieve using request cache and exact backend depths"]
+    B -->|blocked or failed| Z["Abstained with recorded reason"]
+    F --> C["Pack and record supplied evidence and exclusions"]
+    C --> A["Assess support for essential requirements"]
+    A -->|sufficient| G["Generate structured cited claims"]
+    A -->|partial, insufficient, or uncertain| E["Choose bounded escalation action"]
+    A -->|assessment error| Z
+    E -->|allowed and novel plan| F
+    E -->|stop or unchanged context| H{"Partial support permitted and reliable?"}
+    H -->|yes| G
+    H -->|no| Z
+    G --> V["Validate response status and citation identifiers"]
+    V -->|valid| Y["Answered, partially answered, or generator abstained"]
+    V -->|invalid response or provider failure| X["Generation error"]
+    A -.-> T["Versioned trace"]
+    F -.-> T
+    E -.-> T
+    Y -.-> T
+    Z -.-> T
+    X -.-> T

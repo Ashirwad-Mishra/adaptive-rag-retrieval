@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-06T07:10:32.622283+00:00",
+  "indexes": [
+    {
+      "corpus": 50,
+      "initialization_ns": 1312474200,
+      "resume_warmup": []
+    },
+    {
+      "corpus": 10,
+      "initialization_ns": 200556200,
+      "resume_warmup": []
+    },
+    {
+      "corpus": 25,
+      "initialization_ns": 316256000,
+      "resume_warmup": []
+    }
+  ],
+  "model_init_seconds": 4.057345300003362
+}

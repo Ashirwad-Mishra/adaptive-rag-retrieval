@@ -1,0 +1,35 @@
+{
+  "completed": [
+    {
+      "stage": "connectivity",
+      "structured_fixture_passed": true,
+      "receipt": {
+        "slot": "ee5c6ce1664a2d7e5bfe568409c18a0426c5cba451d212d80bb642db747890b4",
+        "request_fingerprint": "3b0a44935662752c7f91227a2c4a2f19416ee70355919421ae6c6664e637ac86",
+        "stage": "assessment",
+        "prompt_version": "synthetic-connectivity-v1",
+        "provider_request_id": "req_01m95mg4v9eacac52h7ggrbsh9",
+        "provider_wall_ns": 382926600,
+        "reported_input_tokens": 122,
+        "reported_output_tokens": 31,
+        "estimated_input_tokens": 9,
+        "estimated_output_tokens": 4,
+        "reused": false,
+        "attempts_this_run": 1,
+        "provider_calls_this_run": 1
+      },
+      "checkpoint_replay_network_calls": 0
+    }
+  ],
+  "stop": "Checkpoint blocked further dispatch after a failed or uncertain provider attempt.",
+  "checkpoint_accounting": {
+    "reserved_attempts": 2,
+    "confirmed_provider_calls": 1,
+    "unknown_dispatch_attempts": 1,
+    "certified_not_sent": 0,
+    "explicit_retries": 0
+  },
+  "provider_http_responses": 2,
+  "attempts_reserved": 2,
+  "synthetic_only": true
+}

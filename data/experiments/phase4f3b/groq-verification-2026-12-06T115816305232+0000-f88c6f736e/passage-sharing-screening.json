@@ -1,0 +1,372 @@
+{
+  "state": "no_passages_cleared_for_dispatch",
+  "corpus": "data/benchmarks/academic-multidomain-v1/corpus.json",
+  "corpus_sha256": "d1a8e6829d2ff01478788291cb7e97ea3f2ac23250cb10cebc52411e73376635",
+  "candidate_manifest_sha256": "05f47cac79fae4a3481da739e457c7f93f924293813b2afb6681bfe991adc809",
+  "licensing_sources": {
+    "acl": "https://aclanthology.org/faq/copyright/",
+    "pmlr": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+    "usenix": "https://www.usenix.org/conference/nsdi26/technical-sessions",
+    "arxiv": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "cc_by": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "document_screening_counts": {
+    "potentially_shareable_with_attribution_and_exact_span_review": 19,
+    "redistribution_permission_unverified": 31
+  },
+  "document_screening": [
+    {
+      "document_id": "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+      "source_url": "https://aclanthology.org/2026.acl-long.38/",
+      "pdf_sha256": "2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:c4ea4f45ba0f631270286f43c1f435f52554c16925f89cd248c27dbf6486ddc6",
+      "source_url": "https://aclanthology.org/2026.acl-long.103/",
+      "pdf_sha256": "c4ea4f45ba0f631270286f43c1f435f52554c16925f89cd248c27dbf6486ddc6",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:8c2401d80a1901839efdd0d9a43316e86557b9f8ae790318b1c66ab990efb2d1",
+      "source_url": "https://aclanthology.org/2026.acl-long.177/",
+      "pdf_sha256": "8c2401d80a1901839efdd0d9a43316e86557b9f8ae790318b1c66ab990efb2d1",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "source_url": "https://aclanthology.org/2026.acl-long.189/",
+      "pdf_sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:9d146239cef435dc5dc392f4be97a5f5b997fbc1bdd996fe003e0d1bfec8ffd0",
+      "source_url": "https://aclanthology.org/2026.acl-long.282/",
+      "pdf_sha256": "9d146239cef435dc5dc392f4be97a5f5b997fbc1bdd996fe003e0d1bfec8ffd0",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+      "source_url": "https://aclanthology.org/2026.acl-long.445/",
+      "pdf_sha256": "82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:b99a4257559ffbad5c8e999c0d3c2dfb4f02909d4fb95a52bb36b95182bb334d",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.33/",
+      "pdf_sha256": "b99a4257559ffbad5c8e999c0d3c2dfb4f02909d4fb95a52bb36b95182bb334d",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.95/",
+      "pdf_sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:00be7a5f44ed4b726668861dddca97875127abbdaed1083bf8b2a6ba1df86452",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.365/",
+      "pdf_sha256": "00be7a5f44ed4b726668861dddca97875127abbdaed1083bf8b2a6ba1df86452",
+      "license_or_access_as_recorded": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+      "source_url": "https://arxiv.org/abs/2602.00296",
+      "pdf_sha256": "e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+      "license_or_access_as_recorded": "arXiv nonexclusive distribution license; separate redistribution rights unverified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:28d7101a7886bdcf615fc7358c8e184d6a2a2f362105c684f89c35f4707787c3",
+      "source_url": "https://proceedings.mlr.press/v267/abbahaddou25a.html",
+      "pdf_sha256": "28d7101a7886bdcf615fc7358c8e184d6a2a2f362105c684f89c35f4707787c3",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:17cef5b7e5f321c35389957edb2f6cf0409246c6afaeaf0ba7d19e0668e2caff",
+      "source_url": "https://proceedings.mlr.press/v267/agarwal25c.html",
+      "pdf_sha256": "17cef5b7e5f321c35389957edb2f6cf0409246c6afaeaf0ba7d19e0668e2caff",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:7a760abcc761e7dcfd2322a7ad21143de831486109aaada381171d2ac036e47f",
+      "source_url": "https://proceedings.mlr.press/v267/alkhouri25b.html",
+      "pdf_sha256": "7a760abcc761e7dcfd2322a7ad21143de831486109aaada381171d2ac036e47f",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:ed9c0354f1bd66ab1d3ebb6ac0b09e7bde40c2ec5f654a433f86b501e5ecdd45",
+      "source_url": "https://proceedings.mlr.press/v267/arad25a.html",
+      "pdf_sha256": "ed9c0354f1bd66ab1d3ebb6ac0b09e7bde40c2ec5f654a433f86b501e5ecdd45",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:aa5a0f9f379a7ac8ebbafe472c05d3ddc7a64c5a86e146a91658e13fc4301c79",
+      "source_url": "https://proceedings.mlr.press/v267/areces25a.html",
+      "pdf_sha256": "aa5a0f9f379a7ac8ebbafe472c05d3ddc7a64c5a86e146a91658e13fc4301c79",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:92392f4dc10de41ef02e2a624f0243d4bbeb1ff988426e03d43f96b95f8498ee",
+      "source_url": "https://proceedings.mlr.press/v267/buitrago25a.html",
+      "pdf_sha256": "92392f4dc10de41ef02e2a624f0243d4bbeb1ff988426e03d43f96b95f8498ee",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:0b77ee7b627abbd5c06afc08c52f034a39d9a5415d9bdd148b3f824999ff5f3d",
+      "source_url": "https://proceedings.mlr.press/v267/fuhrer25a.html",
+      "pdf_sha256": "0b77ee7b627abbd5c06afc08c52f034a39d9a5415d9bdd148b3f824999ff5f3d",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:1ea2387c89a1af5d501370732f5d128ac61a3c48a3b4770da887605699fc80f8",
+      "source_url": "https://proceedings.mlr.press/v267/gao25i.html",
+      "pdf_sha256": "1ea2387c89a1af5d501370732f5d128ac61a3c48a3b4770da887605699fc80f8",
+      "license_or_access_as_recorded": "CC BY 4.0 with original PMLR citation and link",
+      "screening": "potentially_shareable_with_attribution_and_exact_span_review"
+    },
+    {
+      "document_id": "doc-v1:b7f9b860753b5a76f6aa8c4fa5072022c35cfe7dc3a610130eba3a0f31274a18",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/diaa",
+      "pdf_sha256": "b7f9b860753b5a76f6aa8c4fa5072022c35cfe7dc3a610130eba3a0f31274a18",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:ce72fa4f5b6e41ede1b4ad7e819b40e5dcff733df84bd6a8283eca31d14fbb5b",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/he-xingyu",
+      "pdf_sha256": "ce72fa4f5b6e41ede1b4ad7e819b40e5dcff733df84bd6a8283eca31d14fbb5b",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:a387b0979e2eb5d95ff1da1ac59ed1fbaddbebd1d4c30405036110fa91a3d68e",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/fang",
+      "pdf_sha256": "a387b0979e2eb5d95ff1da1ac59ed1fbaddbebd1d4c30405036110fa91a3d68e",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+      "pdf_sha256": "a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:0e6a0b4b94f56aff2614bc2a7a55ec9e4442729bdb3a56e6f6d27f7ce9aac35a",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/wang-zhiqiang",
+      "pdf_sha256": "0e6a0b4b94f56aff2614bc2a7a55ec9e4442729bdb3a56e6f6d27f7ce9aac35a",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+      "pdf_sha256": "de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+      "pdf_sha256": "b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:778d9f4ddadf3cb476be6ae7d50877d8f749a67a51748e1d66c4bd10e1fdcea7",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/song-lushan",
+      "pdf_sha256": "778d9f4ddadf3cb476be6ae7d50877d8f749a67a51748e1d66c4bd10e1fdcea7",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+      "pdf_sha256": "cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:1af6d752087a45fde654dd906158bc59fafe5a58b33e80a20481de1d1e9a0bb1",
+      "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/xie",
+      "pdf_sha256": "1af6d752087a45fde654dd906158bc59fafe5a58b33e80a20481de1d1e9a0bb1",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/chang",
+      "pdf_sha256": "206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+      "pdf_sha256": "91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/fan",
+      "pdf_sha256": "8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/qiu",
+      "pdf_sha256": "f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:0375c37c501e3345856c37aa30365d25c7c96eef938dc93ec1bb95a664511f0c",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/pan",
+      "pdf_sha256": "0375c37c501e3345856c37aa30365d25c7c96eef938dc93ec1bb95a664511f0c",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:df482e5c77108fb07fbe15ec3c6886accaa171fc512a6fb1cbaf08952a29e1f1",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+      "pdf_sha256": "df482e5c77108fb07fbe15ec3c6886accaa171fc512a6fb1cbaf08952a29e1f1",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/lu",
+      "pdf_sha256": "a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:ae622417032d8e8d12d835bed040de5bb2a0ec07350e3e7c1493ee41f6a5b729",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/dong",
+      "pdf_sha256": "ae622417032d8e8d12d835bed040de5bb2a0ec07350e3e7c1493ee41f6a5b729",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/lian",
+      "pdf_sha256": "c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+      "source_url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+      "pdf_sha256": "cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:9d2ab570c9efc03f148cab982f02241604e9c00930f5afe6a4928884c68b76b7",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/chen-jiayi",
+      "pdf_sha256": "9d2ab570c9efc03f148cab982f02241604e9c00930f5afe6a4928884c68b76b7",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+      "pdf_sha256": "11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/miao",
+      "pdf_sha256": "40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:e681c36244eb98a7edd0fb29f2e57433f16c2cec3b0e7ce3398ccbc6dab3e60b",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/liu-jia",
+      "pdf_sha256": "e681c36244eb98a7edd0fb29f2e57433f16c2cec3b0e7ce3398ccbc6dab3e60b",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/fan",
+      "pdf_sha256": "aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:e8d936e900975fbdb1b90acdf8b787c4db3a79bacf61684f4cc9ede864ed1a52",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/chen-xiang",
+      "pdf_sha256": "e8d936e900975fbdb1b90acdf8b787c4db3a79bacf61684f4cc9ede864ed1a52",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+      "pdf_sha256": "ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/lee",
+      "pdf_sha256": "ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:2cde7658a9de2725496d9a3ef969ebca695b52557a1d556a716aca56cd13c924",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/kataria",
+      "pdf_sha256": "2cde7658a9de2725496d9a3ef969ebca695b52557a1d556a716aca56cd13c924",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    },
+    {
+      "document_id": "doc-v1:20e476688e39344900a9508aec1b890050a8c6211a27f01c4a6a9f6e3e4c5a6e",
+      "source_url": "https://www.usenix.org/conference/nsdi26/presentation/mishra",
+      "pdf_sha256": "20e476688e39344900a9508aec1b890050a8c6211a27f01c4a6a9f6e3e4c5a6e",
+      "license_or_access_as_recorded": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "screening": "redistribution_permission_unverified"
+    }
+  ],
+  "approved_question_versions": [],
+  "approved_spans": [],
+  "binding_requirements": "Before the matched trial, freeze two exact externally shareable authorized training questions. Resolve all potential context paths locally, check each transmitted span against the source license and third-party rights, and bind permission to document/PDF hash, page, offsets, exact text hash, attribution and provider. Disallow missing, altered, or private material at the request boundary. Include original PMLR citations and URLs where applicable. Obtain explicit protocol approval if restricting inputs changes the matched comparison."
+}

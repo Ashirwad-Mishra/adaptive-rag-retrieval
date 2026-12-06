@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "local_requests": 1407,
+  "heldout_queries_executed_or_scored": 0,
+  "human_semantic_labels": 0,
+  "dense_opportunity_queries": 21,
+  "workload_contexts": 39
+}

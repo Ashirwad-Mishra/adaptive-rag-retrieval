@@ -1,14 +1,10 @@
 from hashlib import sha256
 
-from langchain_chroma import Chroma
-
-from app.embeddings.embedder import get_embedding_model
+from app.research_config import RETRIEVAL_K
 
 
 PERSIST_DIRECTORY = "data/chroma"
 COLLECTION_NAME = "adaptive_rag_dense"
-
-from hashlib import sha256
 
 
 def document_id(document):
@@ -107,22 +103,50 @@ def create_vector_store(
     documents,
     persist_directory=PERSIST_DIRECTORY,
     collection_name=COLLECTION_NAME,
-    delete_stale=False
+    delete_stale=False,
+    *,
+    use_existing_index: bool = False,
+    local_revision: str | None = None,
 ):
+    from chromadb.config import Settings
+    from langchain_chroma import Chroma
 
-    embedding_model = get_embedding_model()
+    from app.embeddings.embedder import get_embedding_model
+
+    if use_existing_index and not persist_directory:
+        raise ValueError("An existing index requires a persistence directory")
+    embedding_model = get_embedding_model(local_revision)
 
     kwargs = {
         "collection_name": collection_name,
-        "embedding_function": embedding_model
+        "embedding_function": embedding_model,
     }
 
     if persist_directory:
         kwargs["persist_directory"] = persist_directory
+    if use_existing_index:
+        kwargs["client_settings"] = Settings(anonymized_telemetry=False)
+        kwargs["create_collection_if_not_exists"] = False
 
     vector_store = Chroma(**kwargs)
 
     ids = document_ids(documents)
+    if use_existing_index:
+        try:
+            saved = vector_store.get(include=["documents"])
+            indexed_text = dict(zip(saved["ids"], saved["documents"], strict=True))
+            expected_text = {
+                doc_id: document.page_content
+                for doc_id, document in zip(ids, documents, strict=True)
+            }
+            if indexed_text != expected_text:
+                raise ValueError(
+                    "The saved Chroma collection does not match the corpus"
+                )
+        except BaseException:
+            vector_store._client.close()
+            raise
+        return vector_store
 
     sync_vector_store(
         vector_store,
@@ -134,7 +158,7 @@ def create_vector_store(
     return vector_store
 
 
-def get_retriever(vector_store, k=5):
+def get_retriever(vector_store, k: int = RETRIEVAL_K):
 
     return vector_store.as_retriever(
         search_type="similarity",
@@ -143,7 +167,7 @@ def get_retriever(vector_store, k=5):
         }
     )
 
-def retrieve_with_scores(vector_store, query, k=5):
+def retrieve_with_scores(vector_store, query, k: int = RETRIEVAL_K):
 
     results = vector_store.similarity_search_with_score(
         query,

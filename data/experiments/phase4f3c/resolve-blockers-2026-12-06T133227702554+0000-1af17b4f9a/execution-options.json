@@ -1,0 +1,42 @@
+{
+  "eight_question": {
+    "jobs": 64,
+    "questions": 8,
+    "cap_first_attempts_from_existing_contexts": 120,
+    "automatic_execution": false,
+    "decision": "Approve exact eight-question/101-span shortlist and reduced estimand. Omits the provisional negative stratum; original eight-system corpus/runtime and 64-job order stay intact."
+  },
+  "original_ten_question": {
+    "jobs": 80,
+    "questions": 10,
+    "cap_total_attempts": 165,
+    "eligible_negative_questions": 0,
+    "decision": "Obtain documented article-text grants and any third-party permissions for at least one two-candidate path, then finish exact approvals and seal the full order."
+  },
+  "licensed_packet_negative_diagnostic": {
+    "status": "separately_feasible_as_fixed_context_protocol_only",
+    "existing_archived_index_license_inventory": {
+      "corpus-10": {
+        "CC BY 4.0 for ACL materials": 2,
+        "CC BY 4.0 with original PMLR citation and link": 2,
+        "Public USENIX proceedings": 6
+      },
+      "corpus-25": {
+        "CC BY 4.0 for ACL materials": 5,
+        "CC BY 4.0 with original PMLR citation and link": 5,
+        "Public USENIX proceedings": 15
+      },
+      "corpus-50": {
+        "CC BY 4.0 for ACL materials": 9,
+        "CC BY 4.0 with original PMLR citation and link": 10,
+        "Public USENIX proceedings": 30,
+        "arXiv nonexclusive distribution license": 1
+      }
+    },
+    "protocol": "Reuse a separately authorized, immutable packet from the previously reviewed 24 CC BY PMLR excerpts. With separate approval, define two new negative prompts, verify absent only against that finite packet, and compare grounded generation with and without the frozen assessment/strict abstention gate using the same model and settings.",
+    "limits": "No complete licensed-only archived retrieval index exists. The proposed fixed-context comparison is not eight-system retrieval, does not test corpus-wide absence and never substitutes for the missing Phase 4F.3C stratum.",
+    "approval": "Separate scope, new exact prompt ownership and finite-packet reference check, current provider quota, and permission to send the exact packet under this new use.",
+    "fixed_evidence_seal": "795c2fae8ada678614776a77f179ffd53d8f9c0ac998f5ae5ceed2c7e64dddd0",
+    "fixed_evidence_local_path": "data/experiments/phase4f3b/groq-assessment-clearance-2026-12-06T123352582266+0000-b743aac518/local-review-evidence.json"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "winner": "sticky-diversity-v2",
+  "validation_delta": {
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  }
+}

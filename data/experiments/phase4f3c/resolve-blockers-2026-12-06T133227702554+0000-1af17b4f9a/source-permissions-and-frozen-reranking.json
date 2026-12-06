@@ -1,0 +1,3083 @@
+{
+  "provisional_negative_candidates": 0,
+  "documents": {
+    "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4": {
+      "title": "BLADE: Adaptive Wi-Fi Contention Control for Next-Generation Real-Time Communication",
+      "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+      "bound_pdf_sha256": "11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 22,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf",
+        "https://www.usenix.org/system/files/nsdi26-guo-fengqian.pdf",
+        "https://arxiv.org/html/2603.16119v1",
+        "https://info.arxiv.org/help/license/index.html"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": "The identified arXiv version explicitly carries an arXiv perpetual non-exclusive license, which gives arXiv limited distribution rights."
+    },
+    "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565": {
+      "title": "Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/chang",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+      "bound_pdf_sha256": "206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 15,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/chang",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf",
+        "https://www.usenix.org/system/files/atc25-chang.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880": {
+      "title": "FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation",
+      "publisher_listing": "https://aclanthology.org/2026.acl-long.38/",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/acl26-2026-acl-long-38-fastv-rag-towards-fast-and-fine-grained.pdf",
+      "bound_pdf_sha256": "2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+      "archived_rights": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "first_two_pdf_pages_notices": [
+        "©2026 Association for Computational Linguistics"
+      ],
+      "public_url_references_on_first_two_pages": [
+        "https://github.com/FastVRAG/FastV-RAG"
+      ],
+      "blocked_span_count": 1,
+      "checked_public_urls": [
+        "https://aclanthology.org/2026.acl-long.38/",
+        "https://aclanthology.org/2026.acl-long.38.pdf",
+        "https://aclanthology.org/faq/copyright/",
+        "https://github.com/FastVRAG/FastV-RAG",
+        "https://en.wikipedia.org/wiki/Bigfin_reef_squid",
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      ],
+      "article_status": "article_cc_by_exact_embedded_example_remains_blocked",
+      "applicable_license": "CC BY 4.0 for ACL material",
+      "supporting_evidence": "The ACL Anthology policy covers ACL material and excludes third-party material. The frozen span includes Figure 4's example outside ordinary article prose; a portion matches the named Wikipedia article.",
+      "third_party_exclusion": "The Wikipedia match establishes provenance for part of the example only. Whole-excerpt source mapping and applicable terms and attribution were not established. Paper dataset statements and the code license do not resolve that scope.",
+      "separate_repository_or_artifact": "Apache-2.0 applies to the FastV-RAG code repository. The paper separately describes VideoSimpleQA as CC BY-NC-SA 4.0; this is not proof of the exact example's provenance."
+    },
+    "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69": {
+      "title": "MirrorNet: High-fidelity and Scalable Network Emulation for Software-defined WAN",
+      "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/miao",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+      "bound_pdf_sha256": "40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 11,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/miao",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d": {
+      "title": "GPREEMPT: GPU Preemptive Scheduling Made General and Efficient",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/fan",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+      "bound_pdf_sha256": "8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 15,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/fan",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf",
+        "https://www.usenix.org/system/files/atc25-fan.pdf",
+        "https://github.com/thustorage/GPreempt"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": "The linked project repository's Apache-2.0 license governs distributed repository material; no extension to publisher PDF text found."
+    },
+    "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0": {
+      "title": "Burst Computing: Quick, Sudden, Massively Parallel Processing on Serverless Resources",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+      "bound_pdf_sha256": "91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 12,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12": {
+      "title": "\"I have no idea how to make it safer\": Studying Security and Privacy Mindsets of Browser Extension Developers",
+      "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+      "bound_pdf_sha256": "a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 17,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf",
+        "https://www.usenix.org/system/files/usenixsecurity25-agarwal-shubham.pdf",
+        "https://www.usenix.org/system/files/usenixsecurity25-appendix-agarwal-shubham.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": "Paper distinguishes open instruments/code/book from withheld raw transcripts. These artifact statements do not license article text. Review any participant quotation independently."
+    },
+    "doc-v1:a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d": {
+      "title": "Fast Distributed Transactions for RDMA-based Disaggregated Memory",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/lu",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-lu-fast-distributed-transactions-for-rdma-based-disaggre.pdf",
+      "bound_pdf_sha256": "a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 1,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/lu",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f": {
+      "title": "Bifrost: Alibaba's Next-Generation VPC Network with High-Performance Multipath Reliable Transport",
+      "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/fan",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-fan-bifrost-alibaba-s-next-generation-vpc-network.pdf",
+      "bound_pdf_sha256": "aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 1,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/fan",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e": {
+      "title": "A Stakeholder-Based Framework to Highlight Tensions when Implementing Privacy Features",
+      "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+      "bound_pdf_sha256": "b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 2,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f": {
+      "title": "Universal Checkpointing: A Flexible and Efficient Distributed Checkpointing System for Large-Scale DNN Training with Reconfigurable Parallelism",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/lian",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-lian-universal-checkpointing-a-flexible-and-efficient-dist.pdf",
+      "bound_pdf_sha256": "c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 1,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/lian",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3": {
+      "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+      "bound_pdf_sha256": "cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 9,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822": {
+      "title": "SyncWise: Error-Aware Time Synchronization for Reconfigurable Data Center Networks",
+      "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+      "bound_pdf_sha256": "ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 3,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6": {
+      "title": "SpeechGuard: Recoverable and Customizable Speech Privacy Protection",
+      "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+      "bound_pdf_sha256": "cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 6,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09": {
+      "title": "Websites' Global Privacy Control Compliance at Scale and over Time",
+      "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+      "bound_pdf_sha256": "de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 13,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf",
+        "https://www.usenix.org/system/files/usenixsecurity25-appendix-hausladen.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": "Separate artifact appendix; no identified grant covering the paper excerpts."
+    },
+    "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7": {
+      "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+      "publisher_listing": "https://arxiv.org/abs/2602.00296",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+      "bound_pdf_sha256": "e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+      "archived_rights": "arXiv nonexclusive distribution license; separate redistribution rights unverified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [
+        "https://arxiv.org/abs/2602.00296v2",
+        "https://github.com/ziqiwang0908/RAGRouter-Bench",
+        "https://huggingface.co/datasets/Chaplain0908/RAGRouter",
+        "https://huggingface.co/spaces/Chaplain0908/RAGRouter-Leaderboard"
+      ],
+      "blocked_span_count": 2,
+      "checked_public_urls": [
+        "https://arxiv.org/abs/2602.00296",
+        "https://arxiv.org/html/2602.00296v1",
+        "https://info.arxiv.org/help/license/index.html",
+        "https://github.com/ziqiwang0908/RAGRouter-Bench",
+        "https://huggingface.co/datasets/Chaplain0908/RAGRouter"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "arXiv perpetual non-exclusive license for the manuscript",
+      "supporting_evidence": "Version 1 identifies the arXiv perpetual non-exclusive license. arXiv describes that license as limited distribution rights for arXiv and limits other reuse.",
+      "third_party_exclusion": "No exact third-party text or dataset permission verified in the manuscript excerpts.",
+      "separate_repository_or_artifact": "The repository README describes MIT for the project and links to the manuscript by citation. It does not establish a license for the manuscript; dataset terms likewise have separate scope."
+    },
+    "doc-v1:f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f": {
+      "title": "HotRAP: Hot Record Retention and Promotion for LSM-trees with Tiered Storage",
+      "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/qiu",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-qiu-hotrap-hot-record-retention-and-promotion-for.pdf",
+      "bound_pdf_sha256": "f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 1,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/atc25/presentation/qiu",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    },
+    "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a": {
+      "title": "QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity",
+      "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/lee",
+      "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+      "bound_pdf_sha256": "ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+      "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "first_two_pdf_pages_notices": [],
+      "public_url_references_on_first_two_pages": [],
+      "blocked_span_count": 5,
+      "checked_public_urls": [
+        "https://www.usenix.org/conference/nsdi26/presentation/lee",
+        "https://www.usenix.org/conferences/author-resources/submissions-policy",
+        "https://www.usenix.org/sites/default/files/consent_author_proceedings.pdf"
+      ],
+      "article_status": "article_text_permission_not_established",
+      "applicable_license": "USENIX publication consent only; downstream text license unverified",
+      "supporting_evidence": "Public proceedings access and generic publication consent. Authors retain copyright, and the grant to USENIX is non-sublicensable. The publication page and checked bound PDF front matter do not establish a downstream grant for the exact article text.",
+      "third_party_exclusion": "Any third-party material must be cleared separately. No title-level permission inferred from artifacts.",
+      "separate_repository_or_artifact": null
+    }
+  },
+  "question_decisions_in_frozen_order": [
+    {
+      "question_id": "question-v1:0831db2ef538877f02746ac4d9f1f3d83374be7076106338148aeafd2f43631a",
+      "question_version": "annotation-question-v1:ff27bba01563864da104357482cab08f92a07a661067596635f5390b6ec8c345",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "cybersecurity_privacy",
+      "nominated_documents": [
+        "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "8498e55156356940b08530f881745780fc2cde1f3658141a42c5fed05d67b29e",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_15c5c4cf5d9eeb47af142d41",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:531cb0b5fab1f30a1712a3fe088c0b6d63c7474ab024929315dbad5127f5592f",
+            "start": 3224,
+            "end": 4008
+          },
+          "text_sha256": "a2871a2e7bd864e4fdbf0441a994736dd29bed9211b60a9e621a8d79dce3eb2e",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_1f4c537730703bffffebbf51",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 16,
+            "chunk_id": "chunk-v1:b58c7895757681fdcda1634cdf1c7fe06a22c97fd896875870886c7234c4167c",
+            "start": 627,
+            "end": 1410
+          },
+          "text_sha256": "e47fe3832ff993575d3a82976f13276a81897980213343658fa3d6d18e63e76a",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_21a440a770f95114dd35924c",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:1341bdb6760108923b9dabd8b69a6817dab01e252332285b9267590f14248381",
+            "start": 0,
+            "end": 790
+          },
+          "text_sha256": "181885089d9f1e0990948ce0cc4c8491480b954f24449b71e60284082841b02d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_29b434664a09bce698cbee39",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:4e4e3b0081a9eccc0d879a4c6001d463fd493670ebf7f3e5288a4af548b0a686",
+            "start": 5199,
+            "end": 5949
+          },
+          "text_sha256": "b0a202b4c68c4bfc3147eea9d4ba0ccb616d85956097a24f07d95a390179afc7",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4358f6f139223facfca3254c",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:97ef681fe47a6b106929a4f8bc6db86f9f3610410f8b1ade654eb907e5455bdb",
+            "start": 3869,
+            "end": 4638
+          },
+          "text_sha256": "c4f9c0c9449acd0939959ddbc0b1deffa5411e2cf92168fa784d80f892d3408e",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_52ce4048323f94748d3e1a98",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:f9d9db1e1d856ab4f03e20329585d22afe74b2dc2d3197ba499d98c655ea9f3a",
+            "start": 0,
+            "end": 744
+          },
+          "text_sha256": "3d384b86eb291829c206dc1ebcac602f4c4d28d091b30acfceea2f9211e6eb22",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_5af1a0c044f235c271cac5c1",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:3db6ab4d2f92c8e18fe01113916ef2d7a55e7e54bfd0f23ae9db55f98b7ead2f",
+            "start": 1970,
+            "end": 2711
+          },
+          "text_sha256": "26bdd88379391ce545a114942ae72cb787aa212d539dfeba5070514cf82f6cff",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_642535e67ccc89bd0b4d8ce7",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:2465b4325403225ea502b3f5fddfeda48a5f36ba2b36d50321b10fcaac3d4865",
+            "start": 1293,
+            "end": 2060
+          },
+          "text_sha256": "e3a6185e15fbf921733a59b53700af3bdd1deae61d21b3758d84516f4ebcea6f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c021bf087ac03089d962ad5c",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:1980d3a292b71b7c27022eeccd5c93b2cf8dcebeb6799a3c69111b88423160f6",
+            "start": 3208,
+            "end": 3989
+          },
+          "text_sha256": "a0a0a0fa0f99a5539a6ee80c8d36f6436f56722f8a915188ce7138e4db3a69f3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f058c843c1429b6bc6bda7df",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:0e16284e4b62108550e0dc0c805d6ade1b10aa0d019b1d6a3bebe27c953da0ba",
+            "start": 4599,
+            "end": 5381
+          },
+          "text_sha256": "a736c3d0b3c01ce6f611ede72a8fc8e830a3885fbde6f84994a78e6d0dd8daf0",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f4a71530a3cacef52309abfe",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:c47b2638e1e115e63280573003f82c2771173c97e6498f8433455a72c4157276",
+            "start": 5266,
+            "end": 6042
+          },
+          "text_sha256": "7a07624ccb55e9f3352151cc2a3738f595ba0967d1caeb90eb7833cff0bb24ad",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f4ddcaa25a823282ad754a9e",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 15,
+            "chunk_id": "chunk-v1:03d75941fea317ffc4e7968090d8c721681efea80f0bd1d904913ab59d335da5",
+            "start": 1291,
+            "end": 2043
+          },
+          "text_sha256": "52b5e9b80f76d8d9379798fcd1db4958df452babb1b1a40a8b4cc2a2f0df2b21",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_fc7c0d33f8e9582b96759f44",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:af1fdbd5ad4bd4c2bc49a94a91e8906ef21d5adc3f8923d5468d524fbba3f54c",
+            "start": 3261,
+            "end": 4048
+          },
+          "text_sha256": "65b8e9784ed08dfd1de6ea1daba4713cfe7acaec6d7b5e638dc7cc0dc0c90f3d",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:0cb3145d2f934b83679eb1fe592e3022663ea796024a533a87d19645c6ba3687",
+      "question_version": "annotation-question-v1:350ef3412a5901f756c8bd9a1097bf76a4b5daeb8d1f346985ab6730405b051b",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "cybersecurity_privacy",
+      "nominated_documents": [
+        "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "785e572be8210823ff99673731dc9e494cf584632c0512f695162afd960f2628",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0b54d0c4b9f9f91839b75c56",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:d74e265e129f0a5f76c02716bf6a67c8223e8edc12cc73148903fc53951f022a",
+            "start": 2616,
+            "end": 3389
+          },
+          "text_sha256": "882d613d4c7841a8d1e025d43939081e32ad4a8e46af6558cd49681970dfd67f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_13fe478888dc1727fdd58ff3",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:de7bba4b5b5f61667f52a2e6a86433a972b6509bb204547140805a4bb351a052",
+            "start": 674,
+            "end": 1468
+          },
+          "text_sha256": "9d3df374f136ae14690fad8950f6f48c4c8d781fe2dd330c7480197e6d0526d1",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_307a7c933159c76995034834",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:c5197ce79e4b379eda435f32116383a2088e1f97422b68e37678b6b5fdcf7584",
+            "start": 0,
+            "end": 792
+          },
+          "text_sha256": "3e3fb783bb91c6dbdc1bbe2faed00387749463feadf896169444465c9b229a24",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_410bbc7823bc50b46417fd5f",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:0cb87b9bdeebc9e5ba08c969ff18c2d1f05bb58542baf6409fcda8fb5abd7edd",
+            "start": 0,
+            "end": 776
+          },
+          "text_sha256": "b549e5e81913ba67afc951d87fd62c31e511ebcd007e04876207c35d522d3cfd",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4321578cb86bfc1c28fa7166",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:a685b8701ceedc73a2573403213657d8d6665d5efd6bc76003860e63baba8037",
+            "start": 652,
+            "end": 1444
+          },
+          "text_sha256": "326d0afc4de1860052b57223b8a533bdd409e16954de2567daa7cf4ae4d429b8",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_45386d3b2001b264961c2a75",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:5731501de80f798451c550a8f3d5defdaec32f76859ea5292fa071cf92ff1420",
+            "start": 3216,
+            "end": 4013
+          },
+          "text_sha256": "b242f4e4495a985685d502ef930a558794753c879d6bab89efc24dbc204ead34",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_468010cdbc06d8c2e0adc23c",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:b90785fbb0a728f5e2c97a78555f21d500b76c95e5e16258334328e5dddf60c0",
+            "start": 5253,
+            "end": 5896
+          },
+          "text_sha256": "6103ccac2f2c307b20c799b6b7ac52f45817af97b97332c2576e7e0997378cb3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4db3836505574a5c37e87396",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:681016e280c9f8db8cf7714911eeca5c574d4d5588f2c92e209085189e823da1",
+            "start": 4573,
+            "end": 5372
+          },
+          "text_sha256": "1e2c142524cb2f4c576ed31516e9ec4ea0f0ad15a2998890e288de18a3d96c31",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_5496e757ce11def133458583",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:12512df29f549b374294f0ea97e25f1b603a22847228b91533d9da7b8ac10689",
+            "start": 3923,
+            "end": 4714
+          },
+          "text_sha256": "a7aacd65fe69d12ed14430f34cc0bfdb912603466045ad6dfc03fa7e8dbbd4cc",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_58346493087a59c7c683f49b",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:b1a3a8b69b0ba9d6a5cf44c029d30d0445e619abeb12935140ec93809e556815",
+            "start": 644,
+            "end": 1393
+          },
+          "text_sha256": "a3cdc67a69143cd7bfcbbd20ef3491d7e772be029771c4350e9e35f280d3be4e",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_7faaa306c8656857d5f67272",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 14,
+            "chunk_id": "chunk-v1:f5908fccab46357842b0c5b9cf743685af0a172942ea9e697c3e348f1702ee37",
+            "start": 1955,
+            "end": 2736
+          },
+          "text_sha256": "6de2e1a08cda92ff342dae4082dd1485adf4322859676030555c5783f986e2e2",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_9fa50bf35e657e29b16fd63a",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:0acd729988a336a0eed8b1f4e0424ab69671ad74365fae5f583f3bcd98c2a375",
+            "start": 0,
+            "end": 777
+          },
+          "text_sha256": "1ce94b669443f828dc3e4a62eb77242675e20b0c21a5bcb7a7f7913ad7efeab5",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_eca2fa7088b3678a947d5c17",
+          "source": {
+            "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+            "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:f96c473927986f40d52a97fce44ca451aece03070e6bb95cf4abda9aef7dee40",
+            "start": 4599,
+            "end": 4896
+          },
+          "text_sha256": "96195e01a79638deaf1f3bad8910f3e23b91bbc98cd7eea98a7a4076a8d6bad1",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:2df59358c9680eac6599c82bccd3e0fae440786bf1fbd04a41804734942fcd3a",
+      "question_version": "annotation-question-v1:832fbff4f9fe63e5a2b4e72143f793c8fafcf45275c85d7355b8268659c4e606",
+      "partition": "validation",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "machine_learning",
+      "nominated_documents": [
+        "doc-v1:ed9c0354f1bd66ab1d3ebb6ac0b09e7bde40c2ec5f654a433f86b501e5ecdd45"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "aa331d803d2abb6d9618d0c29119606d71b2361b549c3d1a2af45a2a764d87aa",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_1519c0e046f3b39e8fd36325",
+        "ev_2cb7d97a3fc96f8d850fb9c7",
+        "ev_39050618aa1a4c6cb6d221b6",
+        "ev_8d2085599742597e285b9bd4",
+        "ev_d4281017ec4ea17316a93196",
+        "ev_ea264fc12f9d2b4a2ff29df7",
+        "ev_efaf0e4310bd8a0ef4d43081",
+        "ev_fc3565f5d787a48dc8d716ad"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_96c12744395a83a9b1c3baf7",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:e35313eccf502bafffc35e1c3bac677215b2aca004d0d7a217c5b6efe2bbdc3b",
+            "start": 653,
+            "end": 1434
+          },
+          "text_sha256": "126f3e173e3f5a44cd8be39a6e7d8ad06b689f36752334af5987afe0ef548ec3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_9b196c4ec2c9440bfd20eb2f",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:9bdd890e665ff60abc62cda64e17e2f0884239ff8cc68766bda490ff4af81b23",
+            "start": 2605,
+            "end": 3391
+          },
+          "text_sha256": "6330e27d0bc97a967cec3b6dff92a713fef14d0e083d32db2440c9b16caa2b44",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_cd9e998d549c0fff710e998e",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 18,
+            "chunk_id": "chunk-v1:136ce6eb17dfe08e35438b493dcc25c90cd65d0de06b050338532928c848139b",
+            "start": 1966,
+            "end": 2743
+          },
+          "text_sha256": "d1b5beecdced035d4e4a55956e24a8b94637fdac713284b1c45f03e9728b2ace",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_d52ba3769a123deafdc19248",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:5173d3647d33900b96447de1620ba1058736be7116cbd642a6a7e80a814d97eb",
+            "start": 3278,
+            "end": 4077
+          },
+          "text_sha256": "5a8fc26e090d5b6965bb66951bfc7c65b86f5dc529b6d279447d170378adc4a6",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_e27a250a7ef45e37858fef81",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 16,
+            "chunk_id": "chunk-v1:7a78ecc720789b3861aa859fa42e6c4f286139570794ab8f1c4cc968de1b205f",
+            "start": 3284,
+            "end": 4047
+          },
+          "text_sha256": "143973d42d7da32e91e46983907b9181049d477379110f63c25b97ed9098621f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_ef75eee70e2136062e96950b",
+          "source": {
+            "document_id": "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+            "filename": "security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+            "page": 18,
+            "chunk_id": "chunk-v1:351a793e9693244830690c76667f8d1817f98efa9a9e232d350fca651d9f115b",
+            "start": 3309,
+            "end": 4081
+          },
+          "text_sha256": "6693e85b8603adaee2b5c9d1d7c643506f15346cb2ab6a3e5872dd6022253e39",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "question_version": "annotation-question-v1:3f591e141db314aec7da5227dbfe78a3ca0eeddc18ed359fd7ff3b19c6513284",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "nlp_llm_rag",
+      "nominated_documents": [
+        "doc-v1:82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+        "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "278c02dd366a0f59b132a1c8a633352e449d066df1cb29f63e1edb03ac453b2e",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_1e53058f2bc63589c484a578",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_541c17684d86eefe6f3f2ee4",
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_71e151f920c1285a80b50ed6",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_e74d6161e1aabee6fe02102c"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_15025e0b9e23aadffaad4799",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:32d43823c99293fa13c8b9a8ba8243d115857d0d8edc7f4e6a6f0250ab700a8d",
+            "start": 1961,
+            "end": 2741
+          },
+          "text_sha256": "604ea90b5d60d6ac80ca306ed70f197caf7ecb8b5f4ddf60e1f707ad77732027",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_2b667acf7fa75d4c31e4243c",
+          "source": {
+            "document_id": "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+            "filename": "ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+            "page": 32,
+            "chunk_id": "chunk-v1:9ad88f5f767603b4c3aa896e152bdb90931dc138f6b30f06f4eac58e9550139b",
+            "start": 0,
+            "end": 795
+          },
+          "text_sha256": "0fb21622b0e360a3269a8a410532f16568859e29f2c6af4a1e310fc818aced55",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_68c1e6f81c9a11cae31ed348",
+          "source": {
+            "document_id": "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+            "filename": "security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:10f6e4250d3a372ff34d3eb11839a35df776091b26dc18686a8cb1754bb5fb9b",
+            "start": 2586,
+            "end": 3382
+          },
+          "text_sha256": "c06c28368ab7613481656c1f5798bf0b178eb1df7b2cc9ada539cffea48f4228",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:43fd45b83452a32b852ff7e545e9793409bafa7de37d0e78bf3c46d99e30bd71",
+      "question_version": "annotation-question-v1:f3788ff54faf19e3d55a5c24c249a690eb41d73ea60d730dad20749942150913",
+      "partition": "validation",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "networks_iot",
+      "nominated_documents": [
+        "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "952f911c72317c864c58304f08cd9af90aa9d27a26c51d323ffed1dfa189871a",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0bbb2d38facc28cf913d5649",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 14,
+            "chunk_id": "chunk-v1:a849be2815aed32c7662dbd098147423c094e7cf81fcae808afa92a5aba1e056",
+            "start": 1321,
+            "end": 2112
+          },
+          "text_sha256": "f6e7ebc14cf8ac115bf850a65c3914be014a704798b5fefa09037460bbbcc554",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_257f6a7f354e252c12d4bb4f",
+          "source": {
+            "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+            "filename": "nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+            "page": 18,
+            "chunk_id": "chunk-v1:11ed9d5e82a5e83c0968f01bd2f53de9598261000941e607f67076e550a71417",
+            "start": 1314,
+            "end": 2103
+          },
+          "text_sha256": "f048c3fa8c018647710fbf7ea3bcb20afb61b6af5cbe6ba200b3e9a7a5a61d24",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_42e9a97c4c15acddf0f61039",
+          "source": {
+            "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+            "filename": "nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:723b0197ca3dde02299fda9ad3adcdb3ccf70b862c5c0f5fecfba4c69993c9d5",
+            "start": 677,
+            "end": 1445
+          },
+          "text_sha256": "70c02609652306b0fbe81394c4ee2a1747c6a9f660b070d487d806c5cd54db68",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4f9b520cbf632a4f22d14e38",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:4ddd5165f59eb8e0139f37c8d0d8ef08a97cac1bc3d56817b0eabba79b3b2e6a",
+            "start": 3964,
+            "end": 4753
+          },
+          "text_sha256": "cfd6a97e20541dea6c8ae5095e85dcd9e8a7a7e5ddaf39b5d365ba3564cad710",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_59751f6cb03365435915d7fb",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 14,
+            "chunk_id": "chunk-v1:ba142f7f0d75e1941dcb995cd690abc5e6b23bb0a10623a1c34dadc2c7c774c1",
+            "start": 2635,
+            "end": 3416
+          },
+          "text_sha256": "c1b9087d0b40af866412f55f7e495e6f9c7b39ccea44a18ee02d04cbc38b0765",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_71c605e01db013995376a5c1",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:d541f6f393830df2aa2ac430c2c6f0099a7fc25e3e70d98e95d136338f525950",
+            "start": 1335,
+            "end": 2108
+          },
+          "text_sha256": "758935a4029e297031ef4dc624170e767c47c9102e327eec2e0203322aac9c87",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_7c17072bf080138cf2d28339",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:c37252742b86d8eb1ce656bf3fb3c09f4d181ee2fad047a590887e770b80c32f",
+            "start": 2541,
+            "end": 3282
+          },
+          "text_sha256": "c74fdb5c9145209d218fe9e5326d8a900a08f24d49ac7a682aec3027fcb45033",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_9277b6ffae6f81fb3b2076d2",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:6bcf78d64891f468fdee7f110d2269cc7f4d7b8f8ed7ac32b0f5807d3507617c",
+            "start": 1984,
+            "end": 2770
+          },
+          "text_sha256": "47bf6d227c927f5391370579cc658bbde062aa66c5fa720367e87a304c1bd190",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_a1bcc6c495f1ea100d0b87e6",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:9006a21986d807e7fc4150333eaa5ed0e2adbbf94e2e25999f73e8af362c4e7e",
+            "start": 1335,
+            "end": 2095
+          },
+          "text_sha256": "21996eb6df322f0c61da7d91d7d48f5376bd55a85d4a9f39ba91b3c627fe9841",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b0c9a1ec66ea06b1b3100d3f",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:9d14fe6bad5d45382672f14c57b976f3dec3c3e50499c8fd31f8563a6e4ede42",
+            "start": 3161,
+            "end": 3929
+          },
+          "text_sha256": "4fdaade9c1e1997df63504d46b4cbc37f2f5e14eec9b3f1350cc5306de1a3205",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c66bf20aa8ddb860b785aac6",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:a3cc49370320c6aad5c207175699064029cf2bd9cdf3307517bb8501f0e51bf6",
+            "start": 1955,
+            "end": 2731
+          },
+          "text_sha256": "ebe4a0f4b8bfcf9baf9d752547d744f1a8ffaf4de32b24349d7112965b9e4e92",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f67f6114110866b2c3c2e242",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:c9fc7ec653128b13e7e6d6483e0071d6db112b807643b55fab17a0a2cb07b9a0",
+            "start": 3784,
+            "end": 4566
+          },
+          "text_sha256": "51214ad85dbd69eba9751e4f7aba65346de0f16c7a29dcb5a3f9494340e42643",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_fb7ccbc6b5ffaeeb1a2f89c1",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:5671993d50882f4fd78931d7b6d35688e36134fa73f84ea1326543086698a217",
+            "start": 1997,
+            "end": 2787
+          },
+          "text_sha256": "baa3381a1fd038c90ef81451dbf3e8ede5376298849cfd29b6c6e518123cb96b",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:478bc8c27a0b1af0a650319d987f2cc1cdc7c743cf0aca70ab2f2ac0af60fa13",
+      "question_version": "annotation-question-v1:25632975e42e0ce3cd2876871253ad0d35ff3451d04774c0a11ecd67127dc70c",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "nlp_llm_rag",
+      "nominated_documents": [
+        "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+        "doc-v1:8c2401d80a1901839efdd0d9a43316e86557b9f8ae790318b1c66ab990efb2d1"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "8d83aecc5ad35bd1de154d9eec16a09ae5551772d995b4a64903a2132c5e9009",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_124a03ac70fcdad6a6780d0a",
+        "ev_33ae5f3a1ae1ef24c5e7c235",
+        "ev_3a4ba877fa00c563c51171c6",
+        "ev_4150ae4913d5b6aa8bb31aab",
+        "ev_7b7d4b2d1aaf966964e6e908",
+        "ev_8d21677f89de7a320ba736df",
+        "ev_9fd75434db7d4767825d45c9",
+        "ev_a54c0053b09ceb3a7eb30e44",
+        "ev_c09a8d04d85ff9e4128cd1ab",
+        "ev_c90a14712991d4a5f0846108",
+        "ev_cd56678e9a309ade6fc47451",
+        "ev_d98b4fce1831349dc926de46"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_dca1249716f4d9019c2407eb",
+          "source": {
+            "document_id": "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+            "filename": "acl26-2026-acl-long-38-fastv-rag-towards-fast-and-fine-grained.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:a5c0acc2fe4efd31a0a94d271e2c62fe2b7aff6046e4e8dbc470fe26219c9469",
+            "start": 1305,
+            "end": 2072
+          },
+          "text_sha256": "95ccadd27b0b26fde279ed49ad5b4110e28f7971141d3f2744e401d9770388f5",
+          "rights_status": "article_cc_by_exact_embedded_example_remains_blocked"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:575f8fa58e964b09a3f6631809978c38bea50720dbd37cb5927f22824be4d71d",
+      "question_version": "annotation-question-v1:796029185990ac94e55082c397467f1d09e53d1d399b7c456c2e8412c549a3f5",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "machine_learning",
+      "nominated_documents": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "90107a3d727fce2b1effebab37d4572809972ad5b8065ff3dd2a4b5f5993388e",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_00cb1094b3ef165a3dbe3062",
+        "ev_03d870dd1214034d0473f1b9",
+        "ev_32a7c2ab49c6387dcca1dfa2",
+        "ev_3a1f696de3fba894f025bd19",
+        "ev_534ce59d26428042938cc2fb",
+        "ev_978689027880c83683cb1fb9",
+        "ev_9bb6ffaf0fb4dd65ba9c01ad",
+        "ev_a41f9f196455da24d0e5c684",
+        "ev_d5fdfd7e94d0d405774edbcf",
+        "ev_e73682f980a3373ad711a473"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_00ad8e9e0a58939ccbd4b3be",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:82903834bec0d6168c6ffcec73268ab3f30f699c97c5a21d8d0ecd1e4e020f73",
+            "start": 3928,
+            "end": 4673
+          },
+          "text_sha256": "97fb5c6b0480f66d7f6e2eb4a9b51dbff91dd7d151a269af16ad1405d6ea56c7",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b7b241f15150915e84dcef71",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 16,
+            "chunk_id": "chunk-v1:22d48679f78e1c3843d8516b0800acd234d74abb7ba22c6105d1ec416c09d9f9",
+            "start": 1329,
+            "end": 2096
+          },
+          "text_sha256": "57113fe390513d452e009bda7a5a47c5f7db5ab9ed4b83d4bdfdbf98adeafec7",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_e30bcf2de90e5e4e6e9ba4e6",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:9e067144d46b3cab558a0886a3877171481a95f4e8c4485f6c70532e5e6680cb",
+            "start": 3222,
+            "end": 3971
+          },
+          "text_sha256": "6c9960aa39934942591f90737f32d644d1206039adb80591f33ca8b1d5a7ba41",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:68932f42b55ff14cd25a8a70229f9fe3d4184e6abe0be723a14bd74d444f4459",
+      "question_version": "annotation-question-v1:fbee0af676874389289c2d044c7490b20d54fe52a17ad83c3cdce64a01602ae5",
+      "partition": "validation",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "machine_learning",
+      "nominated_documents": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "64553b115c01a4b4f05be9b8adacaa112b61c31bd11fe9773082976fcb7a7f30",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_00cb1094b3ef165a3dbe3062",
+        "ev_02991f3dc936cbfac99f6db4",
+        "ev_03d870dd1214034d0473f1b9",
+        "ev_07f2d0d89b2d3d5f853d1937",
+        "ev_0c63507ed4046927a0383b97",
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_7dae28fade8f30d005f9a824",
+        "ev_9fcb38de6c9268120a48b5de",
+        "ev_e73682f980a3373ad711a473",
+        "ev_f715dd7bd89beb0362a978f4"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0000664efa4a2fa99f626f74",
+          "source": {
+            "document_id": "doc-v1:c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+            "filename": "atc25-lian-universal-checkpointing-a-flexible-and-efficient-dist.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:f0150419cf24e7a3b8b75e70504b862430d2774992836d4e1b1378fd4a4737ab",
+            "start": 2638,
+            "end": 3382
+          },
+          "text_sha256": "4b08369fb871da40f9a07c994b1615bcce5828f42db5621844c598996340328f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_a7fdd9e1bca9d5b7e662d55a",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:b68fd109c489dacabe17761e4f91faa19c4df9344779798f31a4f091d42bd040",
+            "start": 1307,
+            "end": 2064
+          },
+          "text_sha256": "3c67528e22041c7769619889f4ff2ecf64d506654e79b28446c6611dd1524aa0",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f0bdbcc99c6060a01fb6b6c0",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:144e2cde3a92066aab5f9fabdd6691c60689a5eef3bfeb86c5f6b1913949f460",
+            "start": 1303,
+            "end": 2068
+          },
+          "text_sha256": "4e95044390a64283e20c1d0b2dab0fce87efe71a3f4ac8ff08804551c84c0791",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:7536f7a6c388fe50091bc217a683edf38987b7b88910dc445200c20456411171",
+      "question_version": "annotation-question-v1:e7a1ecaba76e92c9067804cb0b1e1c1221701e9f89c32146c873aac8a613b294",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "networks_iot",
+      "nominated_documents": [
+        "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "5fb6f51244e256a6690d6a534e9619f2ab249a873d4e782e927a8bbbb83e81e1",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_17ce448c3679cda6b06aea84",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 19,
+            "chunk_id": "chunk-v1:49b6d904d8a1740a8cc50270cfcb84f89ffed38e350c166bac8fc1dcb092a9e3",
+            "start": 670,
+            "end": 1435
+          },
+          "text_sha256": "339a73cde8fd67e5c2ec13f7b5f8bdd51164074b5f01afd0b548c37db7e4ea40",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_1a4b182d0010bb1a4a81e6fb",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:4fdd1d65316bbb90a2efbc6ce069167526e40e2628b65ef7008c84658aee42d1",
+            "start": 679,
+            "end": 1431
+          },
+          "text_sha256": "caa21767f429377f41b04920acb3c51925e8d002f770cb31b0f8efc8ba476e04",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_227b2e54b6d145515664a980",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:e4ef7e81fa04832c6786db9b2a75a8ca43a52bdcb9f873d1bb690f7a46dcd450",
+            "start": 0,
+            "end": 771
+          },
+          "text_sha256": "423a29b350390d3fedf599d04484b054c5b9707b8136f51554fdb19fb6b6c3d4",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_29ac3b6ac28ba6abd23a8072",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:0411cd4f20c2cb976283d0db482ad91d6994e0eabaa52d57a826cf9c87c7ed8e",
+            "start": 3909,
+            "end": 4669
+          },
+          "text_sha256": "04e5a2c142fdd9e7691decc8e6e07317acc858876060823b1caeafe1d101824d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_2e4b3efdebfb5728d7f664f7",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:37253cdf2095d3542edfd8a9270b5a15851f97943ae0764e2e3749b0a63101f9",
+            "start": 3352,
+            "end": 4121
+          },
+          "text_sha256": "6fb05882db6d59d3c76f40e505dce7d289548ae59a829b2c64e90b306030889f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_377dc03c3f3b586fad1f6aa4",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:382a51abff64db03ff16ca05adb88b92d858aad40ac9fde00dba5837e2582bc8",
+            "start": 0,
+            "end": 794
+          },
+          "text_sha256": "8a72e81f6702a9744df9ea7b55c5eac378a8011a94e60ea715c46504026d592f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4a7e770b6c4be40b2a64b2d5",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:a686e425715bcedf09fc098321d16f5a45b7319e41e2142bc0d784f34d0f5456",
+            "start": 2606,
+            "end": 3373
+          },
+          "text_sha256": "28f89563ba7b4f93e8118bafcbfa7974464571902cb6e0d9c11b538defe1209b",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_68493d8309283d422188c885",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:6e1b72e30e3787c368339a016a12fef16dd5127a1f94110a4e7b2a7e18d671f2",
+            "start": 631,
+            "end": 1393
+          },
+          "text_sha256": "be52eed8c83e3727e2b88186d10638f543765d6dc3af0936bf6e52d1fb249e6b",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_6e653143b15d54c5710c9932",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 14,
+            "chunk_id": "chunk-v1:ac0eb818594d87f876468a38be208ecce5033cd485d94b03f3be22e4a80be741",
+            "start": 3288,
+            "end": 4066
+          },
+          "text_sha256": "755f8aa430888dfeffdfa58f3289cfc9289f988282bc0a8e5d57b4c15bf1afd4",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_756a800d983f3fad0f272590",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:c9c880fb2a1421a113b16bf1951ff9bad70a47a6de7ec791da0a4018a41d21a5",
+            "start": 3231,
+            "end": 4029
+          },
+          "text_sha256": "917a21e445b99dafb1e33b7b9eef227d01c7c082f10ac15902eaa0062fb686ca",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_877e17804e7f0396daeac9c1",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:639540b278066aa551facaf4e15bbe4fef6c162e6467cf92e9410e87603a5e94",
+            "start": 3181,
+            "end": 3947
+          },
+          "text_sha256": "51e95804c3317e49ce92d9f6d3662bca20eea3b4685ff7e03712c444ad133b14",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_89e586d43a99a13a685dcf7d",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:9607587de874ae80be783f86ba747c435719c0b18258ca295c77b90ce42f5990",
+            "start": 0,
+            "end": 755
+          },
+          "text_sha256": "49a359d735553adc83b4e0e5cf81e6bc9515a2a7ce5315d8be73894cd0c5eebb",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_9dd27def151a911d976d1e7c",
+          "source": {
+            "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+            "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:c00f9096ccb80d1659db3187c153702e13601b710c239a0eb474cf8d618c5f3d",
+            "start": 2517,
+            "end": 3271
+          },
+          "text_sha256": "9b3f7473d36a88858a4d8821d8adc6355bc510cd6abffed3fb148c0e8d8a200f",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:848e8a2779d560ecd9890c223c979f60170a84bdafc79411932f361f8b3e9d26",
+      "question_version": "annotation-question-v1:6ab0641660dc44632274d4ee7d4b24b00902876c24fb733c74b496cbae04000e",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "machine_learning",
+      "nominated_documents": [
+        "doc-v1:1ea2387c89a1af5d501370732f5d128ac61a3c48a3b4770da887605699fc80f8"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "1d3e3fc0a6a891122f1d06939c7efb20da73e294db2a662cd823051e954e982d",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_0c338c121e9b2f2f903df895",
+        "ev_40d1194460a881f6e7d5fc9f",
+        "ev_4490bc38cb8751a3afbcdb4f",
+        "ev_78bb48cacffa11155d385f2c",
+        "ev_91249b28d2f2542af88f2347",
+        "ev_a6ab7b428495499be62de059",
+        "ev_c65acb002a4d1f7b62e66821",
+        "ev_cada51d6786ba8855bc98992",
+        "ev_d6f84d1043440c81aa240cc0",
+        "ev_ecef0a73d710798e4f0fba17"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0c3e64c30b31964ce6ce8f71",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:c8077a5f813f2e32d6dfc79cda9b18511464fd481272105bfb6f241392874c22",
+            "start": 619,
+            "end": 1406
+          },
+          "text_sha256": "23f52533fe0a49e32304b6b9f5bd1c4fe5ddc13efe715edd3e70189af3cf4e40",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_37188e87bc31dec8e197830b",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:bfbc9230b4ecbd845d4a9960d7b405cbae8e9d6cbe51886faea05e2f051111e3",
+            "start": 3835,
+            "end": 4596
+          },
+          "text_sha256": "5efd92c881170c1de1fff9b70c1d27af5cfdb9851ea9d1a142a666feb3889500",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_7304ac21ab5ae8fca4975664",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:802314e288a23f4ac72de199aab79b908f329eeb421d9ae94c9cb06a2abeefc8",
+            "start": 3875,
+            "end": 4618
+          },
+          "text_sha256": "2bc4a2d3caebe249827f2f18c76def2a05ff725556c6e898a1e44ffc69937ea2",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_ad713f6639ce7a152f391df2",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:9e3049ce0f49155bb57742c965fa8e530089f1b994bc06c9e03ce8a6620192df",
+            "start": 1260,
+            "end": 2049
+          },
+          "text_sha256": "d4480a4cd6d4061545e5e6fc905374923ca84b1024b34be067f33c9f6c34b656",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:8d07450c39ebb40e70d7c6a4d5bf5e5c9c1e93ecee634920364fb1dbb0de97f0",
+      "question_version": "annotation-question-v1:d2d8e08002c5889d52d353920dd890922390ed1c425ebee11ff29112c18c8a2b",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "nlp_llm_rag",
+      "nominated_documents": [
+        "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "6dc9d8b171426268b6808768a489dd6728a384397638e96f90e98984b10fc1ae",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_08682c892732aa9f9c73ebbb",
+        "ev_1307a4d7435b7264f490387c",
+        "ev_44556d93d933ebe44b211e28",
+        "ev_4b351af3c7eb0ece454e4684",
+        "ev_bb60a827baa9d063fb9d2c15",
+        "ev_c9e2c06bd3e7589c82a3b5b2",
+        "ev_f01193518ce860965429f242"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0378a5018ab8a03857f6c0b3",
+          "source": {
+            "document_id": "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+            "filename": "nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:e0ee60103c450b8e96238979d89a9e48473eb2837e891f1aee15da3d3d6c1350",
+            "start": 1962,
+            "end": 2729
+          },
+          "text_sha256": "76b2810de173f346543efe3f7ab8d27fa8e9de61b15ba8b0cac36cacd718d171",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_49f368b348fd8fccc2a7c137",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:78bd49a4f9b74de3a2b658435e8553f0b4e0d091ce7166611895c6b17b9cfb1e",
+            "start": 1942,
+            "end": 2685
+          },
+          "text_sha256": "61f854b33d6fbfa5b7ed51c4fbd74d0c13fde9412095b792369409f32c77d60c",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_56d7e4bb3cd844ddef11a0ad",
+          "source": {
+            "document_id": "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+            "filename": "ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+            "page": 16,
+            "chunk_id": "chunk-v1:c37ddf76ca6c8e10be80945f4ff022ffa95c95c87d52fa11334ae7562dda62af",
+            "start": 632,
+            "end": 1416
+          },
+          "text_sha256": "0bb154771a2804fd57174714ff1cf33192de4c9efadb400c92e035c8c6e6263b",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_5804cb15b7c9c7d5489c0387",
+          "source": {
+            "document_id": "doc-v1:f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+            "filename": "atc25-qiu-hotrap-hot-record-retention-and-promotion-for.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:83c352c73205e7a74df3874aa41c9b69f0f0e58e201f6fba988970a1e33ad895",
+            "start": 674,
+            "end": 1438
+          },
+          "text_sha256": "f50580f023196621467d5b82274ef5749c15dedd8d33c8b0ebace1f32316ecef",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_8df0f4ffabc42feb4eb8bd5d",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:53a4b8972a2d2cb1d812b5261288052379c86ab37fa68915bf7fe96859af18cd",
+            "start": 3237,
+            "end": 4014
+          },
+          "text_sha256": "fe217c30c31d6848126546a0117555d1df385c1d46250e655c976f7999deb9fc",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:8fbf6f91bfb98456d50f2f70f2f0d6622b65e3f379f284dbe8d9c322095c79a0",
+      "question_version": "annotation-question-v1:af526e444029b2ddd45eaf28db9316b3638678a9f7990baa9463801954597fd1",
+      "partition": "validation",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "distributed_cloud",
+      "nominated_documents": [
+        "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "48d94144bf793ca6ae2c1213f6b12652a0f15a2a7d9b819d0e27a56f98900ef3",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_132bb4750e30c0063543ba84",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:d4166e5bfe55d7c16a0e73506c83203c1b6ca609783ad72f5e52ea6005290978",
+            "start": 3865,
+            "end": 4661
+          },
+          "text_sha256": "860c125184cc8d75534662ddcc7be7a15d6b963aac23dfac218f26551a16a026",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_26e7ab3f773c1a2d9ac2c10f",
+          "source": {
+            "document_id": "doc-v1:aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+            "filename": "nsdi26-fan-bifrost-alibaba-s-next-generation-vpc-network.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:b6da9594afaaf7ff735f731f26f8a18d4c47dba19d7401e4fd8a3913020fa36c",
+            "start": 1282,
+            "end": 2031
+          },
+          "text_sha256": "19c053ac833f68784cfdd234e4183c6867d3894949d3c26f6392019c26eafe8d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_625d492b2a46bd7e52b44fa8",
+          "source": {
+            "document_id": "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+            "filename": "nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:7a58cb7961409ab9f9f117df41001b38aa9491cf44e9ed84507a8c524cbd2dd9",
+            "start": 1992,
+            "end": 2774
+          },
+          "text_sha256": "ccbaef231bb5cb902ad4962e3a7f4069e7b3a8bfa4036bedc1d053abc8473c7f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_6c4388f3c0a57f72afb81eb5",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:8376a16dd53755fe37ea2f319dfbb9445c018f0a0b55b018810097ae1c3daf3d",
+            "start": 3263,
+            "end": 4055
+          },
+          "text_sha256": "5f006d3965df324627f3dde0aa6f603663496e6f964d454f08c20ed10269bc1c",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_7d7148ec3091608cdd93d804",
+          "source": {
+            "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+            "filename": "nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+            "page": 19,
+            "chunk_id": "chunk-v1:bb22841a62097ad0b87ce562641606716b2953bad8f1e3f6cae2377c28a7c3b8",
+            "start": 3317,
+            "end": 4113
+          },
+          "text_sha256": "8c400accc65c6e8e6744c6b87ea34447778c3696bb55ef08438ee50c3346822b",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b0477a450ab35d68617df6f0",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:7e8577cbbb4ecb6e03e5d9884c0a8f15e969b6a4550a3c288a7403f4e5f99d61",
+            "start": 1998,
+            "end": 2757
+          },
+          "text_sha256": "b7ac6a90d18c110a897aabacf9bc249b3d4225468dc2dae7cea3f5b73ade84e3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b249be431a1b458803313268",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:fbe947fa06572a21e96148527f1b949419f059f1d0057e9a16787055f42ee529",
+            "start": 4617,
+            "end": 5401
+          },
+          "text_sha256": "234d63cc9ebb102bef3e575a0bd62aa8d301a63ff17d4cc3c5522f66c8f56f87",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_cf674d56b9d26ad0ca4b44f3",
+          "source": {
+            "document_id": "doc-v1:a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+            "filename": "atc25-lu-fast-distributed-transactions-for-rdma-based-disaggre.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:f221925f3da6dfa23da26aa0c2e20117a677af054335763f9d936f96efb1cc1e",
+            "start": 1285,
+            "end": 2075
+          },
+          "text_sha256": "a2ca5c0c1d0cb48989fc3aad0d5872c2ae701273c6e114a0ed4ba861e186bc74",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_d464a09803431d66bfea10a1",
+          "source": {
+            "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+            "filename": "nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:942faab101f9fbbc084f90a62787a3e5f3912ef6180f765e89ed7a111fe3f238",
+            "start": 2593,
+            "end": 3334
+          },
+          "text_sha256": "e7bce20c21813595762a782e2eab2480b40224a73be9c599a5067195cb3fb84c",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_d935178d0938b92694565691",
+          "source": {
+            "document_id": "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+            "filename": "nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:b63c089a38dd55774e960d6a8f1e68da759eb5219a07de8704d87e940807f6a1",
+            "start": 3211,
+            "end": 3977
+          },
+          "text_sha256": "635ec040fe57f08c9023cc208a7e74a76a5f130c17eca646c8617772041f0972",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_deab3b1da00f878602f8c686",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:ea976997e991e148fb575119d7d366c8989f4fef6e79865f8741bca3c6169685",
+            "start": 627,
+            "end": 1371
+          },
+          "text_sha256": "1e3d32695da220ff6b6a06d5011d8c49ffa8ac624e26d0c1a657ec0f7f00cebe",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_df7b095deea369e844ae7e11",
+          "source": {
+            "document_id": "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+            "filename": "nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+            "page": 18,
+            "chunk_id": "chunk-v1:8172935bc5f5ade3d03bcac4b83b348532b787ef894914f34711ec4bb65f3fc7",
+            "start": 2566,
+            "end": 3342
+          },
+          "text_sha256": "7149952145f8af1d0babc415ad30eae42acf90112c93ee8552843ceda7c21397",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:b12a86f2622a0bd903adf5b74ccf57399ab99963510738695c944f903bcf1e15",
+      "question_version": "annotation-question-v1:2fd1fdb393ac8731af8aa601d75143c72da3c1f6f8e7f19384557bb951d381c4",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "distributed_cloud",
+      "nominated_documents": [
+        "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "f023eb8f381cd0ec2b8e30b9b6eed8c6bb781c4e21c7b9766482b8fb666aa8ca",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_235fc1a85ca3805e2cb8ded8",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:a4968467eb8c7d1d5deb0b65eca5b7f6477ee33c10def24b63d7924379c836b7",
+            "start": 3901,
+            "end": 4539
+          },
+          "text_sha256": "108cc9f58b7a9d73adff38cb89dd1cf075f723ec8fb43148ec32fb51f97dee42",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4650e21c18438498d5547491",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:61564cf36bd9f0724bb9c9fbe74894b8cb42f94f1980d2890b54221f1a102170",
+            "start": 1297,
+            "end": 2068
+          },
+          "text_sha256": "75a6828f3ba5d80f64e7e5d485a62fe6a7a5341e493cb7f50e0aea62ed9570a3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_54759e46b833c5dc5054d7ac",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:df8bb4b32f3938bb7e2178a5abe3099d5b5b0331f84948b65d9e8453504d8f45",
+            "start": 1933,
+            "end": 2708
+          },
+          "text_sha256": "54c6a8c18f1d83d195a7d2992ab84fc692abce149c7530d664f49e7d27c39e7a",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_705c31601011e543daf9de3c",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:40c918a3d2373c8e93adcf817b6366d5403a64e1dff22c98ccda4f85b1aca620",
+            "start": 0,
+            "end": 782
+          },
+          "text_sha256": "616fd7197be173a78533c96be09694ff6ef50102d451db147b9105f0af8b1545",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_9df27d50f8bce9ef91bb8db3",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:bd3032e054d34f49e76f24633337e919e25b4b75afb83e9e311df958250c5465",
+            "start": 5202,
+            "end": 5486
+          },
+          "text_sha256": "9371f9bc30584f55f92c766c899f9ed4ccf235234ad5d7c329b591e036674d2d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_a3de93bebb0bdf28fc12ac16",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:de4e7d2077cfe2dccdd78254461ce548709c8475fb5d2fb570869ae483c7ae6e",
+            "start": 1932,
+            "end": 2698
+          },
+          "text_sha256": "ef6f12c4bde9b4752794ffa053ee8d743766bbec15f9ab8190f17261d2e4b378",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b114f7d73d31e4e406498bbd",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:d9d34febc197e257ca01b4072ecafb595a3f4c70cc7edbf71a753fab30ecd967",
+            "start": 660,
+            "end": 1413
+          },
+          "text_sha256": "0d4cbdbf464afb074b305d6fa84ec2aef14022ea80e6331bb03f00318a2c5f64",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b3962d42439562783b63305d",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:6396fbe43665297ab6cfbb065ae8f563b706c29df3a612aa542d963d4f9a047a",
+            "start": 3991,
+            "end": 4744
+          },
+          "text_sha256": "dd62daf6f4f0ea65307c7bd4718dd2d3c7f5e1e4c5bf34ae3f6d7573dd9f1688",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c137f4af9ca7a8989851cd67",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:9d68beb79f0de8686a201882aeb81f25ac2b1363b4ebf81b04cbddc6897b1a93",
+            "start": 1947,
+            "end": 2736
+          },
+          "text_sha256": "77f1a32191860c0a669854219a9cc38e341d5a6a77d42af3a2bc399772a47e28",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c2ec019c41df07bfed5f88a8",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:d890940fadd945e297c33ef86b625613cb64f01270de58f44b4996156e38031e",
+            "start": 3874,
+            "end": 4653
+          },
+          "text_sha256": "d5e21876363fef704e7a6a33b63fc75065913ae845ac37805bee126959865318",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c668f4058ef1edbe03155777",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:5315fc3aa9425106e845ebd67673fbef4415a4b3642a56e8eb7e3a068c4fbdc4",
+            "start": 0,
+            "end": 792
+          },
+          "text_sha256": "9e805546c29948cb5d20cf0a7b8aba1470f4a49bcdef65ed93f936349cb0759d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_d6023f05f28213381c9cf94f",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:c2d99481f391af4be0cf0ec1b1dd3532ce70773b6741a61909ab357c7fce6473",
+            "start": 4528,
+            "end": 5315
+          },
+          "text_sha256": "4c78ebfbe2e8cdaa71218a2eb70fff64fa85862b16a488059e6b566b0cc3c05e",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_ecd3d5b3d15659e9c596c72b",
+          "source": {
+            "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+            "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:c9c7416663fc966f6fa67b85fa8e0e742a7e21990252339c712679476ea5cb32",
+            "start": 1941,
+            "end": 2730
+          },
+          "text_sha256": "d731a978002d44f08e9da0937be836a0a0787c742da811ccbc1349b9129131fb",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:d11b00056000e2012abadc51f9bba41a04a187c0e03107425d25c605bd4282e8",
+      "question_version": "annotation-question-v1:e40e1ab949df45be48d27c01e15f161827be3a2526a7600c8b4317ba4464002d",
+      "partition": "validation",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "nlp_llm_rag",
+      "nominated_documents": [
+        "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "7daf4b243fc542221be2bbe2c29d6dd68fa29ff38b87ddc79163ffce3e578153",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [
+        "ev_04cf2baff347280f1c1de655",
+        "ev_1d8d974847aa8f021ad566fa",
+        "ev_1e260ec05541186f4312b2ec",
+        "ev_39aec93c1f190ed9aa2cefc5",
+        "ev_3dfdef35a0e1b0c8a3a67df2",
+        "ev_530b7972903c766ebffc7180",
+        "ev_6eaf9bd3506d9b595a1cd09a",
+        "ev_9ad10a431e5c6c75ffb91e64",
+        "ev_ec3883874106a121997c4199",
+        "ev_f91560703d55a8ba1fc1f685"
+      ],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_ad713f6639ce7a152f391df2",
+          "source": {
+            "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+            "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:9e3049ce0f49155bb57742c965fa8e530089f1b994bc06c9e03ce8a6620192df",
+            "start": 1260,
+            "end": 2049
+          },
+          "text_sha256": "d4480a4cd6d4061545e5e6fc905374923ca84b1024b34be067f33c9f6c34b656",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_d962471069fa7ef58d6666d0",
+          "source": {
+            "document_id": "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+            "filename": "security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+            "page": 16,
+            "chunk_id": "chunk-v1:0d2fcb0b476f46f6d3e3300b02499995fe3eaebbe5e058e4e8f46c63e86f38b9",
+            "start": 638,
+            "end": 1398
+          },
+          "text_sha256": "cc6e55c712af7a408318f3e9407fe3494440977fc2755c31c4e5f6b42ce5e72f",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:d801b90971180937980edcc93513788434fd617ef32f793e440aa671e9b48627",
+      "question_version": "annotation-question-v1:2035939f98a029b32ace9ea91f4405a6ff411c0f9426c64fbef937322fc04f28",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "distributed_cloud",
+      "nominated_documents": [
+        "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "88a44cef1303c120f989123e12c27563ce36d089b96dfce72cc915fde895f3f7",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_02f359c1fe5d9a5608894cba",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:e513e12128324bbdaebb0ee238b8cb760f62f8c4e53086b2af63a140a2f46868",
+            "start": 2585,
+            "end": 3366
+          },
+          "text_sha256": "7f9e26a649fb371e63c6fcbead54bd24b09d55224fa9d19357aacd8f8a7ec7d9",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_18c8d9b2608bff5ba3ac231e",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:10a8bb8778905a69c88c2c3a506cd5829614791f68d90473869ddf6784f81c84",
+            "start": 4500,
+            "end": 5198
+          },
+          "text_sha256": "a938f41a49114cc2620575218ab359f239e1970f9d0e42b01648cda7d902facb",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_1cc76912e53cba959e756c3d",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:887b17881e4cce245e2db0c78249301f5c4816ac04617ca66e453d38f59e1e51",
+            "start": 3254,
+            "end": 4010
+          },
+          "text_sha256": "610283c6449e76a80b5c89e27bf3204f275e38b784438c26ce3a2f778694d80d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_2c994ee44316a22e5a1daf72",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:d145f87bdc7e3f68fa942e5340a73b2a20104bfb3f9bb85de5bb9758292eb982",
+            "start": 4554,
+            "end": 5323
+          },
+          "text_sha256": "8e21271a419dd4e631a2fbe099a1196049c45e8034475e34b6da4683b9569e2a",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_49026baf87d68b7f57530599",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:f5cc5499523189f42e10c3553eac74c173d1430db14c6817978f17662ec38ac8",
+            "start": 1937,
+            "end": 2692
+          },
+          "text_sha256": "b57abfb358c8e36830c85bc6ef57b14881f81232d9136f7107a835b3382ab823",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_895820b6986ab74e4399ab7f",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:35dd70d50852eb5a505f1250108a1ff50b72e07214e7e7b2130d37ae4557520d",
+            "start": 3228,
+            "end": 3972
+          },
+          "text_sha256": "344b3d9a9d60c3be2fa79969d62661a9a50daafe1136e516b1318637ecfb290f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_aae22e4fa732373cbc4d9fd9",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:cb97afbcb74b4106f5d866c4c896c0b7350a9922be3891e697d2e073d876f9ba",
+            "start": 680,
+            "end": 1429
+          },
+          "text_sha256": "4cb6a39d56ce2161ca64a8913e5d7fafc3374889b83339c4bab9acd8f30bb601",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_cb589dd27ef6a398ffefa616",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:36f3f64341ace978876daf785e23b8456abe76c1f4a5e86c00e074442f99d9e3",
+            "start": 1923,
+            "end": 2706
+          },
+          "text_sha256": "a7aad2dc62d3afa4b0e33e3250f6d39fa2978bd5ffe711ffccd91366cdf9d427",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_cd1dbb5c5083572c88db4e85",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:b8719170de1f04dfef0e075eb7132a4edb67e6c6d7712d37c5200f8a3a6faa7a",
+            "start": 3882,
+            "end": 4629
+          },
+          "text_sha256": "a3c1e44d3e06a504ba81c6386c239d9682161b5f1801b9a90885d474d00472e6",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_ea856b248e1075addf443f1b",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:e16acf59fede9b101937af2d3a3fdd603cf993b3e05bb1ecd921335d10dd32fc",
+            "start": 4498,
+            "end": 5291
+          },
+          "text_sha256": "53dffb88865c451a67de5699dbdcd649f90f0cab31e3a2f10a479af5a0d2fb40",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f145b53048c612e49f3e391e",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:05433e4ddf4d0f619e50870c02a0eb356bee8810da0517e16f747855834b3b27",
+            "start": 3854,
+            "end": 4620
+          },
+          "text_sha256": "0cdac4c3fa6aae2014ce4c349aacdc937d60a31a1df49e719d017b37b0c126bd",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_fb2933e38727c85f233aaf7f",
+          "source": {
+            "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+            "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+            "page": 6,
+            "chunk_id": "chunk-v1:2b974b043045cbd5f4ae4b5b2f2e8b760ff624d9ff1f916eb17ff5f79776bbb0",
+            "start": 4499,
+            "end": 5248
+          },
+          "text_sha256": "d38a0ee6d19cebf01fa422f75d434c7b8c812475750e70459fe28ab60e8991a5",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:f26fc88f68f01477ab54ea9ada863e78a0799288a7e819a1e7b8ab0dbd258b74",
+      "question_version": "annotation-question-v1:0e14e5ac314cd8ffd290cd49618b2baf39f05d402ee2803ee5bc5094ff7008fc",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "distributed_cloud",
+      "nominated_documents": [
+        "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "bdb17f5e871b087a339e47a1eb3615a925a749e78e8642bc9c6789c021682860",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_0ac820dac5130e2ad94e5f49",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:82894a4271ac3880edc51c4ae31394644aeea42681021f8eadac19ab36ab9445",
+            "start": 2593,
+            "end": 3392
+          },
+          "text_sha256": "d4a05d46a263f3850388efd506c1715f3adffc842897720a1407faffdd7d83a5",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_1aa7d177c28d54ca81255885",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:0953d038dfacf4d717da5ac1926c395868d6162cc22bae7a909fb3ba0b157744",
+            "start": 671,
+            "end": 1450
+          },
+          "text_sha256": "eed68709e1b9b47a6458d62ec0fb4f11258bd7bbbd9145621e3c24c199f6a9fe",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_26f74a9a7234bb536d5c2b9a",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:52dc3a3a07db19f90c07ed6c6368d88131d09c4fa38d99fe8f8ce8e01373ed45",
+            "start": 3270,
+            "end": 4035
+          },
+          "text_sha256": "ed65c4f5e4dcd65b0ecb82af9de3041a253856f11bf502596d4dc994dd1a7e22",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_2a7caf0e4d6749e453baf001",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 5,
+            "chunk_id": "chunk-v1:efea30270dcb50ba5b9a3ae17a63ef72ec72bc76784d717a88a950c9e5caef0f",
+            "start": 0,
+            "end": 778
+          },
+          "text_sha256": "92e845b970d091b19a828841113a88a8f486bb7fe49d7e81843358951c86660d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_679e9c405b73ea2aac191859",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:ee92ba19a2e874e61a576f718489175540203b5b2ee372db92e278fbb5af7689",
+            "start": 0,
+            "end": 792
+          },
+          "text_sha256": "e4a667bbacce463449823e783962355a575aa1377396b95ccbaf4be5362b0529",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_6c06b1bbc9636911c3c419fc",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:8e952e926eee99fb009ed7152a96980210cb6d5ef44955e0a1664b3027c5c0c5",
+            "start": 3914,
+            "end": 4686
+          },
+          "text_sha256": "2a66a34f3ba9b2247d3353ceea5cdf73fc6ae69d6b99957de5563e2e8927124f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_74d3c577011f6faa794d02d5",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:69178827eda4f3e9d7fb8016664ec61653b10f47e9e8ba1e903ea0eb182e3bd6",
+            "start": 1976,
+            "end": 2773
+          },
+          "text_sha256": "4d1b6a579a193d31b37be561a5c91321a1377edc5bbcb07e6c40ea0d542ef55d",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_835da5d3b0035022e473fb88",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:bf80885833e9c4d24126bc737ec9e7a7bc6b07af304d3acbdaf591ed04b00c53",
+            "start": 1282,
+            "end": 2072
+          },
+          "text_sha256": "f362732644c3e90f5bce5417c001062e4b999c0568a6ce90169ef77fdcfb270c",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_99581d640b02ef87b748b088",
+          "source": {
+            "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+            "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+            "page": 9,
+            "chunk_id": "chunk-v1:dc21c59b10c25acea73feff904cc8c35619a53bcd8f257830594b642d28522af",
+            "start": 5282,
+            "end": 5728
+          },
+          "text_sha256": "c8e81bebcc76ef2ccfeefa14a3153fe400ac35d3af9dc3b09e2e376fa8eed904",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_a43dd65f82deea5ed49d9f45",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 8,
+            "chunk_id": "chunk-v1:0cdd102092be975682429ea55dd94f360ebff8118c663ab98b87e2e2b072d67d",
+            "start": 4567,
+            "end": 5120
+          },
+          "text_sha256": "9af760f97323f6604012f5319529ecb97d823d210e5a0c1277755882b9955432",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_b6dbdc73460568ae1d4d00d8",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:14f8d75cd18e3a9edbb0e69f80981f034f1f9f9f57889c32dcdaf2f5cfac3c86",
+            "start": 0,
+            "end": 771
+          },
+          "text_sha256": "a3045f1738b1c62b6968da49c1f3d68ed88f983713bc7846f5812f6188e65b5c",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f09fdff4f52356283020c36a",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 4,
+            "chunk_id": "chunk-v1:6bd2d3170efdb17a3bc6e5a9c79e4d8c207c4805365856e492100ad9754ae2e0",
+            "start": 0,
+            "end": 746
+          },
+          "text_sha256": "74d10d05ba0c10658fc0c7fa7bbb5be15ab175481a13b32a7a027ec66ff20357",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f33413514fae960bb798152d",
+          "source": {
+            "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+            "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+            "page": 7,
+            "chunk_id": "chunk-v1:add64c018fdcea446852c00f856a0b5c88c0ef298bfec00a6f6305767f0b9d07",
+            "start": 3187,
+            "end": 3949
+          },
+          "text_sha256": "690280c09ecb538eff69bedf4861a2c2817258ae01fc582199377105c68681a1",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    },
+    {
+      "question_id": "question-v1:fe05387169bc0b0c4312c21a18ed730d703588600897ce0808a927963ba890af",
+      "question_version": "annotation-question-v1:9689864101acf5cec48b90a702b7d18b857f50b118b3b0bd65af489b274001b9",
+      "partition": "train",
+      "stratum": "provisional_unanswerable",
+      "draft_answerability": "unanswerable",
+      "domain": "networks_iot",
+      "nominated_documents": [
+        "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4"
+      ],
+      "archived_initial_span_coverage_at_5": {},
+      "query_sha256": "401777944eaff57413ae248d974ce81750be0fe271bf317bd6fbfc2c75eb29dc",
+      "context_count": 12,
+      "covered_provisionally_licensed_spans": [],
+      "unresolved_spans": [
+        {
+          "evidence_id": "ev_20b050ae426c07b335ce3891",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 12,
+            "chunk_id": "chunk-v1:092a577fbcbcc33e2f42a7c77c064691d63aec472d84ca2985a3bb2f9866e28a",
+            "start": 3290,
+            "end": 4071
+          },
+          "text_sha256": "1e4f6a3804fe6fdb68c2597634c7fe52589daf0342a57be3b5c3dbd15fa2c005",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_23bbeef6613df0df9f135f5f",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:38d042cdbd00392572a34a0940954340fcb9e86834cd02cb6a006d672e39220a",
+            "start": 670,
+            "end": 1450
+          },
+          "text_sha256": "adf0b1af13bbdffa8e7c9e4310de80aa8118026c2072bec69fa4fefb9811e72f",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_2bd05d3113e8cdf4e688eded",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:df77a37980f78b0b63d546bddf29f56a9a26e4f0d98e9458c6cb3f94eb250f81",
+            "start": 3241,
+            "end": 4007
+          },
+          "text_sha256": "8123842c42992dac5732ecd975693e5d0b8116b052f1140d2d2b1a8f711f0730",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_33309e4fb5bb04e2c419302c",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:9e6fafef280288c68957fbd622d5b4ed845743f36885f1253d8479c3e6031e88",
+            "start": 648,
+            "end": 1433
+          },
+          "text_sha256": "29eb9b4c57c6a573fb570b2dc9f3d54d430650ec9b99ad53b584ae4d16c177d0",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_4f1b675f757e2a1de004b33e",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 20,
+            "chunk_id": "chunk-v1:de93810d3544b705ec89bb2bc1b3b7cc8082fa64ca5ccd438849a899bb5f0814",
+            "start": 2631,
+            "end": 3412
+          },
+          "text_sha256": "874ff23dc565516fd0cd9cc4aa23e6da3c2cba484e1ce92e0a1fe5cae2b3080a",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_645af04e0a0ec0545ab8ecdb",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 19,
+            "chunk_id": "chunk-v1:79bb71da322cd4e0aa961492b4ae19e937f13db54b91c6617c88619ce19562e6",
+            "start": 1327,
+            "end": 2099
+          },
+          "text_sha256": "c286f597152bd1d0420ebb21fe9a8c2580cc0505a7cf8be9418ee7ed957793c3",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_71c605e01db013995376a5c1",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 2,
+            "chunk_id": "chunk-v1:d541f6f393830df2aa2ac430c2c6f0099a7fc25e3e70d98e95d136338f525950",
+            "start": 1335,
+            "end": 2108
+          },
+          "text_sha256": "758935a4029e297031ef4dc624170e767c47c9102e327eec2e0203322aac9c87",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_8df0f4ffabc42feb4eb8bd5d",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:53a4b8972a2d2cb1d812b5261288052379c86ab37fa68915bf7fe96859af18cd",
+            "start": 3237,
+            "end": 4014
+          },
+          "text_sha256": "fe217c30c31d6848126546a0117555d1df385c1d46250e655c976f7999deb9fc",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_c488f2da9f7081ce9d58f3a4",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 11,
+            "chunk_id": "chunk-v1:d55811a060f564a86db25d74025b0c6891b5058aca28e85066cef88c22b106ae",
+            "start": 1316,
+            "end": 2096
+          },
+          "text_sha256": "4e31908cf73237ab26c0720e5c08c6d15c1978a8b570ae04516aebc377bd53e9",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f22722e847bfc5af6898e2d5",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 3,
+            "chunk_id": "chunk-v1:58097841bd3346b397665018629152331b614f127ed6a4df0729f0a38d5d4d0c",
+            "start": 5888,
+            "end": 6511
+          },
+          "text_sha256": "91d9da4347fe24c9f42ff18dd788b2b87bb57bcb92e46ea207eb817ac55266d7",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_f67f6114110866b2c3c2e242",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 13,
+            "chunk_id": "chunk-v1:c9fc7ec653128b13e7e6d6483e0071d6db112b807643b55fab17a0a2cb07b9a0",
+            "start": 3784,
+            "end": 4566
+          },
+          "text_sha256": "51214ad85dbd69eba9751e4f7aba65346de0f16c7a29dcb5a3f9494340e42643",
+          "rights_status": "article_text_permission_not_established"
+        },
+        {
+          "evidence_id": "ev_faa61dd344cfde62807a503f",
+          "source": {
+            "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+            "filename": "nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+            "page": 10,
+            "chunk_id": "chunk-v1:242c7bd65d4c44c2f293b61b1dec2cf84c0380a1d4ee0d7a11806ba0614631bb",
+            "start": 3887,
+            "end": 4678
+          },
+          "text_sha256": "e34d0d3f3d0b90df64bdcfebbc59ec228616ef5a737efdf7fd66b582e03bc511",
+          "rights_status": "article_text_permission_not_established"
+        }
+      ],
+      "eligible_for_provisional_shortlist": false
+    }
+  ],
+  "single_document_permission_paths": [
+    {
+      "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+      "title": "\"I have no idea how to make it safer\": Studying Security and Privacy Mindsets of Browser Extension Developers",
+      "rights_contact_start": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+      "candidates": [
+        {
+          "question_id": "question-v1:0831db2ef538877f02746ac4d9f1f3d83374be7076106338148aeafd2f43631a",
+          "question_version": "annotation-question-v1:ff27bba01563864da104357482cab08f92a07a661067596635f5390b6ec8c345",
+          "question_sha256": "8498e55156356940b08530f881745780fc2cde1f3658141a42c5fed05d67b29e",
+          "required_exact_spans": [
+            {
+              "evidence_id": "ev_15c5c4cf5d9eeb47af142d41",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 4,
+                "chunk_id": "chunk-v1:531cb0b5fab1f30a1712a3fe088c0b6d63c7474ab024929315dbad5127f5592f",
+                "start": 3224,
+                "end": 4008
+              },
+              "text_sha256": "a2871a2e7bd864e4fdbf0441a994736dd29bed9211b60a9e621a8d79dce3eb2e",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_1f4c537730703bffffebbf51",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 16,
+                "chunk_id": "chunk-v1:b58c7895757681fdcda1634cdf1c7fe06a22c97fd896875870886c7234c4167c",
+                "start": 627,
+                "end": 1410
+              },
+              "text_sha256": "e47fe3832ff993575d3a82976f13276a81897980213343658fa3d6d18e63e76a",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_21a440a770f95114dd35924c",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 5,
+                "chunk_id": "chunk-v1:1341bdb6760108923b9dabd8b69a6817dab01e252332285b9267590f14248381",
+                "start": 0,
+                "end": 790
+              },
+              "text_sha256": "181885089d9f1e0990948ce0cc4c8491480b954f24449b71e60284082841b02d",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_29b434664a09bce698cbee39",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 7,
+                "chunk_id": "chunk-v1:4e4e3b0081a9eccc0d879a4c6001d463fd493670ebf7f3e5288a4af548b0a686",
+                "start": 5199,
+                "end": 5949
+              },
+              "text_sha256": "b0a202b4c68c4bfc3147eea9d4ba0ccb616d85956097a24f07d95a390179afc7",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_4358f6f139223facfca3254c",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 2,
+                "chunk_id": "chunk-v1:97ef681fe47a6b106929a4f8bc6db86f9f3610410f8b1ade654eb907e5455bdb",
+                "start": 3869,
+                "end": 4638
+              },
+              "text_sha256": "c4f9c0c9449acd0939959ddbc0b1deffa5411e2cf92168fa784d80f892d3408e",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_52ce4048323f94748d3e1a98",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 2,
+                "chunk_id": "chunk-v1:f9d9db1e1d856ab4f03e20329585d22afe74b2dc2d3197ba499d98c655ea9f3a",
+                "start": 0,
+                "end": 744
+              },
+              "text_sha256": "3d384b86eb291829c206dc1ebcac602f4c4d28d091b30acfceea2f9211e6eb22",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_5af1a0c044f235c271cac5c1",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 7,
+                "chunk_id": "chunk-v1:3db6ab4d2f92c8e18fe01113916ef2d7a55e7e54bfd0f23ae9db55f98b7ead2f",
+                "start": 1970,
+                "end": 2711
+              },
+              "text_sha256": "26bdd88379391ce545a114942ae72cb787aa212d539dfeba5070514cf82f6cff",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_642535e67ccc89bd0b4d8ce7",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 9,
+                "chunk_id": "chunk-v1:2465b4325403225ea502b3f5fddfeda48a5f36ba2b36d50321b10fcaac3d4865",
+                "start": 1293,
+                "end": 2060
+              },
+              "text_sha256": "e3a6185e15fbf921733a59b53700af3bdd1deae61d21b3758d84516f4ebcea6f",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_c021bf087ac03089d962ad5c",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 2,
+                "chunk_id": "chunk-v1:1980d3a292b71b7c27022eeccd5c93b2cf8dcebeb6799a3c69111b88423160f6",
+                "start": 3208,
+                "end": 3989
+              },
+              "text_sha256": "a0a0a0fa0f99a5539a6ee80c8d36f6436f56722f8a915188ce7138e4db3a69f3",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_f058c843c1429b6bc6bda7df",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 8,
+                "chunk_id": "chunk-v1:0e16284e4b62108550e0dc0c805d6ade1b10aa0d019b1d6a3bebe27c953da0ba",
+                "start": 4599,
+                "end": 5381
+              },
+              "text_sha256": "a736c3d0b3c01ce6f611ede72a8fc8e830a3885fbde6f84994a78e6d0dd8daf0",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_f4a71530a3cacef52309abfe",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 8,
+                "chunk_id": "chunk-v1:c47b2638e1e115e63280573003f82c2771173c97e6498f8433455a72c4157276",
+                "start": 5266,
+                "end": 6042
+              },
+              "text_sha256": "7a07624ccb55e9f3352151cc2a3738f595ba0967d1caeb90eb7833cff0bb24ad",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_f4ddcaa25a823282ad754a9e",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 15,
+                "chunk_id": "chunk-v1:03d75941fea317ffc4e7968090d8c721681efea80f0bd1d904913ab59d335da5",
+                "start": 1291,
+                "end": 2043
+              },
+              "text_sha256": "52b5e9b80f76d8d9379798fcd1db4958df452babb1b1a40a8b4cc2a2f0df2b21",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_fc7c0d33f8e9582b96759f44",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 7,
+                "chunk_id": "chunk-v1:af1fdbd5ad4bd4c2bc49a94a91e8906ef21d5adc3f8923d5468d524fbba3f54c",
+                "start": 3261,
+                "end": 4048
+              },
+              "text_sha256": "65b8e9784ed08dfd1de6ea1daba4713cfe7acaec6d7b5e638dc7cc0dc0c90f3d",
+              "rights_status": "article_text_permission_not_established"
+            }
+          ]
+        },
+        {
+          "question_id": "question-v1:848e8a2779d560ecd9890c223c979f60170a84bdafc79411932f361f8b3e9d26",
+          "question_version": "annotation-question-v1:6ab0641660dc44632274d4ee7d4b24b00902876c24fb733c74b496cbae04000e",
+          "question_sha256": "1d3e3fc0a6a891122f1d06939c7efb20da73e294db2a662cd823051e954e982d",
+          "required_exact_spans": [
+            {
+              "evidence_id": "ev_0c3e64c30b31964ce6ce8f71",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 10,
+                "chunk_id": "chunk-v1:c8077a5f813f2e32d6dfc79cda9b18511464fd481272105bfb6f241392874c22",
+                "start": 619,
+                "end": 1406
+              },
+              "text_sha256": "23f52533fe0a49e32304b6b9f5bd1c4fe5ddc13efe715edd3e70189af3cf4e40",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_37188e87bc31dec8e197830b",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 9,
+                "chunk_id": "chunk-v1:bfbc9230b4ecbd845d4a9960d7b405cbae8e9d6cbe51886faea05e2f051111e3",
+                "start": 3835,
+                "end": 4596
+              },
+              "text_sha256": "5efd92c881170c1de1fff9b70c1d27af5cfdb9851ea9d1a142a666feb3889500",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_7304ac21ab5ae8fca4975664",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 11,
+                "chunk_id": "chunk-v1:802314e288a23f4ac72de199aab79b908f329eeb421d9ae94c9cb06a2abeefc8",
+                "start": 3875,
+                "end": 4618
+              },
+              "text_sha256": "2bc4a2d3caebe249827f2f18c76def2a05ff725556c6e898a1e44ffc69937ea2",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_ad713f6639ce7a152f391df2",
+              "source": {
+                "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+                "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+                "page": 12,
+                "chunk_id": "chunk-v1:9e3049ce0f49155bb57742c965fa8e530089f1b994bc06c9e03ce8a6620192df",
+                "start": 1260,
+                "end": 2049
+              },
+              "text_sha256": "d4480a4cd6d4061545e5e6fc905374923ca84b1024b34be067f33c9f6c34b656",
+              "rights_status": "article_text_permission_not_established"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+      "title": "Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds",
+      "rights_contact_start": "https://www.usenix.org/conference/atc25/presentation/chang",
+      "candidates": [
+        {
+          "question_id": "question-v1:575f8fa58e964b09a3f6631809978c38bea50720dbd37cb5927f22824be4d71d",
+          "question_version": "annotation-question-v1:796029185990ac94e55082c397467f1d09e53d1d399b7c456c2e8412c549a3f5",
+          "question_sha256": "90107a3d727fce2b1effebab37d4572809972ad5b8065ff3dd2a4b5f5993388e",
+          "required_exact_spans": [
+            {
+              "evidence_id": "ev_00ad8e9e0a58939ccbd4b3be",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 4,
+                "chunk_id": "chunk-v1:82903834bec0d6168c6ffcec73268ab3f30f699c97c5a21d8d0ecd1e4e020f73",
+                "start": 3928,
+                "end": 4673
+              },
+              "text_sha256": "97fb5c6b0480f66d7f6e2eb4a9b51dbff91dd7d151a269af16ad1405d6ea56c7",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_b7b241f15150915e84dcef71",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 16,
+                "chunk_id": "chunk-v1:22d48679f78e1c3843d8516b0800acd234d74abb7ba22c6105d1ec416c09d9f9",
+                "start": 1329,
+                "end": 2096
+              },
+              "text_sha256": "57113fe390513d452e009bda7a5a47c5f7db5ab9ed4b83d4bdfdbf98adeafec7",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_e30bcf2de90e5e4e6e9ba4e6",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 11,
+                "chunk_id": "chunk-v1:9e067144d46b3cab558a0886a3877171481a95f4e8c4485f6c70532e5e6680cb",
+                "start": 3222,
+                "end": 3971
+              },
+              "text_sha256": "6c9960aa39934942591f90737f32d644d1206039adb80591f33ca8b1d5a7ba41",
+              "rights_status": "article_text_permission_not_established"
+            }
+          ]
+        },
+        {
+          "question_id": "question-v1:d801b90971180937980edcc93513788434fd617ef32f793e440aa671e9b48627",
+          "question_version": "annotation-question-v1:2035939f98a029b32ace9ea91f4405a6ff411c0f9426c64fbef937322fc04f28",
+          "question_sha256": "88a44cef1303c120f989123e12c27563ce36d089b96dfce72cc915fde895f3f7",
+          "required_exact_spans": [
+            {
+              "evidence_id": "ev_02f359c1fe5d9a5608894cba",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 13,
+                "chunk_id": "chunk-v1:e513e12128324bbdaebb0ee238b8cb760f62f8c4e53086b2af63a140a2f46868",
+                "start": 2585,
+                "end": 3366
+              },
+              "text_sha256": "7f9e26a649fb371e63c6fcbead54bd24b09d55224fa9d19357aacd8f8a7ec7d9",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_18c8d9b2608bff5ba3ac231e",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 11,
+                "chunk_id": "chunk-v1:10a8bb8778905a69c88c2c3a506cd5829614791f68d90473869ddf6784f81c84",
+                "start": 4500,
+                "end": 5198
+              },
+              "text_sha256": "a938f41a49114cc2620575218ab359f239e1970f9d0e42b01648cda7d902facb",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_1cc76912e53cba959e756c3d",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 13,
+                "chunk_id": "chunk-v1:887b17881e4cce245e2db0c78249301f5c4816ac04617ca66e453d38f59e1e51",
+                "start": 3254,
+                "end": 4010
+              },
+              "text_sha256": "610283c6449e76a80b5c89e27bf3204f275e38b784438c26ce3a2f778694d80d",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_2c994ee44316a22e5a1daf72",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 13,
+                "chunk_id": "chunk-v1:d145f87bdc7e3f68fa942e5340a73b2a20104bfb3f9bb85de5bb9758292eb982",
+                "start": 4554,
+                "end": 5323
+              },
+              "text_sha256": "8e21271a419dd4e631a2fbe099a1196049c45e8034475e34b6da4683b9569e2a",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_49026baf87d68b7f57530599",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 11,
+                "chunk_id": "chunk-v1:f5cc5499523189f42e10c3553eac74c173d1430db14c6817978f17662ec38ac8",
+                "start": 1937,
+                "end": 2692
+              },
+              "text_sha256": "b57abfb358c8e36830c85bc6ef57b14881f81232d9136f7107a835b3382ab823",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_895820b6986ab74e4399ab7f",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 6,
+                "chunk_id": "chunk-v1:35dd70d50852eb5a505f1250108a1ff50b72e07214e7e7b2130d37ae4557520d",
+                "start": 3228,
+                "end": 3972
+              },
+              "text_sha256": "344b3d9a9d60c3be2fa79969d62661a9a50daafe1136e516b1318637ecfb290f",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_aae22e4fa732373cbc4d9fd9",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 9,
+                "chunk_id": "chunk-v1:cb97afbcb74b4106f5d866c4c896c0b7350a9922be3891e697d2e073d876f9ba",
+                "start": 680,
+                "end": 1429
+              },
+              "text_sha256": "4cb6a39d56ce2161ca64a8913e5d7fafc3374889b83339c4bab9acd8f30bb601",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_cb589dd27ef6a398ffefa616",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 13,
+                "chunk_id": "chunk-v1:36f3f64341ace978876daf785e23b8456abe76c1f4a5e86c00e074442f99d9e3",
+                "start": 1923,
+                "end": 2706
+              },
+              "text_sha256": "a7aad2dc62d3afa4b0e33e3250f6d39fa2978bd5ffe711ffccd91366cdf9d427",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_cd1dbb5c5083572c88db4e85",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 7,
+                "chunk_id": "chunk-v1:b8719170de1f04dfef0e075eb7132a4edb67e6c6d7712d37c5200f8a3a6faa7a",
+                "start": 3882,
+                "end": 4629
+              },
+              "text_sha256": "a3c1e44d3e06a504ba81c6386c239d9682161b5f1801b9a90885d474d00472e6",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_ea856b248e1075addf443f1b",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 5,
+                "chunk_id": "chunk-v1:e16acf59fede9b101937af2d3a3fdd603cf993b3e05bb1ecd921335d10dd32fc",
+                "start": 4498,
+                "end": 5291
+              },
+              "text_sha256": "53dffb88865c451a67de5699dbdcd649f90f0cab31e3a2f10a479af5a0d2fb40",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_f145b53048c612e49f3e391e",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 6,
+                "chunk_id": "chunk-v1:05433e4ddf4d0f619e50870c02a0eb356bee8810da0517e16f747855834b3b27",
+                "start": 3854,
+                "end": 4620
+              },
+              "text_sha256": "0cdac4c3fa6aae2014ce4c349aacdc937d60a31a1df49e719d017b37b0c126bd",
+              "rights_status": "article_text_permission_not_established"
+            },
+            {
+              "evidence_id": "ev_fb2933e38727c85f233aaf7f",
+              "source": {
+                "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+                "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+                "page": 6,
+                "chunk_id": "chunk-v1:2b974b043045cbd5f4ae4b5b2f2e8b760ff624d9ff1f916eb17ff5f79776bbb0",
+                "start": 4499,
+                "end": 5248
+              },
+              "text_sha256": "d38a0ee6d19cebf01fa422f75d434c7b8c812475750e70459fe28ab60e8991a5",
+              "rights_status": "article_text_permission_not_established"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "passage_checks": {
+    "candidates": 17,
+    "supplied_context_occurrences": 204,
+    "distinct_exact_spans": 210
+  },
+  "prior_selection_policy_sha256": "24260a6b0843984b5d28e2c00f42e9e2e027336552dff6ba282a87972661ce73",
+  "selection_rule": "Reevaluate unchanged candidates in the frozen order. No ranking, context, wording or eligibility rule changed.",
+  "frozen_qualifiers": []
+}

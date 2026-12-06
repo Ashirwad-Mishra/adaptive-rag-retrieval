@@ -1,0 +1,23 @@
+{
+  "version": "phase4f3c-diagnostics-v1",
+  "population": "Authorized sealed exploratory train and validation only; exclude both Phase 4F.3B questions.",
+  "strata_and_precedence": [
+    "provisional_unanswerable",
+    "cross_document",
+    "within_document_multi_passage",
+    "initial_coverage_failure",
+    "straightforward_answerable"
+  ],
+  "stratum_criteria": {
+    "provisional_unanswerable": "Draft answerability tag unanswerable. No corpus-wide absence inference.",
+    "cross_document": "Draft multiple_documents, with at least two distinct nominated documents.",
+    "within_document_multi_passage": "Draft multiple_passages, with exactly one nominated document.",
+    "initial_coverage_failure": "Draft single_passage; all three archived 50-document independent-top5 observations scored with known span coverage; at least one initial fixed strategy lacks complete span coverage.",
+    "straightforward_answerable": "Draft single_passage; all three scored archived initial fixed top-five strategies have complete span coverage."
+  },
+  "target_per_stratum": 2,
+  "selection_order": "Fill in precedence order. Prefer a new primary domain, then least domain reuse, then least overlap with nominated documents already selected, then strata-best candidate by stable lexical question ID. Recompute after every selection, permanently skip disqualified candidates. Use the BM25 archived record for primary domain if known and sorted nominated source domain otherwise.",
+  "license_procedure": "Check every potential packed context under all systems and escalation prefixes. Reject any exact third-party exclusion hit or source without recorded CC BY; preserve retrieval and no filtering. Mark rights and draft question permissions for consolidated owner confirmation. No generated output, comparative win flag, or validation modeling used in selection.",
+  "no_replacements_across_strata": true,
+  "balance_seed": 431038
+}

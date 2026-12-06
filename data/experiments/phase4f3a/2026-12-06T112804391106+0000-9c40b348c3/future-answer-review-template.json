@@ -1,0 +1,12 @@
+{
+  "answer_judgment_key": null,
+  "question_version": null,
+  "payload_sha256": null,
+  "mode": null,
+  "judge_id": null,
+  "reference_fact_ids": [],
+  "supported_fact_ids": [],
+  "claim_results": [],
+  "correct": null,
+  "answerable": null
+}

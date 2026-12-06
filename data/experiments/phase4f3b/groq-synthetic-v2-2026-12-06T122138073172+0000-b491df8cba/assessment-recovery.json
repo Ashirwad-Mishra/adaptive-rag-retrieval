@@ -1,0 +1,9 @@
+{
+  "parent": "data/experiments/phase4f3b/groq-synthetic-2026-12-06T121501408727+0000-b450dd69e6",
+  "request_fingerprint": "5c37a4363bdacd7088d4efa026588b99f80b2c169498f142b5e9b13c348fdd0a",
+  "checkpoint_status": "uncertain",
+  "response_body_available": false,
+  "structured_assessment_passed": null,
+  "new_attempts_for_assessment": 0,
+  "status": "response_body_not_archived"
+}

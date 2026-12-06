@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "benchmark_version": "academic-multidomain-v1",
+  "seed": 20261205,
+  "selection": "SHA-256 ordering within domain, then round robin",
+  "corpus_manifest_sha256": "d1a8e6829d2ff01478788291cb7e97ea3f2ac23250cb10cebc52411e73376635",
+  "common_query_policy": "All required gold evidence must be in the 10-paper subset.",
+  "requested_count": 10,
+  "actual_count": 10,
+  "domain_counts": {
+    "nlp_llm_rag": 2,
+    "machine_learning": 2,
+    "cybersecurity_privacy": 2,
+    "distributed_cloud": 2,
+    "networks_iot": 2
+  },
+  "documents": [
+    {
+      "document_id": "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "local_path": "source/pdfs/acl25-2025-emnlp-main-95-unstructured-evidence-attribution-for-long-context-qu.pdf",
+      "sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "primary_domain": "nlp_llm_rag"
+    },
+    {
+      "document_id": "doc-v1:28d7101a7886bdcf615fc7358c8e184d6a2a2f362105c684f89c35f4707787c3",
+      "local_path": "source/pdfs/ml25-abbahaddou25a-graph-neural-network-generalization-with-gaussian-mix.pdf",
+      "sha256": "28d7101a7886bdcf615fc7358c8e184d6a2a2f362105c684f89c35f4707787c3",
+      "primary_domain": "machine_learning"
+    },
+    {
+      "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "local_path": "source/pdfs/security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+      "sha256": "de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "primary_domain": "cybersecurity_privacy"
+    },
+    {
+      "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "local_path": "source/pdfs/atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+      "sha256": "8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "primary_domain": "distributed_cloud"
+    },
+    {
+      "document_id": "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "local_path": "source/pdfs/nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+      "sha256": "11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "primary_domain": "networks_iot"
+    },
+    {
+      "document_id": "doc-v1:82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+      "local_path": "source/pdfs/acl26-2026-acl-long-445-trace-traversal-retrieval-augmented-chain-of-evidence.pdf",
+      "sha256": "82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+      "primary_domain": "nlp_llm_rag"
+    },
+    {
+      "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "local_path": "source/pdfs/ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+      "sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "primary_domain": "machine_learning"
+    },
+    {
+      "document_id": "doc-v1:a387b0979e2eb5d95ff1da1ac59ed1fbaddbebd1d4c30405036110fa91a3d68e",
+      "local_path": "source/pdfs/security25-fang-further-study-on-frequency-estimation-under-local.pdf",
+      "sha256": "a387b0979e2eb5d95ff1da1ac59ed1fbaddbebd1d4c30405036110fa91a3d68e",
+      "primary_domain": "cybersecurity_privacy"
+    },
+    {
+      "document_id": "doc-v1:a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "local_path": "source/pdfs/atc25-lu-fast-distributed-transactions-for-rdma-based-disaggre.pdf",
+      "sha256": "a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "primary_domain": "distributed_cloud"
+    },
+    {
+      "document_id": "doc-v1:e681c36244eb98a7edd0fb29f2e57433f16c2cec3b0e7ce3398ccbc6dab3e60b",
+      "local_path": "source/pdfs/nsdi26-liu-jia-decoding-rssi-compression-in-rfid-dynamic-rcs.pdf",
+      "sha256": "e681c36244eb98a7edd0fb29f2e57433f16c2cec3b0e7ce3398ccbc6dab3e60b",
+      "primary_domain": "networks_iot"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "not_started",
+  "question_ids": [],
+  "planned_population": "Two authorized training questions, preferably one answerable and one provisionally unanswerable or partial, selected and frozen before outcome access and after external-sharing review.",
+  "systems": [
+    "fixed_dense",
+    "fixed_bm25",
+    "fixed_hybrid",
+    "original_retrieval_aware",
+    "query_only",
+    "query_only_assessed",
+    "query_only_escalation",
+    "query_only_strict_abstention"
+  ],
+  "matched_jobs_target": 16,
+  "completed_jobs": 0,
+  "per_question_no_retry_upper_bound": {
+    "assessment": 7,
+    "generation": 8
+  },
+  "two_question_no_retry_upper_bound": 30,
+  "pilot_max_attempts": 24,
+  "blocker": "A matched comparison is not guaranteed within 24 attempts with the existing separate stage requests. Context saturation and abstention can reduce calls, but depend on execution. Changing the design requires a separately declared protocol.",
+  "external_shareability": "No question or final context allowlist was approved. Catalog acquisition status alone does not certify permission to submit prompts, passages or annotations to a third-party service.",
+  "observations": []
+}

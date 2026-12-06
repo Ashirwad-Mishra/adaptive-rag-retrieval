@@ -1,0 +1,62 @@
+{
+  "schema": "phase4f2-ablation-configurations-v1",
+  "pipeline_budget": {
+    "initial_k": 5,
+    "max_escalation_rounds": 2,
+    "max_backend_calls": 6,
+    "max_assessments": 3,
+    "max_elapsed_ms": null,
+    "context": {
+      "max_items": 12,
+      "max_characters": 16000
+    },
+    "allow_partial": false,
+    "schema": "adaptive-rag-config-v1"
+  },
+  "primary_router_artifact": "reciprocal_rank__phase4d_order__ridge_quality",
+  "fixed_retrieval": {
+    "dense": {
+      "assessor": "AlwaysSufficient",
+      "escalation": "NoEscalation",
+      "response": "generation_disabled_for_study"
+    },
+    "bm25": {
+      "assessor": "AlwaysSufficient",
+      "escalation": "NoEscalation",
+      "response": "generation_disabled_for_study"
+    },
+    "hybrid": {
+      "assessor": "AlwaysSufficient",
+      "escalation": "NoEscalation",
+      "response": "generation_disabled_for_study"
+    }
+  },
+  "routing_only": {
+    "assessor": "AlwaysSufficient",
+    "escalation": "NoEscalation",
+    "response": "generation_disabled_for_study"
+  },
+  "routing_with_assessment": {
+    "assessor": "LexicalHeuristic(low_overlap=0.20)",
+    "escalation": "NoEscalation",
+    "response": "generation_disabled_for_study"
+  },
+  "routing_with_escalation": {
+    "assessor": "AlwaysInsufficient",
+    "escalation": "StudyLadder(lexical_gate=False)",
+    "response": "generation_disabled_for_study"
+  },
+  "routing_with_lexical_escalation": {
+    "assessor": "LexicalHeuristic(low_overlap=0.20)",
+    "escalation": "StudyLadder(lexical_gate=True)",
+    "response": "generation_disabled_for_study"
+  },
+  "future_strict_abstention": {
+    "assessor": "LexicalHeuristic(low_overlap=0.20)",
+    "escalation": "StudyLadder(lexical_gate=True)",
+    "response": "existing AdaptivePipeline boundary",
+    "allow_partial": false,
+    "executed": false
+  },
+  "offline_oracle_only": "Offline maximum complete group then annotated span fraction, then cheapest earliest reachable prefix of the measured unconditional path. No measured oracle latency."
+}

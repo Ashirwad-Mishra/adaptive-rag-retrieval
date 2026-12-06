@@ -1,0 +1,1199 @@
+[
+  {
+    "population": "train",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 138,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 138,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 138,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.11594202898550725,
+    "wins": 16,
+    "ties": 122,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06666666666666668,
+      0.17168145493007403
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.12196785631761692,
+    "wins": 22,
+    "ties": 116,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.07329582307060756,
+      0.18159589851280555
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.12318840579710146,
+    "wins": 17,
+    "ties": 121,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06193331780779382,
+      0.19835418317672365
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.08695652173913043,
+    "wins": 12,
+    "ties": 126,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.04650268336314848,
+      0.1267631910868194
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.09152474454017231,
+    "wins": 17,
+    "ties": 121,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.05476004464285714,
+      0.13266939686404083
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.08695652173913043,
+    "wins": 12,
+    "ties": 126,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.039725973822808576,
+      0.13914867740954698
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.12318840579710146,
+    "wins": 17,
+    "ties": 121,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.07482834255197406,
+      0.17857142857142858
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.12921423312921113,
+    "wins": 23,
+    "ties": 115,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.08091368058851447,
+      0.18596010096704554
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.13043478260869565,
+    "wins": 18,
+    "ties": 120,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06817795299938156,
+      0.20158409167509267
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.028985507246376812,
+    "wins": 5,
+    "ties": 132,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.005851454984767307,
+      0.06723540767658415
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.03044311177744461,
+    "wins": 7,
+    "ties": 130,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -8.738320898030516e-05,
+      0.06889793068315563
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.036231884057971016,
+    "wins": 6,
+    "ties": 131,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0787584085101945
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.10869565217391304,
+    "wins": 15,
+    "ties": 123,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0620035778175313,
+      0.16778768431881647
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.12415098573859801,
+    "wins": 22,
+    "ties": 116,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.07603950858101055,
+      0.18267288957646974
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.13043478260869565,
+    "wins": 18,
+    "ties": 120,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0702722447519084,
+      0.20130220498925536
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.07971014492753623,
+    "wins": 11,
+    "ties": 127,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.041641260162601626,
+      0.11864671610169493
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.09370787396115339,
+    "wins": 17,
+    "ties": 121,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.05600329433876642,
+      0.13115068922584444
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "train",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 138,
+    "groups": 55,
+    "mean_difference": 0.09420289855072464,
+    "wins": 13,
+    "ties": 125,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.05,
+      0.1408656103286385
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 45,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.2,
+    "wins": 9,
+    "ties": 36,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06663043478260869,
+      0.3529718137254902
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.15290021349421515,
+    "wins": 9,
+    "ties": 36,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.042516922270521354,
+      0.27636684080216767
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.1111111111111111,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.021739130434782608,
+      0.21572890025575447
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.08888888888888889,
+    "wins": 4,
+    "ties": 41,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.19607843137254902
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.07581468394189242,
+    "wins": 4,
+    "ties": 41,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.16444399435006898
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.044444444444444446,
+    "wins": 2,
+    "ties": 43,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.10869565217391304
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.2,
+    "wins": 9,
+    "ties": 36,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06663043478260869,
+      0.3529718137254902
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.15290021349421515,
+    "wins": 9,
+    "ties": 36,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.042516922270521354,
+      0.27636684080216767
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.1111111111111111,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.021739130434782608,
+      0.21572890025575447
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.1111111111111111,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.023809523809523808,
+      0.20456002331002332
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.07708552955232272,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.019415319655062047,
+      0.15402021023463147
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 3,
+    "ties": 42,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.1429315476190476
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.2222222222222222,
+    "wins": 10,
+    "ties": 35,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.08691026827012026,
+      0.3704134366925064
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.17512243571643737,
+    "wins": 10,
+    "ties": 35,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.062309540584077575,
+      0.3058596393805315
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.13333333333333333,
+    "wins": 6,
+    "ties": 39,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.036752136752136746,
+      0.23809523809523805
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.1111111111111111,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.021739130434782608,
+      0.22727272727272724
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.09803690616411465,
+    "wins": 5,
+    "ties": 40,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.02083048907805975,
+      0.19374123009166794
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "validation",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 45,
+    "groups": 33,
+    "mean_difference": 0.06666666666666667,
+    "wins": 3,
+    "ties": 42,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.13954651162790696
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 183,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.0,
+    "wins": 0,
+    "ties": 183,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_assessment_only",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0,
+    "wins": 0,
+    "ties": 183,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.1366120218579235,
+    "wins": 25,
+    "ties": 158,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0851063829787234,
+      0.1965744442463905
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.12957417365612467,
+    "wins": 31,
+    "ties": 152,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.08042123741289749,
+      0.18229773294082113
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.12021857923497267,
+    "wins": 22,
+    "ties": 161,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.06789861895794098,
+      0.17858691164327004
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.08743169398907104,
+    "wins": 16,
+    "ties": 167,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.05027234636871508,
+      0.12745853848147187
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.08766161488485759,
+    "wins": 21,
+    "ties": 162,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0523218178960803,
+      0.12281594362331423
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.07650273224043716,
+    "wins": 14,
+    "ties": 169,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.03804175839295542,
+      0.11799017519569732
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.14207650273224043,
+    "wins": 26,
+    "ties": 157,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.09089625064201336,
+      0.2
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.13503865453044162,
+    "wins": 32,
+    "ties": 151,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.08691358383780454,
+      0.1868239354368899
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "offline_coverage_oracle",
+    "control": "ridge_no_escalation",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.12568306010928962,
+    "wins": 23,
+    "ties": 160,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.074527950310559,
+      0.18224573941726224
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.04918032786885246,
+    "wins": 10,
+    "ties": 172,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.01639344262295082,
+      0.08610255951315553
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.041912558771267094,
+    "wins": 12,
+    "ties": 170,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.012266672673874523,
+      0.07583115962258143
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "ridge_lexical_guided",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.04371584699453552,
+    "wins": 9,
+    "ties": 173,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.014214671917762498,
+      0.07772020725388601
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.1366120218579235,
+    "wins": 25,
+    "ties": 158,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.08609093498540196,
+      0.19428571428571428
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.13668494884790278,
+    "wins": 32,
+    "ties": 151,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.0878181490421081,
+      0.1886512638106999
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_unconditional",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.13114754098360656,
+    "wins": 24,
+    "ties": 159,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.07850438228573081,
+      0.18943096644883814
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "complete",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.08743169398907104,
+    "wins": 16,
+    "ties": 167,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.04967671316566541,
+      0.125
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "fraction",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.09477239007663567,
+    "wins": 22,
+    "ties": 161,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.059243489464708775,
+      0.13026804150670038
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "population": "combined",
+    "policy": "ridge_lexical_guided",
+    "control": "fixed_bm25_k5",
+    "metric": "any_span",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.08743169398907104,
+    "wins": 16,
+    "ties": 167,
+    "losses": 0,
+    "bootstrap_95_ci": [
+      0.049715230884659976,
+      0.12700857594222523
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  }
+]

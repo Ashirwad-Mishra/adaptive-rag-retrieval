@@ -1,0 +1,27 @@
+{
+  "state": "proposed_inactive_pending_account_verification",
+  "candidate_provider": "Gemini Developer API",
+  "candidate_model": "gemini-3.1-flash-lite",
+  "returned_model_version": null,
+  "temperature": 0.0,
+  "assessment": {
+    "prompt_version": "evidence-assessment-prompt-v2",
+    "max_output_tokens": 384
+  },
+  "generation": {
+    "prompt_version": "grounded-generation-prompt-v2",
+    "max_output_tokens": 768
+  },
+  "response_mime_type": "application/json",
+  "thinking_level": "minimal",
+  "seed": null,
+  "seed_note": "Omitted as an explicit design choice. Temperature zero does not establish repeatability.",
+  "unsupported_parameters": {
+    "thinking_off": "Flash-Lite exposes minimal thinking; an off mode is not documented."
+  },
+  "guide": "https://ai.google.dev/gemini-api/docs/thinking#thinking-levels",
+  "packer": "sticky-diversity-v2",
+  "search_grounding_tools_and_context_caching": false,
+  "automatic_provider_or_model_switching": false,
+  "transport_implemented": false
+}

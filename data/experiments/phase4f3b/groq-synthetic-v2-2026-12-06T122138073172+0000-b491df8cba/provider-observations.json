@@ -1,0 +1,41 @@
+{
+  "observations": [
+    {
+      "stage": "generation",
+      "request_fingerprint": "90eb8c17fe9bfbb6c67febc599546eb2bd60b7ee83f672d4ad805fb331b0b512",
+      "http_status": 200,
+      "dispatch": "http_response_received",
+      "wall_ns": 682251300,
+      "rate_limit_and_request_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "7105",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "6.712s",
+        "x-request-id": "req_01m95mxdzqe41tbk33k5cg1v5k"
+      },
+      "returned_model": "openai/gpt-oss-120b",
+      "system_fingerprint": "fp_fe269835c7",
+      "provider_response_id": "chatcmpl-5e15ff7f-a859-462c-9884-cecca030c31f",
+      "response_created_epoch": 1796559780,
+      "provider_request_id": "req_01m95mxdzqe41tbk33k5cg1v5k",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.325919667,
+        "prompt_tokens": 445,
+        "prompt_time": 0.019202068,
+        "completion_tokens": 114,
+        "completion_time": 0.237614944,
+        "total_tokens": 559,
+        "total_time": 0.256817012,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "reasoning_tokens": 42,
+      "fingerprint_warning": "backend_fingerprint_changed",
+      "synthetic_response_text": "{\n  \"status\": \"answered\",\n  \"claims\": [\n    {\n      \"text\": \"The test lantern is blue.\",\n      \"evidence_ids\": [\n        \"synthetic-evidence-1\"\n      ]\n    }\n  ],\n  \"unresolved\": []\n}"
+    }
+  ]
+}

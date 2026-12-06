@@ -1,0 +1,91 @@
+{
+  "approval": "User verified the two question and 24 exact passage hashes and authorized transmission to Groq.",
+  "parent_run": "data/experiments/phase4f3b/groq-assessment-clearance-2026-12-06T123352582266+0000-b743aac518",
+  "identity": "873b327886c6909afe78f500afc3891fd11312f12b7a126234b4e70986930056",
+  "guard": "groq-receipt-guard-v2",
+  "pilot_first_attempt_caps": {
+    "total": 30,
+    "assessment": 14,
+    "generation": 16
+  },
+  "contingency_cap": 4,
+  "retry_execution_enabled": false,
+  "daily_token_headroom": null,
+  "last_observed_headers_before_start": {
+    "x-ratelimit-limit-requests": "1000",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "999",
+    "x-ratelimit-remaining-tokens": "7122",
+    "x-ratelimit-reset-requests": "1m26.4s",
+    "x-ratelimit-reset-tokens": "6.585s",
+    "x-request-id": "req_01m95njsxqe0ws494ccvsvjb8p"
+  },
+  "quota_policy": "After each response, pace from live headers. No daily-token assumption. Estimate uses outbound UTF-8 length / 2.35 plus 150 framing tokens and the stage output cap. Provider rate-limit errors pause execution.",
+  "attribution_format": "Source attribution JSON appended after the exact approved evidence JSON; unique source documents ordered by document ID.",
+  "planned": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_dense"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_bm25"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_hybrid"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "original_retrieval_aware"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_assessed"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation"
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_dense"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_bm25"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_hybrid"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "original_retrieval_aware"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_assessed"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_escalation"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_strict_abstention"
+    }
+  ]
+}
