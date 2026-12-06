@@ -1,14 +1,11 @@
-from app.evaluation.evaluate_retrievers import evaluate
+"""Run the authoritative evaluator and export versioned feature rows."""
 
-
-def build_dataset():
-    report = evaluate()
-    print(
-        "Feature dataset refreshed from held-out experiment "
-        f"with {report['train_question_count']} train and "
-        f"{report['test_question_count']} test questions."
-    )
+from app.evaluation.evaluate_retrievers import main
 
 
 if __name__ == "__main__":
-    build_dataset()
+    report = main()
+    print(
+        f"Exported {report['train_question_count']} train and "
+        f"{report['test_question_count']} test feature rows."
+    )

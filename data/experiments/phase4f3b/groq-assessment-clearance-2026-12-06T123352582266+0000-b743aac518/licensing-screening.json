@@ -1,0 +1,1344 @@
+{
+  "policy": "Training only. Lexicographically first candidate in each predefined answerability category whose possible supplied contexts all have recorded CC BY document eligibility and pass the explicit external-example and restricted-reuse exclusion screen. No quality metrics or model outcomes used; stop a rejected candidate at its first blocked passage.",
+  "question_pool_order": [
+    "single_passage",
+    "unanswerable"
+  ],
+  "screened": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+      "query_sha256": "bfbcafe0a4c1559f6c404685680bffcd67ef5c271dac727406d92980986f1970",
+      "draft_answerability": "single_passage",
+      "document_license_passed": true,
+      "first_blocked_span": null
+    },
+    {
+      "question_id": "question-v1:0831db2ef538877f02746ac4d9f1f3d83374be7076106338148aeafd2f43631a",
+      "question_version": "annotation-question-v1:ff27bba01563864da104357482cab08f92a07a661067596635f5390b6ec8c345",
+      "query_sha256": "8498e55156356940b08530f881745780fc2cde1f3658141a42c5fed05d67b29e",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_642535e67ccc89bd0b4d8ce7",
+        "source": {
+          "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+          "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+          "page": 9,
+          "chunk_id": "chunk-v1:2465b4325403225ea502b3f5fddfeda48a5f36ba2b36d50321b10fcaac3d4865",
+          "start": 1293,
+          "end": 2060
+        },
+        "text_sha256": "e3a6185e15fbf921733a59b53700af3bdd1deae61d21b3758d84516f4ebcea6f",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:0cb3145d2f934b83679eb1fe592e3022663ea796024a533a87d19645c6ba3687",
+      "question_version": "annotation-question-v1:350ef3412a5901f756c8bd9a1097bf76a4b5daeb8d1f346985ab6730405b051b",
+      "query_sha256": "785e572be8210823ff99673731dc9e494cf584632c0512f695162afd960f2628",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_9fa50bf35e657e29b16fd63a",
+        "source": {
+          "document_id": "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+          "filename": "security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+          "page": 10,
+          "chunk_id": "chunk-v1:0acd729988a336a0eed8b1f4e0424ab69671ad74365fae5f583f3bcd98c2a375",
+          "start": 0,
+          "end": 777
+        },
+        "text_sha256": "1ce94b669443f828dc3e4a62eb77242675e20b0c21a5bcb7a7f7913ad7efeab5",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "question_version": "annotation-question-v1:3f591e141db314aec7da5227dbfe78a3ca0eeddc18ed359fd7ff3b19c6513284",
+      "query_sha256": "278c02dd366a0f59b132a1c8a633352e449d066df1cb29f63e1edb03ac453b2e",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_2b667acf7fa75d4c31e4243c",
+        "source": {
+          "document_id": "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+          "filename": "ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+          "page": 32,
+          "chunk_id": "chunk-v1:9ad88f5f767603b4c3aa896e152bdb90931dc138f6b30f06f4eac58e9550139b",
+          "start": 0,
+          "end": 795
+        },
+        "text_sha256": "0fb21622b0e360a3269a8a410532f16568859e29f2c6af4a1e310fc818aced55",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:478bc8c27a0b1af0a650319d987f2cc1cdc7c743cf0aca70ab2f2ac0af60fa13",
+      "question_version": "annotation-question-v1:25632975e42e0ce3cd2876871253ad0d35ff3451d04774c0a11ecd67127dc70c",
+      "query_sha256": "8d83aecc5ad35bd1de154d9eec16a09ae5551772d995b4a64903a2132c5e9009",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_bm25",
+        "round": 0,
+        "evidence_id": "ev_dca1249716f4d9019c2407eb",
+        "source": {
+          "document_id": "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+          "filename": "acl26-2026-acl-long-38-fastv-rag-towards-fast-and-fine-grained.pdf",
+          "page": 7,
+          "chunk_id": "chunk-v1:a5c0acc2fe4efd31a0a94d271e2c62fe2b7aff6046e4e8dbc470fe26219c9469",
+          "start": 1305,
+          "end": 2072
+        },
+        "text_sha256": "95ccadd27b0b26fde279ed49ad5b4110e28f7971141d3f2744e401d9770388f5",
+        "reason": "external_example_or_reuse_notice_requires_separate_rights"
+      }
+    },
+    {
+      "question_id": "question-v1:575f8fa58e964b09a3f6631809978c38bea50720dbd37cb5927f22824be4d71d",
+      "question_version": "annotation-question-v1:796029185990ac94e55082c397467f1d09e53d1d399b7c456c2e8412c549a3f5",
+      "query_sha256": "90107a3d727fce2b1effebab37d4572809972ad5b8065ff3dd2a4b5f5993388e",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "query_only_escalation",
+        "round": 1,
+        "evidence_id": "ev_00ad8e9e0a58939ccbd4b3be",
+        "source": {
+          "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+          "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+          "page": 4,
+          "chunk_id": "chunk-v1:82903834bec0d6168c6ffcec73268ab3f30f699c97c5a21d8d0ecd1e4e020f73",
+          "start": 3928,
+          "end": 4673
+        },
+        "text_sha256": "97fb5c6b0480f66d7f6e2eb4a9b51dbff91dd7d151a269af16ad1405d6ea56c7",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:7536f7a6c388fe50091bc217a683edf38987b7b88910dc445200c20456411171",
+      "question_version": "annotation-question-v1:e7a1ecaba76e92c9067804cb0b1e1c1221701e9f89c32146c873aac8a613b294",
+      "query_sha256": "5fb6f51244e256a6690d6a534e9619f2ab249a873d4e782e927a8bbbb83e81e1",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_29ac3b6ac28ba6abd23a8072",
+        "source": {
+          "document_id": "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+          "filename": "nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+          "page": 12,
+          "chunk_id": "chunk-v1:0411cd4f20c2cb976283d0db482ad91d6994e0eabaa52d57a826cf9c87c7ed8e",
+          "start": 3909,
+          "end": 4669
+        },
+        "text_sha256": "04e5a2c142fdd9e7691decc8e6e07317acc858876060823b1caeafe1d101824d",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:848e8a2779d560ecd9890c223c979f60170a84bdafc79411932f361f8b3e9d26",
+      "question_version": "annotation-question-v1:6ab0641660dc44632274d4ee7d4b24b00902876c24fb733c74b496cbae04000e",
+      "query_sha256": "1d3e3fc0a6a891122f1d06939c7efb20da73e294db2a662cd823051e954e982d",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_bm25",
+        "round": 0,
+        "evidence_id": "ev_0c3e64c30b31964ce6ce8f71",
+        "source": {
+          "document_id": "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+          "filename": "security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+          "page": 10,
+          "chunk_id": "chunk-v1:c8077a5f813f2e32d6dfc79cda9b18511464fd481272105bfb6f241392874c22",
+          "start": 619,
+          "end": 1406
+        },
+        "text_sha256": "23f52533fe0a49e32304b6b9f5bd1c4fe5ddc13efe715edd3e70189af3cf4e40",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:8d07450c39ebb40e70d7c6a4d5bf5e5c9c1e93ecee634920364fb1dbb0de97f0",
+      "question_version": "annotation-question-v1:d2d8e08002c5889d52d353920dd890922390ed1c425ebee11ff29112c18c8a2b",
+      "query_sha256": "6dc9d8b171426268b6808768a489dd6728a384397638e96f90e98984b10fc1ae",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_49f368b348fd8fccc2a7c137",
+        "source": {
+          "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+          "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+          "page": 13,
+          "chunk_id": "chunk-v1:78bd49a4f9b74de3a2b658435e8553f0b4e0d091ce7166611895c6b17b9cfb1e",
+          "start": 1942,
+          "end": 2685
+        },
+        "text_sha256": "61f854b33d6fbfa5b7ed51c4fbd74d0c13fde9412095b792369409f32c77d60c",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:b12a86f2622a0bd903adf5b74ccf57399ab99963510738695c944f903bcf1e15",
+      "question_version": "annotation-question-v1:2fd1fdb393ac8731af8aa601d75143c72da3c1f6f8e7f19384557bb951d381c4",
+      "query_sha256": "f023eb8f381cd0ec2b8e30b9b6eed8c6bb781c4e21c7b9766482b8fb666aa8ca",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_b114f7d73d31e4e406498bbd",
+        "source": {
+          "document_id": "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+          "filename": "atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+          "page": 2,
+          "chunk_id": "chunk-v1:d9d34febc197e257ca01b4072ecafb595a3f4c70cc7edbf71a753fab30ecd967",
+          "start": 660,
+          "end": 1413
+        },
+        "text_sha256": "0d4cbdbf464afb074b305d6fa84ec2aef14022ea80e6331bb03f00318a2c5f64",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:d801b90971180937980edcc93513788434fd617ef32f793e440aa671e9b48627",
+      "question_version": "annotation-question-v1:2035939f98a029b32ace9ea91f4405a6ff411c0f9426c64fbef937322fc04f28",
+      "query_sha256": "88a44cef1303c120f989123e12c27563ce36d089b96dfce72cc915fde895f3f7",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_ea856b248e1075addf443f1b",
+        "source": {
+          "document_id": "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+          "filename": "atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+          "page": 5,
+          "chunk_id": "chunk-v1:e16acf59fede9b101937af2d3a3fdd603cf993b3e05bb1ecd921335d10dd32fc",
+          "start": 4498,
+          "end": 5291
+        },
+        "text_sha256": "53dffb88865c451a67de5699dbdcd649f90f0cab31e3a2f10a479af5a0d2fb40",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:f26fc88f68f01477ab54ea9ada863e78a0799288a7e819a1e7b8ab0dbd258b74",
+      "question_version": "annotation-question-v1:0e14e5ac314cd8ffd290cd49618b2baf39f05d402ee2803ee5bc5094ff7008fc",
+      "query_sha256": "bdb17f5e871b087a339e47a1eb3615a925a749e78e8642bc9c6789c021682860",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": false,
+      "first_blocked_span": {
+        "system": "fixed_dense",
+        "round": 0,
+        "evidence_id": "ev_26f74a9a7234bb536d5c2b9a",
+        "source": {
+          "document_id": "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+          "filename": "atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+          "page": 8,
+          "chunk_id": "chunk-v1:52dc3a3a07db19f90c07ed6c6368d88131d09c4fa38d99fe8f8ce8e01373ed45",
+          "start": 3270,
+          "end": 4035
+        },
+        "text_sha256": "ed65c4f5e4dcd65b0ecb82af9de3041a253856f11bf502596d4dc994dd1a7e22",
+        "reason": "redistribution_rights_unverified"
+      }
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+      "query_sha256": "cd1309e52820bd8d29a591b5f7c63f8d32907a5bdbf10149a27951ca62b01557",
+      "draft_answerability": "unanswerable",
+      "document_license_passed": true,
+      "first_blocked_span": null
+    }
+  ],
+  "shortlist": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+      "query_sha256": "bfbcafe0a4c1559f6c404685680bffcd67ef5c271dac727406d92980986f1970",
+      "draft_answerability": "single_passage"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+      "query_sha256": "cd1309e52820bd8d29a591b5f7c63f8d32907a5bdbf10149a27951ca62b01557",
+      "draft_answerability": "unanswerable"
+    }
+  ],
+  "spans": {
+    "ev_c608ffa5dfe35cfb833efa30": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:5859d8007af11fdb96aef279f4e301413c0446d5fef915c8e32d24a1c23ae9c5",
+        "start": 2576,
+        "end": 3365
+      },
+      "text_sha256": "7ac91fcfde840bab70ab5906b36fdf480f03fab410962c40fa06df4b73cd579c",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "122b1ef209cbce2111fe56b8f631dd4ddd883e8dea4d6bd30112cc1965bcf7d7",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_f2eae8dd0912b167f38cc125": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 24,
+        "chunk_id": "chunk-v1:ced1f8155ebcfcb9db466b481bc7ebe9b5a563e422c15de06722d5914b6e85db",
+        "start": 5465,
+        "end": 5826
+      },
+      "text_sha256": "b20e5c11b5405478ddaa07e7d4ebc48287911f71660b0b49e9435ef50dfa882d",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "69c457d87d82ed472446ee34f8b0b194bcb0b1e174e38959f0d2c657dae88096",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_f769f694d81d11ca8b6509cb": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:1551bcab4d7920b1f3c394d16a8fc68b5cbcd2338fbbc249e9553f035b461402",
+        "start": 1952,
+        "end": 2708
+      },
+      "text_sha256": "9066cf0190d201b99c543278bf094179332feeb005bf36604afa71d10135b767",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_06310a37c0c8393f22b25e6a": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 11,
+        "chunk_id": "chunk-v1:bc3b232cf59552d18629c72a9a6de2825819ae94365c9a0f9ea0e31451266a3e",
+        "start": 0,
+        "end": 800
+      },
+      "text_sha256": "a52cfd81e2cf520bf4a5b9efb2f70dd6485d0c3e938439384aa323822888b8ac",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "34c0a66ef3aa4d5d1b36afeee5909e01f8e6b36c4c269f18fdfce85075968a1d",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a19d1db99917446f48dd2b7c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 12,
+        "chunk_id": "chunk-v1:14338df42478606ef0050d5afb6d52013e586e9f8b67795e17c659442c125de5",
+        "start": 3258,
+        "end": 3858
+      },
+      "text_sha256": "af47321218e68fe6b491540306ea9131dbdd8064a99076fd3e90e29d195766b1",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "5551930a2b6b530c3e192cbcbfddad8228b82f74648bca33636dc8c16f661dad",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_55f4ed66e8de41cfd2f50c6c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:62400403e762d1c688e6292c0f1fcd66ae48b70c91f35da976f0d7a9178e25e2",
+        "start": 3223,
+        "end": 3977
+      },
+      "text_sha256": "dfa2dcac110e4d6e57b9287cf58e7194aeedff067257378101aa302f2b161bd0",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_b3a9548c0601f61d2e4dcc16": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 2,
+        "chunk_id": "chunk-v1:a7c7e979642a313f41df342f81f3a2091bb9bbfc5f621be31a15afec65c0b4c4",
+        "start": 1953,
+        "end": 2705
+      },
+      "text_sha256": "41b6539910d3773f1b5c50641c79e3b4cd79c52f4d2e67f5bf4450755d8ef85e",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "0da3e3d68a8663ad615ae2b5369408218baf89fe391f2231f2354c10f1eaa040",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_e41c08266a994244eadf7f2c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 5,
+        "chunk_id": "chunk-v1:801905a8f8bc07818d3ec06b4adcfdfabd9f64bf003c29982ab30d06f048a56c",
+        "start": 0,
+        "end": 791
+      },
+      "text_sha256": "f80fa91d03ea6229195b95808df9814f4dcb4e4fcb0b860ba6d8454ff5add066",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "9ab6ad7e5b3894e2f807840040cd9b442b810236203da6673a55bd6861e2740b",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_4f1f3c7154e11c9670317ceb": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 4,
+        "chunk_id": "chunk-v1:379102f74c53b854852d6b092302e26abc11f0f0e3db4e4f607d5b48e10bc464",
+        "start": 3257,
+        "end": 4000
+      },
+      "text_sha256": "1f18591cf23ba2a4d55747066aa6089de62071b4cbca30d7b82f14ca9f617e94",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "50872eee47b6f9342e36001b8b9ec0e14de8f4be14b5ceb6c4e507e00c48936c",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_4f3a15c1b369d70262c14331": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:403c99db4e2f882737ae180d1d2e7f47624b15679a534d554b90bc7cae8b0573",
+        "start": 2591,
+        "end": 3337
+      },
+      "text_sha256": "286c563f8e744b3392eab8960fe64d0d60a06dbaa71743c2f0356231df5dfd02",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a65ccd0c346a71057b3f9eec": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:4f9c00567efb2f61bd1bfed943ff1da336ec7cf36d0529be0046442514f44e85",
+        "start": 1928,
+        "end": 2693
+      },
+      "text_sha256": "9664c74ccb7f7cc5f339dbc3c8d1bdee8a10b19838bcc677e62300ebb78b8f11",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "122b1ef209cbce2111fe56b8f631dd4ddd883e8dea4d6bd30112cc1965bcf7d7",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a2acb7af8aba32a1a2c029cb": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 25,
+        "chunk_id": "chunk-v1:c6a7df2e9bc11c63f0183c680aad6b8bcdc61a9f23998b298e6bedd83cc7b95d",
+        "start": 0,
+        "end": 681
+      },
+      "text_sha256": "95782b2fef7251fce0029d46222d6be556f9414adaff14a8acd6801b4d5cf188",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "6538801450d56136debcef199f11bab15f9bf8e49d7931d392eda8599523e66c",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_626c5bd98d92c624df5582f4": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:50f2ed54a92fe7ae4b5014e7929d6ae7c9fee10c972ddddc9e809d9c07fd14de",
+        "start": 3867,
+        "end": 4635
+      },
+      "text_sha256": "32a2eb1dbd0229f72cdb228ce0de1e13d5db719ec9f2cfc33bf089b1a71c882c",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_ca5606f68a589da6bad9dd34": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 60,
+        "chunk_id": "chunk-v1:476c2976faa965b8f37c7c8f3f4babdb7563c15a81bd85d74176b8b0876c59fe",
+        "start": 722,
+        "end": 1519
+      },
+      "text_sha256": "58e9a4981ee613262cd07d64b3c5a0deedfe1de769299e71a00750d2cd6f8fac",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "c95496c0b08c25cecbdf8028cbadc172844d73f7dbe04939ad9ac61b37ffbe50",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_f8eba0b3f778b158e3bf71f7": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 42,
+        "chunk_id": "chunk-v1:90cde2dd565e1f0827e81557289acd0586eb4e2f50ad6a9d7b2f57c8d26a5819",
+        "start": 0,
+        "end": 797
+      },
+      "text_sha256": "b14a33907c487740ec1f77406d789fa3d5d19b81defa32501152853e5e91a05b",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "48cd76f740c806001f403b7090d075f3eb3acd59fbc5bc4e1d8589061b07ea33",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_b977812f69744c5cad6e9121": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 35,
+        "chunk_id": "chunk-v1:37e027f444ddbae92f4e1783d57a32f5bb1c2ef4b4e7d79ae4c6f7637d0c9ab3",
+        "start": 3189,
+        "end": 3784
+      },
+      "text_sha256": "acefdea33217866eeab1112fdd6c52f455ddcc1d6e3d4f8e2baf8de7fbd37e2b",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "bcc31cd40751d381199e94c71e93306991ba60a22cfbe7b6de5c82ab12cd336f",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_3a36505095c441a4091a0656": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 29,
+        "chunk_id": "chunk-v1:e9f199ac218c1edbc7a83280b3577115a0c0ba9d283b50558fc2d12ede833bfe",
+        "start": 3263,
+        "end": 3475
+      },
+      "text_sha256": "d21ab070c42afc2c37f6d79c6baa7e68e31abc93d78d5339ba9704c94cf487ea",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "142437c0ee80a87d28010920944a4f9e0c1ab7d4f60483c1bc5064e96ae2caf8",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_38fb42703e5c9820d325266c": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 1,
+        "chunk_id": "chunk-v1:0f340dd0b8ce9ef9d0608ebec20c7c37a24b99914b06b2602482c8264313717e",
+        "start": 0,
+        "end": 799
+      },
+      "text_sha256": "2f47d5b494b8ca0ca4b4b64548b0b2aa6a65b4035cd0895d015ac91c5953789b",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "23c23949648ed09b7a5374979340843bfb9e473db6dc46d3f7b454fdeefef568",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_efe656c4e5ee907340c3e867": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 9,
+        "chunk_id": "chunk-v1:8a3bd45df83f692c018f0bea1ec3dd216f99e8f8d2fa0a47d37d827095791475",
+        "start": 667,
+        "end": 1449
+      },
+      "text_sha256": "42147bb3594461430a627c0047728e10e9430961e12a0a5530d1f5dbd12a50e1",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "b691ad5efa88384192e913958840fdf375231ad3392ff7c4c3c7a9dc9e093280",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_1d9d4c6178d2de221f01aafc": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 61,
+        "chunk_id": "chunk-v1:23c28ba7b70358bdac7a93df2966626bcb878c0d9c5ef3dc363b66ee242f8ffe",
+        "start": 0,
+        "end": 730
+      },
+      "text_sha256": "c0398df28b37348aee8e2af80c9d4f78f1cab3404a36cc6a272f2db4b6fd8b0f",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "b4680fb0627e03457679f1071ede56f65fa60247693a9bbc11616153d38dec84",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_6cb69e77724d81604571e728": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 43,
+        "chunk_id": "chunk-v1:51d543fcffe82119654673972476f2b4abd3f30e0b1e6e9ff4ed1970981ec168",
+        "start": 0,
+        "end": 782
+      },
+      "text_sha256": "1c2ab7a0b4a0453b643cbe141da732b752f8a758a950cd762424a7103ecb00d5",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "5fd1b07f5749843ece12c84241583f46ab4704fd64986acde82a19d7ca3ad186",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_2b30eba154f3b874401bd244": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 46,
+        "chunk_id": "chunk-v1:255cb0630fb761657531735a14b44d92737d280ca24dbffe465d706fdf0a503d",
+        "start": 2588,
+        "end": 3308
+      },
+      "text_sha256": "1a958bd788020c7c9d12d4a45e08690c2a570d354eca3638bdd727d4e0246e53",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "e5fd5f8144e7811e0517d2bc661cb65ab235fb7222a65ac808fc2f6dc65f8acd",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a7780519d1ce72992a225af8": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 48,
+        "chunk_id": "chunk-v1:bbb4c17d69720707d5adef287db8f7fc4becddb610964b04479577dbd1cb2aa8",
+        "start": 0,
+        "end": 800
+      },
+      "text_sha256": "f215e6bd281cd3bd77129051a16e095b968933260bb1c3ba7107a5af3452e0cc",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "3d8a21b2e0e43e0d62a523b8a0f3d56f74acf09f9206131a8838b8651172b313",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_2df99fb1b06b6ef0e9c2d9c3": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 4,
+        "chunk_id": "chunk-v1:249cff80db17ac7e326bad85816b73863e45b49c32b9b50ba91046727f1e2958",
+        "start": 2562,
+        "end": 3316
+      },
+      "text_sha256": "63307f8f64bf3fe84a99e142cef0a0623c9444b52772630529df2a83166222a6",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "559330e5d47eb14a76fb71cd05e4a4fd8fd314b1d00d8f454502bf2a946f56e0",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    }
+  },
+  "contexts": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_dense",
+      "round": 0,
+      "payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a19d1db99917446f48dd2b7c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_bm25",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_hybrid",
+      "round": 0,
+      "payload_sha256": "3071f0e2d41bfc7d2f22390c29b8075581cedb2920ff34358f4178d9f4e18bf4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_55f4ed66e8de41cfd2f50c6c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "original_retrieval_aware",
+      "round": 0,
+      "payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a19d1db99917446f48dd2b7c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_assessed",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 1,
+      "payload_sha256": "b1c46d2d4b711bd97285321257373380fda2886bd8ac45e88db1d4c09bb53e69",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_4f3a15c1b369d70262c14331"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 2,
+      "payload_sha256": "cfc823105a0505a4478164017d5ad05a3797365b5bc560aa2d16bdc97130cabc",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_626c5bd98d92c624df5582f4"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "payload_sha256": "b1c46d2d4b711bd97285321257373380fda2886bd8ac45e88db1d4c09bb53e69",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_4f3a15c1b369d70262c14331"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "payload_sha256": "cfc823105a0505a4478164017d5ad05a3797365b5bc560aa2d16bdc97130cabc",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_626c5bd98d92c624df5582f4"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_dense",
+      "round": 0,
+      "payload_sha256": "6bd328518b330c73e6c6c552b851061d1b7e915ac2bd023bcbdc287b92b4c8fa",
+      "evidence_ids": [
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_f8eba0b3f778b158e3bf71f7",
+        "ev_b977812f69744c5cad6e9121",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_3a36505095c441a4091a0656"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_bm25",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "fixed_hybrid",
+      "round": 0,
+      "payload_sha256": "fdaedd1271d49b198d887f373a68480ef6d96e54573b7399fcb83ce3284c2aa5",
+      "evidence_ids": [
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_2b30eba154f3b874401bd244",
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_38fb42703e5c9820d325266c"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "original_retrieval_aware",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_assessed",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_escalation",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_escalation",
+      "round": 1,
+      "payload_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_f8eba0b3f778b158e3bf71f7",
+        "ev_b977812f69744c5cad6e9121",
+        "ev_6cb69e77724d81604571e728",
+        "ev_3a36505095c441a4091a0656",
+        "ev_2b30eba154f3b874401bd244",
+        "ev_a7780519d1ce72992a225af8",
+        "ev_2df99fb1b06b6ef0e9c2d9c3"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_escalation",
+      "round": 2,
+      "payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_f8eba0b3f778b158e3bf71f7",
+        "ev_b977812f69744c5cad6e9121",
+        "ev_2b30eba154f3b874401bd244",
+        "ev_6cb69e77724d81604571e728",
+        "ev_3a36505095c441a4091a0656",
+        "ev_a7780519d1ce72992a225af8",
+        "ev_2df99fb1b06b6ef0e9c2d9c3"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_strict_abstention",
+      "round": 0,
+      "payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_6cb69e77724d81604571e728"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "payload_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_f8eba0b3f778b158e3bf71f7",
+        "ev_b977812f69744c5cad6e9121",
+        "ev_6cb69e77724d81604571e728",
+        "ev_3a36505095c441a4091a0656",
+        "ev_2b30eba154f3b874401bd244",
+        "ev_a7780519d1ce72992a225af8",
+        "ev_2df99fb1b06b6ef0e9c2d9c3"
+      ]
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+      "evidence_ids": [
+        "ev_38fb42703e5c9820d325266c",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_efe656c4e5ee907340c3e867",
+        "ev_1d9d4c6178d2de221f01aafc",
+        "ev_ca5606f68a589da6bad9dd34",
+        "ev_f8eba0b3f778b158e3bf71f7",
+        "ev_b977812f69744c5cad6e9121",
+        "ev_2b30eba154f3b874401bd244",
+        "ev_6cb69e77724d81604571e728",
+        "ev_3a36505095c441a4091a0656",
+        "ev_a7780519d1ce72992a225af8",
+        "ev_2df99fb1b06b6ef0e9c2d9c3"
+      ]
+    }
+  ],
+  "input_hashes": {
+    "corpus": "354b8fdd3b267ce5f50b12d6934e84cb14864ed762d30db5d1fd1fb245001575",
+    "index": "0db2cbf3df8e0def83f0b076ab224bff5ada0070513833461b1a753f63255d6d",
+    "ridge": "3bc1818d55a748ae00361f751081fda0c5602b7a5746c7091b49e35a213db35b",
+    "original": "9a7076230c6c43a46efb1a72bd72edea9c0c0b2ce933112ee3556a3a963acb34"
+  },
+  "provider_requests": 0,
+  "external_sharing_clearance": "requires_exact_content_and_question_permissions_review"
+}

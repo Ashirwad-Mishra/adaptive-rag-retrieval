@@ -1,0 +1,26 @@
+{
+  "live_status": "blocked_before_connectivity",
+  "checks": {
+    "connectivity": null,
+    "structured_assessment": null,
+    "structured_generation": null,
+    "citation_id_validation": null,
+    "provider_reported_usage": null,
+    "live_receipt_persistence": null
+  },
+  "synthetic_evidence": {
+    "suite_passed": 181,
+    "existing_tests": "tests/test_phase4f3a.py",
+    "new_tests": "tests/test_phase4f3b.py",
+    "verified_offline": [
+      "total hard cap survives reopen",
+      "completed receipt replay cannot dispatch",
+      "unknown and pending dispatches block repeat on the same slot",
+      "missing token usage remains null",
+      "structured parsing and citation checks"
+    ]
+  },
+  "limitations": "Neither legacy adapter returns the metadata needed by Phase 4F.3A Transport. A phase-specific single-dispatch adapter must be verified and must stop the whole experiment on billing, quota, model drift or ambiguous dispatch. The generic checkpoint alone does not enforce provider quotas or Retry-After.",
+  "future_fixture_plan": "One synthetic connectivity response, one structured assessment and one grounded generation with known citation IDs; check metadata and verify receipt replay locally. Run invalid citations, malformed responses, pre-dispatch/restart failures and ambiguous dispatch locally using synthetic fixtures. Reserve at most six live verification attempts and stop on first unsafe outcome.",
+  "observations": []
+}

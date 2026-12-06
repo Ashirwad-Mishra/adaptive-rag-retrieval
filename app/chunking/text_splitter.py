@@ -1,11 +1,13 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
+from app.research_config import CHUNK_OVERLAP, CHUNK_SIZE
+
 
 def split_documents(documents):
 
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=800,
-        chunk_overlap=150
+        chunk_size=CHUNK_SIZE,
+        chunk_overlap=CHUNK_OVERLAP
     )
 
     chunks = splitter.split_documents(documents)

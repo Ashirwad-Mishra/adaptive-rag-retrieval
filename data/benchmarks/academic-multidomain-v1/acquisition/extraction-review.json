@@ -1,0 +1,1694 @@
+{
+  "checked_documents": 50,
+  "flagged_documents": 35,
+  "flagged_pages": 105,
+  "interpretation_counts": {
+    "Reference heading or citation-list pattern": 97,
+    "Short extracted page": 2,
+    "Low letter share with table, figure or appendix markers": 3,
+    "Replacement glyphs exceed 2% of extracted characters": 3
+  },
+  "documents": [
+    {
+      "candidate_id": "acl26:2026.acl-long.189",
+      "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+      "publication_url": "https://aclanthology.org/2026.acl-long.189/",
+      "page_count": 31,
+      "usable_page_count": 31,
+      "flagged_pages": [
+        {
+          "page_number": 11,
+          "characters": 5252,
+          "words": 743,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "acl25:2025.emnlp-main.365",
+      "title": "InfoGain-RAG: Boosting Retrieval-Augmented Generation through Document Information Gain-based Reranking and Filtering",
+      "publication_url": "https://aclanthology.org/2025.emnlp-main.365/",
+      "page_count": 15,
+      "usable_page_count": 15,
+      "flagged_pages": [
+        {
+          "page_number": 12,
+          "characters": 117,
+          "words": 24,
+          "displayed_images": 1,
+          "flags": [
+            "short_text"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Short extracted page"
+        },
+        {
+          "page_number": 13,
+          "characters": 91,
+          "words": 14,
+          "displayed_images": 1,
+          "flags": [
+            "short_text"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Short extracted page"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ragrouter:ragrouter",
+      "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+      "publication_url": "https://arxiv.org/abs/2602.00296",
+      "page_count": 40,
+      "usable_page_count": 39,
+      "flagged_pages": [
+        {
+          "page_number": 40,
+          "characters": 10887,
+          "words": 3783,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Low letter share with table, figure or appendix markers"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ml25:arad25a",
+      "title": "Improving Multi-Class Calibration through Normalization-Aware Isotonic Techniques",
+      "publication_url": "https://proceedings.mlr.press/v267/arad25a.html",
+      "page_count": 30,
+      "usable_page_count": 29,
+      "flagged_pages": [
+        {
+          "page_number": 26,
+          "characters": 3801,
+          "words": 974,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Low letter share with table, figure or appendix markers"
+        }
+      ]
+    },
+    {
+      "candidate_id": "ml25:busbridge25a",
+      "title": "Distillation Scaling Laws",
+      "publication_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+      "page_count": 69,
+      "usable_page_count": 68,
+      "flagged_pages": [
+        {
+          "page_number": 34,
+          "characters": 2070,
+          "words": 670,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 0,
+          "fonts": 13,
+          "interpretation": "Low letter share with table, figure or appendix markers"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:diaa",
+      "title": "FastLloyd: Federated, Accurate, Secure, and Tunable k-Means Clustering with Differential Privacy",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/diaa",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4579,
+          "words": 701,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4631,
+          "words": 674,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4521,
+          "words": 681,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4691,
+          "words": 889,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 9,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:he-xingyu",
+      "title": "Addressing Sensitivity Distinction in Local Differential Privacy: A General Utility-Optimized Framework",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/he-xingyu",
+      "page_count": 18,
+      "usable_page_count": 18,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4589,
+          "words": 667,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 3675,
+          "words": 615,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 9,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:fang",
+      "title": "Further Study on Frequency Estimation under Local Differential Privacy",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/fang",
+      "page_count": 18,
+      "usable_page_count": 18,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4441,
+          "words": 697,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4625,
+          "words": 698,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:agarwal-shubham",
+      "title": "\"I have no idea how to make it safer\": Studying Security and Privacy Mindsets of Browser Extension Developers",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 17,
+          "characters": 4069,
+          "words": 592,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4402,
+          "words": 631,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4193,
+          "words": 603,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 20,
+          "characters": 3847,
+          "words": 539,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:wang-zhiqiang",
+      "title": "Task-Oriented Training Data Privacy Protection for Cloud-based Model Training",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/wang-zhiqiang",
+      "page_count": 19,
+      "usable_page_count": 19,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4347,
+          "words": 633,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4404,
+          "words": 646,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4646,
+          "words": 704,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:hausladen",
+      "title": "Websites' Global Privacy Control Compliance at Scale and over Time",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4736,
+          "words": 758,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4625,
+          "words": 706,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4519,
+          "words": 680,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4652,
+          "words": 782,
+          "displayed_images": 1,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:netter",
+      "title": "A Stakeholder-Based Framework to Highlight Tensions when Implementing Privacy Features",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+      "page_count": 19,
+      "usable_page_count": 19,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4772,
+          "words": 736,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4395,
+          "words": 699,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:song-lushan",
+      "title": "Suda: An Efficient and Secure Unbalanced Data Alignment Framework for Vertical Privacy-Preserving Machine Learning",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/song-lushan",
+      "page_count": 21,
+      "usable_page_count": 18,
+      "flagged_pages": [
+        {
+          "page_number": 5,
+          "characters": 4032,
+          "words": 723,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 195,
+          "fonts": 15,
+          "interpretation": "Replacement glyphs exceed 2% of extracted characters"
+        },
+        {
+          "page_number": 16,
+          "characters": 4197,
+          "words": 628,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4381,
+          "words": 661,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4578,
+          "words": 925,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 252,
+          "fonts": 14,
+          "interpretation": "Replacement glyphs exceed 2% of extracted characters"
+        },
+        {
+          "page_number": 20,
+          "characters": 3725,
+          "words": 742,
+          "displayed_images": 0,
+          "flags": [
+            "poor_extraction"
+          ],
+          "usable_by_heuristic": false,
+          "replacement_glyphs": 85,
+          "fonts": 13,
+          "interpretation": "Replacement glyphs exceed 2% of extracted characters"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:zhang-jingmiao",
+      "title": "SpeechGuard: Recoverable and Customizable Speech Privacy Protection",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+      "page_count": 19,
+      "usable_page_count": 19,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4257,
+          "words": 647,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4689,
+          "words": 714,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4387,
+          "words": 653,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 2113,
+          "words": 303,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "security25:xie",
+      "title": "Evaluating Privacy Policies under Modern Privacy Laws At Scale: An LLM-Based Automated Approach",
+      "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/xie",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 16,
+          "characters": 4982,
+          "words": 778,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4636,
+          "words": 675,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4640,
+          "words": 671,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4656,
+          "words": 703,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 20,
+          "characters": 3939,
+          "words": 609,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:chang",
+      "title": "Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/chang",
+      "page_count": 20,
+      "usable_page_count": 20,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4464,
+          "words": 658,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4814,
+          "words": 693,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4695,
+          "words": 699,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4695,
+          "words": 676,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 19,
+          "characters": 4618,
+          "words": 681,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 20,
+          "characters": 1734,
+          "words": 260,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 2,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:barcelona-pons",
+      "title": "Burst Computing: Quick, Sudden, Massively Parallel Processing on Serverless Resources",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+      "page_count": 19,
+      "usable_page_count": 19,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 5416,
+          "words": 793,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 5405,
+          "words": 809,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 5324,
+          "words": 793,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 5382,
+          "words": 799,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:fan",
+      "title": "GPREEMPT: GPU Preemptive Scheduling Made General and Efficient",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/fan",
+      "page_count": 11,
+      "usable_page_count": 11,
+      "flagged_pages": [
+        {
+          "page_number": 8,
+          "characters": 4575,
+          "words": 683,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 7,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 9,
+          "characters": 4831,
+          "words": 737,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 10,
+          "characters": 4539,
+          "words": 697,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:qiu",
+      "title": "HotRAP: Hot Record Retention and Promotion for LSM-trees with Tiered Storage",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/qiu",
+      "page_count": 16,
+      "usable_page_count": 16,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4181,
+          "words": 701,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 8,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4567,
+          "words": 706,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4371,
+          "words": 704,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:pan",
+      "title": "SolFS: An Operation-Log Versioning File System for Hash-free Efficient Mobile Cloud Backup",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/pan",
+      "page_count": 16,
+      "usable_page_count": 16,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4770,
+          "words": 737,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4482,
+          "words": 706,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 2133,
+          "words": 332,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:huang-rongji",
+      "title": "Chitu: Avoiding Unnecessary Fallback in Byzantine Consensus",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/huang-rongji",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4309,
+          "words": 628,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4815,
+          "words": 736,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4716,
+          "words": 711,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4336,
+          "words": 639,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:lu",
+      "title": "Fast Distributed Transactions for RDMA-based Disaggregated Memory",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/lu",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 3968,
+          "words": 589,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4558,
+          "words": 675,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 3923,
+          "words": 600,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:dong",
+      "title": "Understanding and Detecting Fail-Slow Hardware Failure Bugs in Cloud Systems",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/dong",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 5049,
+          "words": 774,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4342,
+          "words": 665,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4597,
+          "words": 712,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 3487,
+          "words": 524,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:lian",
+      "title": "Universal Checkpointing: A Flexible and Efficient Distributed Checkpointing System for Large-Scale DNN Training with Reconfigurable Parallelism",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/lian",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4546,
+          "words": 675,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4432,
+          "words": 632,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4322,
+          "words": 640,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "atc25:zhao-jianjun",
+      "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+      "publication_url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+      "page_count": 18,
+      "usable_page_count": 18,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4576,
+          "words": 673,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4744,
+          "words": 691,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4411,
+          "words": 657,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 2109,
+          "words": 314,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:chen-jiayi",
+      "title": "UNUM: A New Framework for Network Control",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/chen-jiayi",
+      "page_count": 19,
+      "usable_page_count": 19,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4423,
+          "words": 652,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4675,
+          "words": 700,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 2548,
+          "words": 385,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:guo-fengqian",
+      "title": "BLADE: Adaptive Wi-Fi Contention Control for Next-Generation Real-Time Communication",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+      "page_count": 22,
+      "usable_page_count": 22,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4303,
+          "words": 695,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4410,
+          "words": 682,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:miao",
+      "title": "MirrorNet: High-fidelity and Scalable Network Emulation for Software-defined WAN",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/miao",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4540,
+          "words": 731,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 6,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4970,
+          "words": 836,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 2100,
+          "words": 352,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:liu-jia",
+      "title": "Decoding RSSI Compression in RFID: Dynamic RCS Modeling and Tag-Intrinsic Power Metrics for Reliable Backscatter Networks",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/liu-jia",
+      "page_count": 15,
+      "usable_page_count": 15,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4242,
+          "words": 682,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 3504,
+          "words": 572,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:fan",
+      "title": "Bifrost: Alibaba's Next-Generation VPC Network with High-Performance Multipath Reliable Transport",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/fan",
+      "page_count": 21,
+      "usable_page_count": 21,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4011,
+          "words": 588,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4696,
+          "words": 712,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4726,
+          "words": 740,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4810,
+          "words": 750,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:chen-xiang",
+      "title": "SketchPipe: Toward Accurate Sketch-based Network Measurement on Multi-Pipeline Switches with Splitless Sketch Placement",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/chen-xiang",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 5020,
+          "words": 862,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4932,
+          "words": 819,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:lei-syncwise",
+      "title": "SyncWise: Error-Aware Time Synchronization for Reconfigurable Data Center Networks",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+      "page_count": 18,
+      "usable_page_count": 18,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4748,
+          "words": 709,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4192,
+          "words": 628,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 3,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:lee",
+      "title": "QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/lee",
+      "page_count": 20,
+      "usable_page_count": 20,
+      "flagged_pages": [
+        {
+          "page_number": 15,
+          "characters": 4273,
+          "words": 680,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4624,
+          "words": 705,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 17,
+          "characters": 4803,
+          "words": 745,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 18,
+          "characters": 4631,
+          "words": 693,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:kataria",
+      "title": "Learning to Tune Optical WANs: A Field Deployment of Noise Models in Optical Networks",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/kataria",
+      "page_count": 15,
+      "usable_page_count": 15,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4585,
+          "words": 674,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 3987,
+          "words": 611,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    },
+    {
+      "candidate_id": "nsdi26:mishra",
+      "title": "Managing Congestion Control Heterogeneity on the Internet with Approximate Performance Isolation",
+      "publication_url": "https://www.usenix.org/conference/nsdi26/presentation/mishra",
+      "page_count": 17,
+      "usable_page_count": 17,
+      "flagged_pages": [
+        {
+          "page_number": 14,
+          "characters": 4352,
+          "words": 660,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 5,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 15,
+          "characters": 4756,
+          "words": 737,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        },
+        {
+          "page_number": 16,
+          "characters": 4688,
+          "words": 695,
+          "displayed_images": 0,
+          "flags": [
+            "metadata_or_references"
+          ],
+          "usable_by_heuristic": true,
+          "replacement_glyphs": 0,
+          "fonts": 4,
+          "interpretation": "Reference heading or citation-list pattern"
+        }
+      ]
+    }
+  ],
+  "limitations": "Extraction signals identify pages for review. They do not verify equations, tables, reading order or semantic adequacy for question annotation."
+}

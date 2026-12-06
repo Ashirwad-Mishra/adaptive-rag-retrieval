@@ -1,15 +1,12 @@
-import json
-from pathlib import Path
-
 import numpy as np
 
 
-DATASET_FILE = Path("data/evaluation/feature_dataset.json")
+from app.adaptive.feature_dataset import LEGACY_FEATURE_PATH, load_feature_dataset
+from app.adaptive.features import FEATURE_NAMES
 
 
 def load_dataset():
-    with DATASET_FILE.open("r", encoding="utf-8") as f:
-        return json.load(f)
+    return load_feature_dataset(LEGACY_FEATURE_PATH)["rows"]
 
 
 def pearson_correlation(x, y):
@@ -22,34 +19,6 @@ def pearson_correlation(x, y):
 def analyze():
 
     data = load_dataset()
-
-    feature_names = [
-        "query_length",
-        "unique_terms",
-        "unique_ratio",
-        "question_mark",
-        "contains_what",
-        "contains_why",
-        "contains_how",
-        "contains_compare",
-        "contains_advantage",
-        "contains_definition",
-
-        "dense_top_score",
-        "dense_second_score",
-        "dense_score_gap",
-        "dense_score_mean",
-        "dense_score_std",
-
-        "bm25_top_score",
-        "bm25_second_score",
-        "bm25_score_gap",
-        "bm25_score_mean",
-        "bm25_score_std",
-
-        "overlap_count",
-        "overlap_ratio",
-    ]
 
     retrievers = [
         "dense",
@@ -72,7 +41,7 @@ def analyze():
 
         correlations = []
 
-        for feature in feature_names:
+        for feature in FEATURE_NAMES:
 
             x = [
                 item["features"].get(feature, 0)

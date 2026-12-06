@@ -1,0 +1,43 @@
+{
+  "schema": "phase4f1-declaration-v1",
+  "matched_ids": [
+    "question-v1:2a6d7667ca2d5d719392809c4582dbea0e70ad6791334bb921a518b04e61dae2",
+    "question-v1:30a5eda368d06130752acb196da6337218237cc5828af8375e75042bdc29023e",
+    "question-v1:31dd27c36274fa23b04b4656f73ee67e2dd9e9738b4b7f2ec3e2351f75f28988",
+    "question-v1:3601fa6fd17d77fbc1504c4faf9407364fe5836fc6626b73f5c6165123586349",
+    "question-v1:5e1eb766f430af46e173a67cc07a68f7f5e0db990b745748cece8161b76c16b4",
+    "question-v1:7495c68d8d87d7449e7a3985689f806ee0b59ffcee5fde57e71dd25430e91177",
+    "question-v1:77112b7ff22f415f02d0449c3aeb72cc2b85a318789ed6e641b58e8d934f67bc",
+    "question-v1:b5676bd99a7be7af4866ad3e80101f8be0af9b87fa51f88691cc41a42f9a5878",
+    "question-v1:d55f636447e634125a8d777dd6b1b2edc126a16a2976591cbc483578509412cd",
+    "question-v1:fd32b684bcd71332fec2bb62fcd41c95ad010c29768cb1d28c8a2c1ab0005927",
+    "question-v1:0495b00a0ac81cd081c811a4ed33006a10786d00eec6b27a36480cfcc9b9c7e6",
+    "question-v1:04d443eec708bf757a50ada40030191fba9ebcfc0c81d6ed8c883ac27ed5ba3f",
+    "question-v1:33ce4399e20471c5f392fa80a3b65c1b5cbcb866ca2f3349ec986dd5df2ee24a",
+    "question-v1:4efbdc0de90f92e42ecbd743ad322002edc3d77e71c9bec66e86624e981ce855",
+    "question-v1:50a0cd8eb12847370b00400c55c9927b8dac9191be78596a584a2e3894f9c9cc",
+    "question-v1:693e5850f0b1f5f971756a9aaeeaf3a306ab8595bb285ae7552146a9bf1869e6",
+    "question-v1:a1853609e6b505bb77a7a148ec1e3803b19c179ea93e3e6ca611e922d182b5f6",
+    "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+    "question-v1:dda9351baf8e7f76bd9391f1c8521dafeb4a5e7caed1d6fe7befe576d58fe0ec",
+    "question-v1:e5235424fd5b4a6b2f27b2f9625ea57a83d46536a38c9c4870a261c066d22f79"
+  ],
+  "warmup_ids": [
+    "question-v1:d320136fbb6e2f862043844398b7b414dbcf7b6d4075a8301596db44d05b38e7",
+    "question-v1:ff42ea16b76a497316691c23ab3a2c1af8ad573a3af60802728e02663a5fe1ae",
+    "question-v1:240199e3ea575134f4d3a7aa6738318cf55bca29f8448c8bc626da7471d3f492"
+  ],
+  "threads": 2,
+  "repetitions": 3,
+  "new_order_seed": 42061,
+  "phase4e_parent_seal_sha256": "c5e523a2e8687acfefd33945838bd219e2475e941ff32d8bbc9093d3ac374aa3",
+  "phase4d_parent_seal_sha256": "0b749e913e3b798cde42450d6e65c40d0e1129deb6cc1446d1c6535c235898fc",
+  "phase4e_model_ids": {
+    "query_only_tree": "reciprocal_rank__cost_secondary__decision_tree",
+    "query_only_rr_ridge": "reciprocal_rank__phase4d_order__ridge_quality",
+    "query_only_cost_aware": "quality_cost_utility__cost_secondary__gradient_boosting"
+  },
+  "study_type": "Follow-up motivated by the reciprocal-rank ridge's observed Phase 4E validation.",
+  "heldout_policy": "Exclude all 49 held-out questions.",
+  "oracle": "Saved-ranking reciprocal-rank oracle; no executable live timing or backend calls."
+}

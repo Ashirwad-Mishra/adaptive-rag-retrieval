@@ -1,0 +1,76 @@
+{
+  "observations": [
+    {
+      "stage": "connectivity",
+      "request_fingerprint": "3b0a44935662752c7f91227a2c4a2f19416ee70355919421ae6c6664e637ac86",
+      "http_status": 200,
+      "dispatch": "http_response_received",
+      "wall_ns": 370057400,
+      "rate_limit_and_request_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "7494",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "3.795s",
+        "x-request-id": "req_01m95mg4v9eacac52h7ggrbsh9"
+      },
+      "returned_model": "openai/gpt-oss-120b",
+      "system_fingerprint": "fp_27194a498a",
+      "provider_response_id": "chatcmpl-0a66bbd4-8d07-42cb-89f4-0fa32e4ee11c",
+      "response_created_epoch": 1796559344,
+      "provider_request_id": "req_01m95mg4v9eacac52h7ggrbsh9",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.156879863,
+        "prompt_tokens": 122,
+        "prompt_time": 0.004663356,
+        "completion_tokens": 31,
+        "completion_time": 0.064979902,
+        "total_tokens": 153,
+        "total_time": 0.069643258,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9
+        }
+      },
+      "reasoning_tokens": 9,
+      "synthetic_response_text": "{\"status\":\"ok\"}"
+    },
+    {
+      "stage": "assessment",
+      "request_fingerprint": "5c37a4363bdacd7088d4efa026588b99f80b2c169498f142b5e9b13c348fdd0a",
+      "http_status": 200,
+      "dispatch": "http_response_received",
+      "wall_ns": 752503200,
+      "rate_limit_and_request_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "998",
+        "x-ratelimit-remaining-tokens": "7475",
+        "x-ratelimit-reset-requests": "2m52.8s",
+        "x-ratelimit-reset-tokens": "3.937s",
+        "x-request-id": "req_01m95mg83he4xt3rvrww2wc3ds"
+      },
+      "returned_model": "openai/gpt-oss-120b",
+      "system_fingerprint": "fp_e1a78f200e",
+      "provider_response_id": "chatcmpl-ebfa2c2c-a231-41af-ab6b-beaad1215cd2",
+      "response_created_epoch": 1796559348,
+      "provider_request_id": "req_01m95mg83he4xt3rvrww2wc3ds",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.373554497,
+        "prompt_tokens": 494,
+        "prompt_time": 0.022229074,
+        "completion_tokens": 147,
+        "completion_time": 0.305881273,
+        "total_tokens": 641,
+        "total_time": 0.328110347,
+        "completion_tokens_details": {
+          "reasoning_tokens": 33
+        }
+      },
+      "reasoning_tokens": 33,
+      "error": "model or fingerprint changed"
+    }
+  ]
+}

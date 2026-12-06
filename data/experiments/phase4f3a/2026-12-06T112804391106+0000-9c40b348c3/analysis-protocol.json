@@ -1,0 +1,26 @@
+{
+  "schema": "phase4f3a-offline-packing-study-v1",
+  "parent_4f2_seal": "22b249d5ee66f7ed09d20b438f00d73cdfeb3cb57daeb6900cadec048a36fa64",
+  "profiles": [
+    "phase4bc-interleave-v1",
+    "preserve-context-v2",
+    "rank-diversity-v2",
+    "sticky-diversity-v2"
+  ],
+  "context_limits": {
+    "max_items": 12,
+    "max_characters": 16000
+  },
+  "selection": [
+    "Maximize complete group coverage on the 138 eligible training cases.",
+    "Then maximize mean best-group annotated span fraction, then minimize mean serialized characters.",
+    "Exact ties use the declared packer order. Validation observes original and the locked winner once."
+  ],
+  "provider_active": false,
+  "score_representation": "null for all replay packers, because deeper archives omitted scores",
+  "authorized_coverage_scoring": {
+    "train": 138,
+    "validation": 45,
+    "test": 0
+  }
+}

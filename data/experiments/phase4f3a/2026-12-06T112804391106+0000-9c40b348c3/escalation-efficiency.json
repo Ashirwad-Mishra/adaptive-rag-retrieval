@@ -1,0 +1,85 @@
+{
+  "observed": [
+    {
+      "policy": "ridge_lexical_guided",
+      "partition": "train",
+      "requests": 151,
+      "backend_calls": 302,
+      "cache_hits": 94,
+      "repeated_plan_stops": 0,
+      "same_set_stops": 0
+    },
+    {
+      "policy": "ridge_lexical_guided",
+      "partition": "validation",
+      "requests": 50,
+      "backend_calls": 100,
+      "repeated_plan_stops": 0,
+      "same_set_stops": 0,
+      "cache_hits": 20
+    },
+    {
+      "policy": "ridge_unconditional",
+      "partition": "train",
+      "requests": 151,
+      "backend_calls": 604,
+      "cache_hits": 94,
+      "repeated_plan_stops": 0,
+      "same_set_stops": 25
+    },
+    {
+      "policy": "ridge_unconditional",
+      "partition": "validation",
+      "requests": 50,
+      "backend_calls": 200,
+      "repeated_plan_stops": 0,
+      "same_set_stops": 15,
+      "cache_hits": 20
+    }
+  ],
+  "offline_optimization": [
+    {
+      "partition": "train",
+      "profile": "phase4bc-interleave-v1",
+      "requests": 138,
+      "provably_avoidable_calls": 0,
+      "same_payload_requests": 5
+    },
+    {
+      "partition": "train",
+      "profile": "preserve-context-v2",
+      "requests": 138,
+      "provably_avoidable_calls": 150,
+      "same_payload_requests": 75
+    },
+    {
+      "partition": "train",
+      "profile": "rank-diversity-v2",
+      "requests": 138,
+      "provably_avoidable_calls": 0,
+      "same_payload_requests": 5
+    },
+    {
+      "partition": "train",
+      "profile": "sticky-diversity-v2",
+      "requests": 138,
+      "provably_avoidable_calls": 0,
+      "same_payload_requests": 7
+    },
+    {
+      "partition": "validation",
+      "profile": "phase4bc-interleave-v1",
+      "requests": 45,
+      "provably_avoidable_calls": 0,
+      "same_payload_requests": 3
+    },
+    {
+      "partition": "validation",
+      "profile": "sticky-diversity-v2",
+      "requests": 45,
+      "provably_avoidable_calls": 0,
+      "same_payload_requests": 4
+    }
+  ],
+  "limits": "Only exact cache reuse already executed live. Saturation savings are computed from archived paths; they depend on immutable ordered retention and are not new measured latency savings."
+}

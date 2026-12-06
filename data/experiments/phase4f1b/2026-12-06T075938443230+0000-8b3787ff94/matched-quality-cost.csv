@@ -1,0 +1,16 @@
+population,model,n_queries,timed_runs,mrr5,complete_group5,calls,median_initial_ms,p95_initial_ms,minus_backend_calls,minus_median_initial_ms,dominated_by,pareto
+combined,fixed_bm25,20,60,0.27666666666666667,0.45,1,16.80395,45.962205,-1,-16.80395,,True
+combined,fixed_dense,20,60,0.14583333333333334,0.25,1,11.879349999999999,15.654575,-1,-11.879349999999999,,True
+combined,fixed_hybrid,20,60,0.26666666666666666,0.3,2,31.77295,56.332145,-2,-31.77295,fixed_bm25;phase4e_rr_ridge;rr_v1,False
+combined,phase4e_rr_ridge,20,60,0.3416666666666667,0.45,1.2,19.118499999999997,37.73449,-1.2,-19.118499999999997,,True
+combined,rr_v1,20,60,0.31666666666666665,0.45,1.2,19.6079,40.946675,-1.2,-19.6079,phase4e_rr_ridge,False
+train,fixed_bm25,10,30,0.3,0.4,1,17.8258,49.538155,-1,-17.8258,,True
+train,fixed_dense,10,30,0.15833333333333333,0.3,1,12.0278,15.893719999999998,-1,-12.0278,,True
+train,fixed_hybrid,10,30,0.23333333333333334,0.3,2,32.1226,61.37577,-2,-32.1226,fixed_bm25;phase4e_rr_ridge;rr_v1,False
+train,phase4e_rr_ridge,10,30,0.35,0.4,1.2,17.16695,38.366530000000004,-1.2,-17.16695,,True
+train,rr_v1,10,30,0.3,0.4,1.2,19.1032,56.678855000000006,-1.2,-19.1032,fixed_bm25;phase4e_rr_ridge,False
+validation,fixed_bm25,10,30,0.25333333333333335,0.5,1,16.18455,31.111525,-1,-16.18455,,True
+validation,fixed_dense,10,30,0.13333333333333333,0.2,1,11.6963,13.48527,-1,-11.6963,,True
+validation,fixed_hybrid,10,30,0.3,0.3,2,30.37275,46.4671,-2,-30.37275,phase4e_rr_ridge;rr_v1,False
+validation,phase4e_rr_ridge,10,30,0.3333333333333333,0.5,1.2,21.11635,32.275819999999996,-1.2,-21.11635,rr_v1,False
+validation,rr_v1,10,30,0.3333333333333333,0.5,1.2,20.7851,34.455549999999995,-1.2,-20.7851,,True

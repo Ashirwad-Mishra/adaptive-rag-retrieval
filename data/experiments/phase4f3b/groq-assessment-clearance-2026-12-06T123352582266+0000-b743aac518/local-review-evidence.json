@@ -1,0 +1,377 @@
+{
+  "local_use_only": true,
+  "research_questions": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+      "query_sha256": "bfbcafe0a4c1559f6c404685680bffcd67ef5c271dac727406d92980986f1970",
+      "draft_answerability": "single_passage",
+      "question": "In the diffusion experiment with eight or sixteen experts, how did keeping only the four highest-ranked experts per task compare with using all experts?",
+      "sharing_permission": "unconfirmed_draft_question"
+    },
+    {
+      "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+      "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+      "query_sha256": "cd1309e52820bd8d29a591b5f7c63f8d32907a5bdbf10149a27951ca62b01557",
+      "draft_answerability": "unanswerable",
+      "question": "At the same total compute including teacher training, what performance gap did Distillation Scaling Laws report between its teacher-student recipe and GBRL on MiniGrid?",
+      "sharing_permission": "unconfirmed_draft_question"
+    }
+  ],
+  "exact_spans": [
+    {
+      "evidence_id": "ev_c608ffa5dfe35cfb833efa30",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:5859d8007af11fdb96aef279f4e301413c0446d5fef915c8e32d24a1c23ae9c5",
+        "start": 2576,
+        "end": 3365
+      },
+      "text_sha256": "7ac91fcfde840bab70ab5906b36fdf480f03fab410962c40fa06df4b73cd579c",
+      "exact_text_local_review_only": "tio G = dFFN/dexpert is termed as granularity. Reducing the\ndimensions of the experts decreases the FLOPs per expert,\nwhich in turn permits an increase in the topK (the number of\nexperts a token is routed to) proportional to the reduction in\nexpert size, all while maintaining the overall FLOPs count.\nWe draw inspiration from the concept of fine-grained MoE\nmodels in the LLM literature and adapt it for multi-tasking\nin diffusion models. In the following sections, we provide\nthe motivation for focussing on the FFN blocks of diffusion\nmodels, followed by a detailed outline of our multi-task\nupcycling approach.\n3. Preliminaries\nLatent Diffusion Models:\nLatent Diffusion Models\n(LDMs) (Rombach et al., 2022; Zhang et al., 2023) are\nbased on Diffusion Models (DMs) (Ho et al., 2020; Song"
+    },
+    {
+      "evidence_id": "ev_f2eae8dd0912b167f38cc125",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 24,
+        "chunk_id": "chunk-v1:ced1f8155ebcfcb9db466b481bc7ebe9b5a563e422c15de06722d5914b6e85db",
+        "start": 5465,
+        "end": 5826
+      },
+      "text_sha256": "b20e5c11b5405478ddaa07e7d4ebc48287911f71660b0b49e9435ef50dfa882d",
+      "exact_text_local_review_only": "Appendix D.2 and Section 5.2. Finally, for improving inference cost at a given model capability, the scaling behavior of\nMixture of Experts (MoE) (Shazeer et al., 2017; Jelassi et al., 2024) have been investigated in the context of scaling laws\n(Clark et al., 2022; Ludziejewski et al., 2024; Abnar et al., 2025) as one alternative to knowledge distillation.\n24"
+    },
+    {
+      "evidence_id": "ev_f769f694d81d11ca8b6509cb",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:1551bcab4d7920b1f3c394d16a8fc68b5cbcd2338fbbc249e9553f035b461402",
+        "start": 1952,
+        "end": 2708
+      },
+      "text_sha256": "9066cf0190d201b99c543278bf094179332feeb005bf36604afa71d10135b767",
+      "exact_text_local_review_only": "without any textual conditioning, necessitating the use of\ndifferent experts for these tasks.\nMTU with varying the number of experts and sizes\nWe perform two ablation studies (i) Determine the optimal\nnumber of experts N while constraining the total parameter\ncount of the MTU model as described in Section 5. (ii) Re-\nmove this constraint by varying N and expert size dexpert to\nevaluate how the number of experts and their capacity affect\nmulti-task performance. We denote the ratio of an expert’s\ndimension in MTU to the FFN dimension of the original\nmodel as G = dexpert/dffn.\nFor (i), we set G =\n1\nN such that the hidden dimension of\neach expert decreases as we increase the number of experts.\nTable 4 (Top) presents the performance of our method with"
+    },
+    {
+      "evidence_id": "ev_06310a37c0c8393f22b25e6a",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 11,
+        "chunk_id": "chunk-v1:bc3b232cf59552d18629c72a9a6de2825819ae94365c9a0f9ea0e31451266a3e",
+        "start": 0,
+        "end": 800
+      },
+      "text_sha256": "a52cfd81e2cf520bf4a5b9efb2f70dd6485d0c3e938439384aa323822888b8ac",
+      "exact_text_local_review_only": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities\nKomatsuzaki, A., Puigcerver, J., Lee-Thorp, J., Ruiz, C. R.,\nMustafa, B., Ainslie, J., Tay, Y., Dehghani, M., and\nHoulsby, N.\nSparse upcycling: Training mixture-of-\nexperts from dense checkpoints, 2023.\nKrajewski,\nJ.,\nLudziejewski,\nJ.,\nAdamczewski,\nK.,\nPi’oro, M., Krutul, M., Antoniak, S., Ciebiera, K.,\nKr’ol, K., Odrzyg’o’zd’z, T., Sankowski, P., Cy-\ngan, M., and Jaszczur, S.\nScaling laws for fine-\ngrained mixture of experts.\nArXiv, abs/2402.07871,\n2024.\nURL https://api.semanticscholar.\norg/CorpusID:267626982.\nLewis, M., Bhosale, S., Dettmers, T., Goyal, N., and Zettle-\nmoyer, L. Base layers: Simplifying training of large,\nsparse models. In Proceedings of the 38th International\nConference on Machine Learning. PMLR, 2021."
+    },
+    {
+      "evidence_id": "ev_a19d1db99917446f48dd2b7c",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 12,
+        "chunk_id": "chunk-v1:14338df42478606ef0050d5afb6d52013e586e9f8b67795e17c659442c125de5",
+        "start": 3258,
+        "end": 3858
+      },
+      "text_sha256": "af47321218e68fe6b491540306ea9131dbdd8064a99076fd3e90e29d195766b1",
+      "exact_text_local_review_only": "Zhou, Y.-Q., Lei, T., Liu, H.-C., Du, N., Huang, Y.,\nZhao, V., Dai, A. M., Chen, Z., Le, Q. V., and\nLaudon, J.\nMixture-of-experts with expert choice\nrouting. ArXiv, abs/2202.09368, 2022. URL https:\n//api.semanticscholar.org/CorpusID:\n247011948.\nZhu, Y., Liu, X., and Liu, Q. Slimflow: Training smaller one-\nstep diffusion models with rectified flow. In European\nConference on Computer Vision, pp. 342–359. Springer,\n2025.\nZhuo, L., Du, R., Han, X., Li, Y., Liu, D., Huang, R., Liu,\nW., et al. Lumina-next: Making lumina-t2x stronger and\nfaster with next-dit. arXiv preprint arXiv:2406.18583,\n2024.\n12"
+    },
+    {
+      "evidence_id": "ev_55f4ed66e8de41cfd2f50c6c",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:62400403e762d1c688e6292c0f1fcd66ae48b70c91f35da976f0d7a9178e25e2",
+        "start": 3223,
+        "end": 3977
+      },
+      "text_sha256": "dfa2dcac110e4d6e57b9287cf58e7194aeedff067257378101aa302f2b161bd0",
+      "exact_text_local_review_only": "FFNs were frozen, and only the layer norms preceding them\nwere fine-tuned. However, this model failed to converge,\nimplying that FFNs play a key role in learning I2I tasks.\nAn alternative is to increase experts to 8 or 16, but select\nonly the top 4 per task, keeping active parameters equal\nto the original FFN. Table 4 (Top) shows that this strategy\nunderperforms compared to using all experts directly.\nFor (ii), we lift the parameter constraint from (i) and vary\nG from 1\nN to 1 in Table 4 (Bottom). Increasing the number\nof experts enhances performance across most tasks, particu-\nlarly super-resolution (SR) and image inpainting (IP). For\ninstance, in the case of G = 1 (experts matching the pre-\ntrained FFN size), the MTU model with N = 2 or N = 4"
+    },
+    {
+      "evidence_id": "ev_b3a9548c0601f61d2e4dcc16",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 2,
+        "chunk_id": "chunk-v1:a7c7e979642a313f41df342f81f3a2091bb9bbfc5f621be31a15afec65c0b4c4",
+        "start": 1953,
+        "end": 2705
+      },
+      "text_sha256": "41b6539910d3773f1b5c50641c79e3b4cd79c52f4d2e67f5bf4450755d8ef85e",
+      "exact_text_local_review_only": "literature, we convert a single FFN layer in pre-trained mod-\nels into a number of smaller FFN experts. These experts are\nfine-tuned simultaneously on multiple tasks while keeping\nthe rest of the model frozen. A router mechanism dynam-\nically learns to combine the outputs of these individual\nexperts, guided by task-specific embeddings. We evaluate\nour method on latent diffusion models, such as SDv1.5 and\nSDXL, across various image-to-image tasks, including im-\nage editing, super-resolution, and inpainting. Our results\ndemonstrate that we can develop models that are iso-FLOP,\ni.e., having the same FLOPs as their pre-trained counter-\nparts, while achieving performance comparable to single-\ntask models. Our upcycled SDXL achieves a FID of 3.9 on"
+    },
+    {
+      "evidence_id": "ev_e41c08266a994244eadf7f2c",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 5,
+        "chunk_id": "chunk-v1:801905a8f8bc07818d3ec06b4adcfdfabd9f64bf003c29982ab30d06f048a56c",
+        "start": 0,
+        "end": 791
+      },
+      "text_sha256": "f80fa91d03ea6229195b95808df9814f4dcb4e4fcb0b860ba6d8454ff5add066",
+      "exact_text_local_review_only": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities\nE\nD\nAttention\nLayer Norms\nExperts\nTask ID\nTask speciﬁc \nInput Layers\nE\nD\nAttention\nTask embedding\nPrompt\nTask ID\nTask embedding\nE1\nE2\nLN 1\nLN 2\nLN 4\nRouter\nN (0, 1)\na)\nb)\nFigure 3. (a) Overview: We introduce Multi-task Upcycling (MTU), a method for transforming a pre-trained text-to-image model to\nsupport multiple tasks. (b) In MTU, we replace the FFN layer in the pre-trained model with a set of smaller experts, which are dynamically\ncombined using a router mechanism.\ntrained denoiser architecture with N experts {El\n1, · · · , El\nN},\neach with dimension dl\nexpert, where l is the layer index. To\nensure that the upcycled model maintains a parameter count\nsimilar to the pre-trained model, we constrain dl\nexpert =\ndl"
+    },
+    {
+      "evidence_id": "ev_4f1f3c7154e11c9670317ceb",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 4,
+        "chunk_id": "chunk-v1:379102f74c53b854852d6b092302e26abc11f0f0e3db4e4f607d5b48e10bc464",
+        "start": 3257,
+        "end": 4000
+      },
+      "text_sha256": "1f18591cf23ba2a4d55747066aa6089de62071b4cbca30d7b82f14ca9f617e94",
+      "exact_text_local_review_only": "6. As shown in Table 1, fine-tuning the FFN layers in diffu-\nsion models consistently yields better results compared to\ntuning other components. In other words, FFNs specialize\nin solving a downstream task, while the other parameters\nin the attention block learn more general features. In this\npaper, we build on these findings, and propose an approach\nfor Multi-Task Upcycling for Diffusion Models.\n5. Methodology: Multi-task Upcycling for\nDiffusion Models\nIn MTU, we segment the FFN component into experts such\nthat their weighted combination solves specific tasks without\nthe need of extra parameters. MTU comprises four key\nsteps: (i) split the pre-trained model’s FFNs into smaller\nFFN experts, (ii) design a router to dynamically combine"
+    },
+    {
+      "evidence_id": "ev_4f3a15c1b369d70262c14331",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:403c99db4e2f882737ae180d1d2e7f47624b15679a534d554b90bc7cae8b0573",
+        "start": 2591,
+        "end": 3337
+      },
+      "text_sha256": "286c563f8e744b3392eab8960fe64d0d60a06dbaa71743c2f0356231df5dfd02",
+      "exact_text_local_review_only": "each expert decreases as we increase the number of experts.\nTable 4 (Top) presents the performance of our method with\nvarying number of experts under this constraint. Our find-\nings show that for both SDv1.5 and SDXL, increasing the\nexperts to a higher number (smaller experts) significantly\ndegrades performance. For SDv1.5, the optimal number\nof experts is N = 4, while for SDXL, dividing the model\ninto experts is suboptimal, as tuning the task-specific layer\nnorms and FFN blocks alone provide sufficient multi-task\nsupport. Given that MTU for SDXL works best with a sin-\ngle expert, we conducted an additional experiment where\nFFNs were frozen, and only the layer norms preceding them\nwere fine-tuned. However, this model failed to converge,"
+    },
+    {
+      "evidence_id": "ev_a65ccd0c346a71057b3f9eec",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:4f9c00567efb2f61bd1bfed943ff1da336ec7cf36d0529be0046442514f44e85",
+        "start": 1928,
+        "end": 2693
+      },
+      "text_sha256": "9664c74ccb7f7cc5f339dbc3c8d1bdee8a10b19838bcc677e62300ebb78b8f11",
+      "exact_text_local_review_only": "experts are initialized using those of the pre-trained model.\nVarious routing mechanisms have been utilized in different\nworks (Lewis et al., 2021; Clark et al., 2022), with the Ex-\npert Choice router (Zhou et al., 2022) and standard topK\nrouting (Shazeer et al., 2017) being the most commonly\nused methods for computing the output of the MoE layer.\nMany studies have proposed that increasing the number of\nexperts a token is routed to, while simultaneously reducing\nthe dimensions of each expert such that dexpert < dFFN, can\nbe a more efficient approach. This model is referred to as a\nfine-grained MoE model (Krajewski et al., 2024) and the ra-\ntio G = dFFN/dexpert is termed as granularity. Reducing the\ndimensions of the experts decreases the FLOPs per expert,"
+    },
+    {
+      "evidence_id": "ev_a2acb7af8aba32a1a2c029cb",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 25,
+        "chunk_id": "chunk-v1:c6a7df2e9bc11c63f0183c680aad6b8bcdc61a9f23998b298e6bedd83cc7b95d",
+        "start": 0,
+        "end": 681
+      },
+      "text_sha256": "95782b2fef7251fce0029d46222d6be556f9414adaff14a8acd6801b4d5cf188",
+      "exact_text_local_review_only": "Distillation Scaling Laws\nB.3. The Knowledge Distillation Capacity Gap\nDespite extensive research on knowledge distillation, a persistent challenge is the curse of capacity gap, where a larger\nteacher does not necessarily produce a superior student compared to a smaller teacher. This occurs because a large gap\nin model capacity makes it harder for the student to effectively learn from the teacher’s outputs. As a result, there exists\nan optimal teacher size along the scaling trajectory that maximizes student performance. Our distillation scaling law in\nEquation 8 confirms this, revealing a u-shaped trend in the scaling law and validating the existence of an optimal teacher."
+    },
+    {
+      "evidence_id": "ev_626c5bd98d92c624df5582f4",
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:50f2ed54a92fe7ae4b5014e7929d6ae7c9fee10c972ddddc9e809d9c07fd14de",
+        "start": 3867,
+        "end": 4635
+      },
+      "text_sha256": "32a2eb1dbd0229f72cdb228ce0de1e13d5db719ec9f2cfc33bf089b1a71c882c",
+      "exact_text_local_review_only": "instance, in the case of G = 1 (experts matching the pre-\ntrained FFN size), the MTU model with N = 2 or N = 4\noutperforms the N = 1 baseline (Table 2). When G < 1,\nthe configuration with N = 4 consistently outperforms\nN = 2 for the same value of G.\nFor a fixed number of experts, the configuration with G =\n1 (expert size equal to the pre-trained FFN) consistently\noutperforms both G < 1 (smaller experts) and G > 1\n(larger experts), with G < 1 yielding the weakest results.\nInterestingly, Table 4 (top) shows the opposite trend for\nSDv1.5, where smaller experts lead to better performance.\nThis suggests that multi-task performance is influenced by\nboth expert capacity (width) and model depth. In shallower\nmodels like SDv1.5, reducing expert width is advantageous,"
+    },
+    {
+      "evidence_id": "ev_ca5606f68a589da6bad9dd34",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 60,
+        "chunk_id": "chunk-v1:476c2976faa965b8f37c7c8f3f4babdb7563c15a81bd85d74176b8b0876c59fe",
+        "start": 722,
+        "end": 1519
+      },
+      "text_sha256": "58e9a4981ee613262cd07d64b3c5a0deedfe1de769299e71a00750d2cd6f8fac",
+      "exact_text_local_review_only": "T , z(i)\nS ), and direct\nlearning from data, (1−λ)LNTP(x(i), z(i)\nS ), weighted by the mixing coefficient λ (Equation 7). Our distillation scaling law\nanalysis is performed in the pure distillation setting (λ = 1). Here we show this simple choice provides robust performance\nacross a wide range of configurations.\n2.1\n2.3\n2.5\n2.7\nTeacher NT =546M\nTeacher NT =975M\n2.1\n2.3\n2.5\n2.7\nTeacher NT =1.82B\nTeacher NT =2.72B\n0.0\n0.7 0.9 0.97 0.99 1.0\n2.1\n2.3\n2.5\n2.7\nTeacher NT =4.82B\n0.0\n0.7 0.9 0.97 0.99 1.0\nTeacher NT =7.75B\nLoss Mixing Coefﬁcient λ\nStudent Cross-Entropy LS\nStudent Parameters NS\n198M\n266M\n546M\n975M\n1.82B\n2.72B\n(a) Mixing Coefficient λ Sensitivity.\n600M 1B\n2B 3B\n7B\n0.00\n0.25\n0.50\n0.75\n1.00\nOptimal Mixing Coef. λ∗\nTeacher Parameters NT\nStudent Parameters NS\n198M\n266M\n546M\n975M\n1.82B"
+    },
+    {
+      "evidence_id": "ev_f8eba0b3f778b158e3bf71f7",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 42,
+        "chunk_id": "chunk-v1:90cde2dd565e1f0827e81557289acd0586eb4e2f50ad6a9d7b2f57c8d26a5819",
+        "start": 0,
+        "end": 797
+      },
+      "text_sha256": "b14a33907c487740ec1f77406d789fa3d5d19b81defa32501152853e5e91a05b",
+      "exact_text_local_review_only": "Distillation Scaling Laws\nbecomes higher than the optimal number of teacher tokens, there is significant penalty to increasing the teacher size. At\nthis point, the teacher solution starts to become the overtrained solution seen in teacher inference, the optimal teacher\ntokens continue to increase polynomially, but this is not followed with an increase in the teacher size. For sufficiently high\ncompute, corresponding to a large number of student distillation tokens, the compute penalty for teacher size is so large\nthat optimal teacher size decreases with compute.\n1020\n1022\n1024\n1026\n300M\n500M\n1B\n3B\n5B\n10B\n30B\n50B\nL∗\nS\n1.70\n1.75\n1.80\n1.85\n1.90\n1.95\n2.00\n2.05\n2.10\n2.15\n2.20\n2.25\n2.30\n2.35\n2.40\n2.45\n2.50\n2.55\n2.602.652.70\n2.75\n2.80\n2.85\n1020\n1022\n1024\n1026\nL∗\nT\n1.60\n1.65\n1.70\n1.75\n1.80\n1.85"
+    },
+    {
+      "evidence_id": "ev_b977812f69744c5cad6e9121",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 35,
+        "chunk_id": "chunk-v1:37e027f444ddbae92f4e1783d57a32f5bb1c2ef4b4e7d79ae4c6f7637d0c9ab3",
+        "start": 3189,
+        "end": 3784
+      },
+      "text_sha256": "acefdea33217866eeab1112fdd6c52f455ddcc1d6e3d4f8e2baf8de7fbd37e2b",
+      "exact_text_local_review_only": "Distillation and supervised learning produce the same student at large compute.\nThe first thing to note in Figure 17\nis that at low compute, in the best case and teacher inference scenarios, distillation outperforms supervised learning,\nconsistent with our expectations from distillation and the existing literature (see Appendix B.1). However, once enough the\ncompute is large enough6, distillation and supervised learning produce models with the same cross-entropy, i.e. in general,\n6The level of compute at which this happens is larger for larger models, see Figure 17 for specific values.\n35"
+    },
+    {
+      "evidence_id": "ev_3a36505095c441a4091a0656",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 29,
+        "chunk_id": "chunk-v1:e9f199ac218c1edbc7a83280b3577115a0c0ba9d283b50558fc2d12ede833bfe",
+        "start": 3263,
+        "end": 3475
+      },
+      "text_sha256": "d21ab070c42afc2c37f6d79c6baa7e68e31abc93d78d5339ba9704c94cf487ea",
+      "exact_text_local_review_only": "is too small, and learns to match the teacher model when the student is large enough. In the intermediate regime, where\ndistillation is often used, we see an optimal teacher size and a capacity gap phenomenon.\n29"
+    },
+    {
+      "evidence_id": "ev_38fb42703e5c9820d325266c",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 1,
+        "chunk_id": "chunk-v1:0f340dd0b8ce9ef9d0608ebec20c7c37a24b99914b06b2602482c8264313717e",
+        "start": 0,
+        "end": 799
+      },
+      "text_sha256": "2f47d5b494b8ca0ca4b4b64548b0b2aa6a65b4035cd0895d015ac91c5953789b",
+      "exact_text_local_review_only": "Distillation Scaling Laws\nDan Busbridge 1 Amitis Shidani 2 Floris Weers 1 Jason Ramapuram 1 Etai Littwin 1 Russ Webb 1\nAbstract\nWe propose a distillation scaling law that esti-\nmates distilled model performance based on a\ncompute budget and its allocation between the\nstudent and teacher. Our findings mitigate the\nrisks associated with large-scale distillation by\nenabling compute-optimal allocation for both the\nteacher and student to maximize student perfor-\nmance. We provide compute-optimal distillation\nrecipes for two key scenarios: when a teacher\nalready exists, and when a teacher needs train-\ning. In settings involving many students or an\nexisting teacher, distillation outperforms super-\nvised learning up to a compute level that scales\npredictably with student size. Conversely, if only"
+    },
+    {
+      "evidence_id": "ev_efe656c4e5ee907340c3e867",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 9,
+        "chunk_id": "chunk-v1:8a3bd45df83f692c018f0bea1ec3dd216f99e8f8d2fa0a47d37d827095791475",
+        "start": 667,
+        "end": 1449
+      },
+      "text_sha256": "42147bb3594461430a627c0047728e10e9430961e12a0a5530d1f5dbd12a50e1",
+      "exact_text_local_review_only": "compute terms in Equation 9 as shown in Appendix D.4,\nFigure 29. We summarize the trend in Table 3.\n6. Conclusion\nWe propose a distillation scaling law that estimates distilled\nmodel performance based on a compute budget and its al-\nlocation between the student and teacher. We then used\nour law to study practical distillation scenarios, and showed\nthat distillation is only more efficient than supervised learn-\ning if (i) the total compute or tokens used for distillation is\nnot larger than a student size-dependent threshold, and (ii)\na teacher already exists, or the teacher to be trained has ap-\nplications beyond its use in a single distillation. Moreover,\nwe used this law to determine optimal distillation scenarios\nthat can outperform supervised learning, enabling practi-"
+    },
+    {
+      "evidence_id": "ev_1d9d4c6178d2de221f01aafc",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 61,
+        "chunk_id": "chunk-v1:23c28ba7b70358bdac7a93df2966626bcb878c0d9c5ef3dc363b66ee242f8ffe",
+        "start": 0,
+        "end": 730
+      },
+      "text_sha256": "c0398df28b37348aee8e2af80c9d4f78f1cab3404a36cc6a272f2db4b6fd8b0f",
+      "exact_text_local_review_only": "Distillation Scaling Laws\nWe examine various λ values across different teacher-student configurations in Figure 51a and find that while the optimal\nmixing coefficients λ∗vary based on the specific teacher-student combinations (Figure 51b), the student cross-entropy\nLS remains mostly flat for choices of λ > 0.5, with lower values of λ only preferred in the cases where the teacher is\nparticularly weak and where the supervised signal is more informative. From Figure 51a it is also possible to get a sense\nof when distillation λ > 0 generally outperforms supervised learning λ = 0 under the same token budget.\nTo guide practitioners, Figure 51b shows empirically derived optimal mixing coefficients, λ∗, though the simplicity and"
+    },
+    {
+      "evidence_id": "ev_6cb69e77724d81604571e728",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 43,
+        "chunk_id": "chunk-v1:51d543fcffe82119654673972476f2b4abd3f30e0b1e6e9ff4ed1970981ec168",
+        "start": 0,
+        "end": 782
+      },
+      "text_sha256": "1c2ab7a0b4a0453b643cbe141da732b752f8a758a950cd762424a7103ecb00d5",
+      "exact_text_local_review_only": "Distillation Scaling Laws\noptimal student distillation tokens moves the optimal solution towards an overtrained teacher scenario, and more compute\nbeing allocated to student training and logit production.\n0\n25\n50\n75\n100\nStudent NS =300M\nStudent NS =500M\nStudent NS =1B\nStudent NS =3B\n1020\n1022\n1024\n1026\n0\n25\n50\n75\n100\nStudent NS =5B\n1020\n1022\n1024\n1026\nStudent NS =10B\n1020\n1022\n1024\n1026\nStudent NS =30B\n1020\n1022\n1024\n1026\nStudent NS =50B\nTotal Compute (FLOPs)\nOptimal Compute Fraction (%)\nCompute Component\nStudent Training\nTeacher Logits\nTeacher Training\nFigure 29. Compute optimal allocations for distillation (teacher pretraining). For eight student sizes, the compute optimal allocations\ncorresponding to the terms in Equation 29 for the compute optimal values in Figure 28."
+    },
+    {
+      "evidence_id": "ev_2b30eba154f3b874401bd244",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 46,
+        "chunk_id": "chunk-v1:255cb0630fb761657531735a14b44d92737d280ca24dbffe465d706fdf0a503d",
+        "start": 2588,
+        "end": 3308
+      },
+      "text_sha256": "1a958bd788020c7c9d12d4a45e08690c2a570d354eca3638bdd727d4e0246e53",
+      "exact_text_local_review_only": "distillation are potentially greater for larger students when considering compute or data.\nE. Additional Results\nIn this section, we provide an extensive list of studies, including downstream evaluations of distillation. We cover the\nmodels used as teachers, examine the Kullback-Leibler Divergence (KLD) between teacher and student in fixed token-to-\nsize ratios, and present supplementary materials to Section 4.1. Additionally, we investigate the limiting behavior of our\nscaling law, weak-to-strong generalization, and conduct a model calibration study to assess fidelity. These analyses offer a\ncomprehensive view of the factors influencing distillation performance and the behavior of our proposed scaling laws.\n46"
+    },
+    {
+      "evidence_id": "ev_a7780519d1ce72992a225af8",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 48,
+        "chunk_id": "chunk-v1:bbb4c17d69720707d5adef287db8f7fc4becddb610964b04479577dbd1cb2aa8",
+        "start": 0,
+        "end": 800
+      },
+      "text_sha256": "f215e6bd281cd3bd77129051a16e095b968933260bb1c3ba7107a5af3452e0cc",
+      "exact_text_local_review_only": "Distillation Scaling Laws\nE.2. Teachers used in distillation\nIn Figure 36 we show the cross-entropies of the models used as teachers in Section 4.2, and for fitting the supervised scaling\nlaw: i) eleven of fixed-M ratio models following the Chinchilla rule of thumb D/N = M ∗≈20 (Hoffmann et al., 2022),\nii) six models on D = 512B tokens (Figure 36a), and iii) four IsoFLOP profiles (Figure 36b). Together this produces 74\nruns corresponding to tuples of (N, D, L).\n100M 300M\n1B\n3B\n7B 14B\nParameters N\n2.0\n2.2\n2.4\n2.6\n2.8\nCross Entropy L\nD = 20N\nD = 512B\n(a) Fixed-M and 512B Teachers.\n100M 300M\n1B\n3B\n7B\nParameters N\n2.2\n2.3\n2.4\n2.5\n2.6\nCross-Entropy L\nFLOPs\n3×1019\n1020\n3×1020\n1021\n(b) Supervised IsoFLOPs.\n600M\n1B\n2B\n3B\nOptimal\nParameters N∗\n3×1019\n1020 3×1020\n1021\nCompute (FLOPs)\n2.2\n2.4\nOptimal"
+    },
+    {
+      "evidence_id": "ev_2df99fb1b06b6ef0e9c2d9c3",
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 4,
+        "chunk_id": "chunk-v1:249cff80db17ac7e326bad85816b73863e45b49c32b9b50ba91046727f1e2958",
+        "start": 2562,
+        "end": 3316
+      },
+      "text_sha256": "63307f8f64bf3fe84a99e142cef0a0623c9444b52772630529df2a83166222a6",
+      "exact_text_local_review_only": "data. Full hyperparameters and details can be found in Ap-\npendix I. As our goal is to understand the role of the teacher\nin the distillation process we distill in the pure distillation\ncase (λ = 1, Equation 7) to avoid confounding coming\nfrom the data, as was done in Stanton et al. (2021). We ver-\nify the choice λ = 1 produces results statistically similar to\nthe optimal λ∗(see Appendix G.1). Similarly, all experi-\nments use distillation temperature (τ = 1), as we found this\nproduces the best performing students (see Appendix G.2).\n4.2. Distillation Scaling Law Experiments\nHere we discuss the experiments that produce the data for\nfitting our distillation scaling law.\nThe distillation scal-\ning law will estimate student cross-entropy LS3, which"
+    }
+  ],
+  "attributions": {
+    "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835": {
+      "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+      "creators": [
+        "Ruchika Chavhan",
+        "Abhinav Mehrotra",
+        "Malcolm Chadwick",
+        "Alberto Gil Couto Pimentel Ramos",
+        "Luca Morreale",
+        "Mehdi Noroozi",
+        "Sourav Bhattacharya"
+      ],
+      "year": 2025,
+      "citation_venue": "Proceedings of Machine Learning Research, volume 267",
+      "publication_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+      "source_pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "modification_note": "Text excerpted from the published PDF with extraction and line wrapping."
+    },
+    "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255": {
+      "title": "Distillation Scaling Laws",
+      "creators": [
+        "Dan Busbridge",
+        "Amitis Shidani",
+        "Floris Weers",
+        "Jason Ramapuram",
+        "Etai Littwin",
+        "Russell Webb"
+      ],
+      "year": 2025,
+      "citation_venue": "Proceedings of Machine Learning Research, volume 267",
+      "publication_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/ml25-busbridge25a-distillation-scaling-laws.pdf",
+      "source_pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "modification_note": "Text excerpted from the published PDF with extraction and line wrapping."
+    }
+  },
+  "notes": "All spans were bound to sealed extraction coordinates and verified original PDFs. Captions flagged in the shortlist describe the papers’ own methods or results. The separate example with unresolved third-party rights was excluded while screening. Absence of a credit line does not establish ownership."
+}

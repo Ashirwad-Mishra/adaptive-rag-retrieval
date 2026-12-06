@@ -1,0 +1,396 @@
+{
+  "schema": "phase4bc-synthetic-traces-v1",
+  "provenance": "Synthetic fixture documents, mock retrieval calls and mock provider responses. Wall times describe this fixture execution only.",
+  "examples": {
+    "mocked_bm25_then_cached_hybrid": {
+      "response": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "The device uses a ceramic casing.",
+            "evidence_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2"
+            ]
+          },
+          {
+            "text": "The casing is 4 fictional units thick.",
+            "evidence_ids": [
+              "ev_9603b09c9e9afdb918d11b14"
+            ]
+          }
+        ],
+        "unresolved": [],
+        "method": "structured-llm",
+        "method_version": "grounded-generation-prompt-v1",
+        "reason": null,
+        "provider_call": {
+          "provider": "Mock",
+          "model": "synthetic-provider",
+          "attempted": true,
+          "estimated_input_tokens": 423,
+          "estimated_output_tokens": 63,
+          "measured_input_tokens": null,
+          "measured_output_tokens": null
+        },
+        "schema": "grounded-response-v1",
+        "answer_text": "The device uses a ceramic casing. [ev_e7f541dbfcb43b2daf7150e2]\nThe casing is 4 fictional units thick. [ev_9603b09c9e9afdb918d11b14]",
+        "supporting_evidence_ids": [
+          "ev_e7f541dbfcb43b2daf7150e2",
+          "ev_9603b09c9e9afdb918d11b14"
+        ]
+      },
+      "trace": {
+        "config": {
+          "initial_k": 5,
+          "max_escalation_rounds": 2,
+          "max_backend_calls": 6,
+          "max_assessments": 3,
+          "max_elapsed_ms": null,
+          "context": {
+            "max_items": 12,
+            "max_characters": 16000
+          },
+          "allow_partial": false,
+          "schema": "adaptive-rag-config-v1"
+        },
+        "policy": "EvidenceGuidedEscalation",
+        "policy_options": {
+          "max_depth": 40
+        },
+        "initial_strategy": "bm25",
+        "initial_plan": {
+          "strategy": "bm25",
+          "cutoff": 5,
+          "dense_k": null,
+          "bm25_k": 5
+        },
+        "initial_dense_calls": 0,
+        "initial_bm25_calls": 1,
+        "retrieval": {
+          "dense_calls": 1,
+          "bm25_calls": 1,
+          "cache_reuses": 1,
+          "escalation_dense_calls": 1,
+          "escalation_bm25_calls": 0,
+          "operations": [
+            {
+              "phase": "initial",
+              "component": "bm25",
+              "cutoff": 5,
+              "cache_reused": false,
+              "elapsed_ns": 25500,
+              "succeeded": true
+            },
+            {
+              "phase": "escalation",
+              "component": "dense",
+              "cutoff": 10,
+              "cache_reused": false,
+              "elapsed_ns": 20900,
+              "succeeded": true
+            },
+            {
+              "phase": "escalation",
+              "component": "bm25",
+              "cutoff": 5,
+              "cache_reused": true,
+              "elapsed_ns": 500,
+              "succeeded": true
+            },
+            {
+              "phase": "escalation",
+              "component": "fusion",
+              "cutoff": 10,
+              "cache_reused": false,
+              "elapsed_ns": 18500,
+              "succeeded": true
+            }
+          ]
+        },
+        "cache_hits": 1,
+        "cache_misses": 2,
+        "escalations": [
+          {
+            "plan": {
+              "strategy": "hybrid",
+              "cutoff": 10,
+              "dense_k": 10,
+              "bm25_k": 5
+            },
+            "reason": "partially_sufficient:complementary_backend",
+            "outcome": "executed"
+          }
+        ],
+        "contexts": [
+          {
+            "retrieved_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2"
+            ],
+            "supplied_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2"
+            ],
+            "supplied_sources": [
+              {
+                "document_id": "source.pdf",
+                "filename": "source.pdf",
+                "page": 1,
+                "chunk_id": "alpha",
+                "start": 0,
+                "end": 33
+              }
+            ],
+            "exclusions": [],
+            "overlapping_pairs": [],
+            "truncated": false,
+            "serialized_characters": 259,
+            "estimated_context_tokens": 65
+          },
+          {
+            "retrieved_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2",
+              "ev_9603b09c9e9afdb918d11b14",
+              "ev_e7f541dbfcb43b2daf7150e2"
+            ],
+            "supplied_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2",
+              "ev_9603b09c9e9afdb918d11b14"
+            ],
+            "supplied_sources": [
+              {
+                "document_id": "source.pdf",
+                "filename": "source.pdf",
+                "page": 1,
+                "chunk_id": "alpha",
+                "start": 0,
+                "end": 33
+              },
+              {
+                "document_id": "other.pdf",
+                "filename": "other.pdf",
+                "page": 1,
+                "chunk_id": "beta",
+                "start": 0,
+                "end": 43
+              }
+            ],
+            "exclusions": [
+              {
+                "evidence_id": "ev_e7f541dbfcb43b2daf7150e2",
+                "retrieval_round": 1,
+                "rank": 2,
+                "reason": "duplicate",
+                "duplicate_of": "ev_e7f541dbfcb43b2daf7150e2"
+              }
+            ],
+            "overlapping_pairs": [],
+            "truncated": false,
+            "serialized_characters": 541,
+            "estimated_context_tokens": 136
+          }
+        ],
+        "assessments": [
+          {
+            "state": "partially_sufficient",
+            "rationale": "Synthetic decision.",
+            "method": "structured-llm",
+            "method_version": "evidence-assessment-prompt-v1",
+            "supporting_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2"
+            ],
+            "missing_information": [],
+            "unresolved_requirements": [
+              "Casing thickness"
+            ],
+            "contradictory_ids": [],
+            "confidence": null,
+            "provider_call": {
+              "provider": "Mock",
+              "model": "synthetic-provider",
+              "attempted": true,
+              "estimated_input_tokens": 370,
+              "estimated_output_tokens": 61,
+              "measured_input_tokens": null,
+              "measured_output_tokens": null
+            },
+            "error_code": null,
+            "schema": "evidence-assessment-v1"
+          },
+          {
+            "state": "sufficient",
+            "rationale": "Synthetic decision.",
+            "method": "structured-llm",
+            "method_version": "evidence-assessment-prompt-v1",
+            "supporting_ids": [
+              "ev_e7f541dbfcb43b2daf7150e2",
+              "ev_9603b09c9e9afdb918d11b14"
+            ],
+            "missing_information": [],
+            "unresolved_requirements": [],
+            "contradictory_ids": [],
+            "confidence": null,
+            "provider_call": {
+              "provider": "Mock",
+              "model": "synthetic-provider",
+              "attempted": true,
+              "estimated_input_tokens": 440,
+              "estimated_output_tokens": 61,
+              "measured_input_tokens": null,
+              "measured_output_tokens": null
+            },
+            "error_code": null,
+            "schema": "evidence-assessment-v1"
+          }
+        ],
+        "assessment_calls": 2,
+        "assessment_provider_calls": 2,
+        "generation_calls": 1,
+        "generation_provider_calls": 1,
+        "generation_context_ids": [
+          "ev_e7f541dbfcb43b2daf7150e2",
+          "ev_9603b09c9e9afdb918d11b14"
+        ],
+        "generation_provider": {
+          "provider": "Mock",
+          "model": "synthetic-provider",
+          "attempted": true,
+          "estimated_input_tokens": 423,
+          "estimated_output_tokens": 63,
+          "measured_input_tokens": null,
+          "measured_output_tokens": null
+        },
+        "generation_method": "structured-llm",
+        "generation_version": "grounded-generation-prompt-v1",
+        "timing": {
+          "preprocessing_ns": 17400,
+          "feature_extraction_ns": 48300,
+          "router_inference_ns": 4400,
+          "retrieval_ns": 93000,
+          "context_ns": 212100,
+          "assessment_ns": 256000,
+          "escalation_ns": 17300,
+          "generation_ns": 180900,
+          "total_ns": 924700
+        },
+        "response_status": "answered",
+        "termination_reason": "sufficient_evidence",
+        "retrieval_stop_reason": "sufficient_evidence",
+        "errors": [],
+        "budget_exhausted": null,
+        "schema": "adaptive-rag-trace-v1"
+      }
+    },
+    "mocked_empty_context": {
+      "response": {
+        "status": "abstained",
+        "claims": [],
+        "unresolved": [],
+        "method": "pipeline",
+        "method_version": "v1",
+        "reason": "empty_evidence",
+        "provider_call": null,
+        "schema": "grounded-response-v1",
+        "answer_text": null,
+        "supporting_evidence_ids": []
+      },
+      "trace": {
+        "config": {
+          "initial_k": 5,
+          "max_escalation_rounds": 2,
+          "max_backend_calls": 6,
+          "max_assessments": 3,
+          "max_elapsed_ms": null,
+          "context": {
+            "max_items": 12,
+            "max_characters": 16000
+          },
+          "allow_partial": false,
+          "schema": "adaptive-rag-config-v1"
+        },
+        "policy": "NoEscalation",
+        "policy_options": {},
+        "initial_strategy": "bm25",
+        "initial_plan": {
+          "strategy": "bm25",
+          "cutoff": 5,
+          "dense_k": null,
+          "bm25_k": 5
+        },
+        "initial_dense_calls": 0,
+        "initial_bm25_calls": 1,
+        "retrieval": {
+          "dense_calls": 0,
+          "bm25_calls": 1,
+          "cache_reuses": 0,
+          "escalation_dense_calls": 0,
+          "escalation_bm25_calls": 0,
+          "operations": [
+            {
+              "phase": "initial",
+              "component": "bm25",
+              "cutoff": 5,
+              "cache_reused": false,
+              "elapsed_ns": 19800,
+              "succeeded": true
+            }
+          ]
+        },
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "escalations": [],
+        "contexts": [
+          {
+            "retrieved_ids": [],
+            "supplied_ids": [],
+            "supplied_sources": [],
+            "exclusions": [],
+            "overlapping_pairs": [],
+            "truncated": false,
+            "serialized_characters": 2,
+            "estimated_context_tokens": 1
+          }
+        ],
+        "assessments": [
+          {
+            "state": "insufficient",
+            "rationale": "No evidence was supplied.",
+            "method": "structured-llm",
+            "method_version": "evidence-assessment-prompt-v1",
+            "supporting_ids": [],
+            "missing_information": [],
+            "unresolved_requirements": [],
+            "contradictory_ids": [],
+            "confidence": null,
+            "provider_call": null,
+            "error_code": null,
+            "schema": "evidence-assessment-v1"
+          }
+        ],
+        "assessment_calls": 1,
+        "assessment_provider_calls": 0,
+        "generation_calls": 0,
+        "generation_provider_calls": 0,
+        "generation_context_ids": [],
+        "generation_provider": null,
+        "generation_method": "pipeline",
+        "generation_version": "v1",
+        "timing": {
+          "preprocessing_ns": 13200,
+          "feature_extraction_ns": 37400,
+          "router_inference_ns": 3500,
+          "retrieval_ns": 29300,
+          "context_ns": 6600,
+          "assessment_ns": 17400,
+          "escalation_ns": 1800,
+          "generation_ns": 0,
+          "total_ns": 158800
+        },
+        "response_status": "abstained",
+        "termination_reason": "empty_evidence",
+        "retrieval_stop_reason": "policy_stopped",
+        "errors": [],
+        "budget_exhausted": null,
+        "schema": "adaptive-rag-trace-v1"
+      }
+    }
+  }
+}

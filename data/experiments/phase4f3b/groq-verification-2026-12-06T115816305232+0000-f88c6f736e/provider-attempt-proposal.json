@@ -1,0 +1,41 @@
+{
+  "state": "proposed_requires_explicit_approval",
+  "financial_cap_inr": 0,
+  "hard_cap": 40,
+  "verification_first_attempts_max": 6,
+  "micro_pilot_first_attempts_max": 30,
+  "contingency_attempts_max": 4,
+  "original_preflight_actual_attempts": 0,
+  "this_verification_actual_attempts": 0,
+  "actual_expenditure_inr": 0,
+  "population": {
+    "train": 2,
+    "validation": 0,
+    "held_out": 0
+  },
+  "systems": [
+    "fixed_dense",
+    "fixed_bm25",
+    "fixed_hybrid",
+    "original_retrieval_aware",
+    "query_only",
+    "query_only_assessed",
+    "query_only_escalation",
+    "query_only_strict_abstention"
+  ],
+  "matched_jobs": 16,
+  "micro_pilot_worst_case": {
+    "assessment": 14,
+    "generation": 16
+  },
+  "accounting": "Count each attempt reservation, including verification, failures and eligible retries, against one total. Separate first-call stage ceilings from retry allowance. Contingency is only for explicitly certified not-sent retries. Never retry ambiguous dispatch. Stop on payment errors, quota exhaustion, or evidence of drift.",
+  "quota_gate": "Confirm project and organization Free tier, model permission and live remaining allowances. After synthetic checks, reserve 30 first micro-pilot attempts and verify request/token windows using audited prompts, completion ceilings and concurrent organization traffic. Pace sequentially; do not assume any cache credit. Respect Retry-After on quota pause.",
+  "quota_example_not_measured": {
+    "input_tokens_per_attempt": 5000,
+    "input_at_40": 200000,
+    "completion_cap_at_40": 25344,
+    "conservative_total": 225344,
+    "consequence": "This example exceeds a single published daily token window. Use actual measured or conservatively bounded prompts and verified reset windows before starting. Neither current headroom nor a single-day run is established."
+  },
+  "implementation": "Existing generic checkpoint reserves before dispatch; the live Groq adapter and enforcement of separate 6/30/4 buckets remain to be implemented and checked before dispatch."
+}

@@ -1,0 +1,41 @@
+{
+  "observations": [
+    {
+      "stage": "assessment",
+      "request_fingerprint": "a5ef170d893c71c54a1235b371f627959fa3984ae40310c8826c1fb82ed5ebab",
+      "http_status": 200,
+      "dispatch": "http_response_received",
+      "wall_ns": 816568100,
+      "rate_limit_and_request_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "7122",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "6.585s",
+        "x-request-id": "req_01m95njsxqe0ws494ccvsvjb8p"
+      },
+      "returned_model": "openai/gpt-oss-120b",
+      "system_fingerprint": "fp_93703442d9",
+      "provider_response_id": "chatcmpl-c6567ffd-0e8d-436f-b0f1-c2b243a5afa7",
+      "response_created_epoch": 1796560480,
+      "provider_request_id": "req_01m95njsxqe0ws494ccvsvjb8p",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.371957472,
+        "prompt_tokens": 494,
+        "prompt_time": 0.020525641,
+        "completion_tokens": 147,
+        "completion_time": 0.309933743,
+        "total_tokens": 641,
+        "total_time": 0.330459384,
+        "completion_tokens_details": {
+          "reasoning_tokens": 33
+        }
+      },
+      "reasoning_tokens": 33,
+      "fingerprint_warning": "backend_fingerprint_changed",
+      "synthetic_response_text": "{\n  \"state\": \"sufficient\",\n  \"rationale\": \"The single piece of evidence explicitly states that the test lantern is blue, directly answering the query about its color. No other requirements are missing, unresolved, or contradictory.\",\n  \"supporting_ids\": [\n    \"synthetic-evidence-1\"\n  ],\n  \"missing_information\": [],\n  \"unresolved_requirements\": [],\n  \"contradictory_ids\": [],\n  \"confidence\": null\n}"
+    }
+  ]
+}

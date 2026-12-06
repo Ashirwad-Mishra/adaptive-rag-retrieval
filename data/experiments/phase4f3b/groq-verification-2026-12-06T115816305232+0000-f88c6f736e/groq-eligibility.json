@@ -1,0 +1,61 @@
+{
+  "verified_on_local_date": "2026-12-06",
+  "credential_presence": {
+    "dotenv": true,
+    "process": false,
+    "rotation": false
+  },
+  "configured_model": "openai/gpt-oss-120b",
+  "selected_model": "openai/gpt-oss-120b",
+  "activation": "blocked_pending_account_confirmation_and_explicit_approval",
+  "billing_tier": null,
+  "organization_and_project_model_permission": null,
+  "account_specific_remaining_quota": null,
+  "console_observation": "Groq Cloud organization limits page required sign-in. No credentials were submitted.",
+  "published_free_plan_caps_per_model": {
+    "requests_per_minute": 30,
+    "requests_per_day": 1000,
+    "tokens_per_minute": 8000,
+    "tokens_per_day": 200000
+  },
+  "model_comparison": {
+    "openai/gpt-oss-120b": {
+      "class": "production",
+      "context_tokens": 131072,
+      "max_completion_tokens": 65536,
+      "strict_json": true,
+      "published_tokens_per_second": 500,
+      "selection": "Larger production reasoning model at identical published free quotas; matches configured model. No comparative task-quality result."
+    },
+    "openai/gpt-oss-20b": {
+      "class": "production",
+      "context_tokens": 131072,
+      "max_completion_tokens": 65536,
+      "strict_json": true,
+      "published_tokens_per_second": 1000,
+      "selection": "Faster smaller alternative on same public ceilings; no automatic fallback."
+    },
+    "qwen/qwen3.8-27b": {
+      "class": "preview",
+      "context_tokens": 131072,
+      "max_completion_tokens": 16384,
+      "strict_json": true,
+      "selection": "Preview lifecycle makes it ineligible for this comparison."
+    },
+    "llama-3.3-70b-versatile": {
+      "class": "legacy_default",
+      "selection": "Shut down for Free and Developer use in August 2026."
+    }
+  },
+  "docs": {
+    "billing": "https://console.groq.com/docs/billing-faqs",
+    "limits": "https://console.groq.com/docs/rate-limits",
+    "models": "https://console.groq.com/docs/models",
+    "selected_model": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+    "permissions": "https://console.groq.com/docs/model-permissions",
+    "deprecations": "https://console.groq.com/docs/deprecations",
+    "organization_limits": "https://console.groq.com/settings/limits",
+    "project_limits": "https://console.groq.com/settings/project/limits",
+    "account_billing": "https://console.groq.com/settings/billing"
+  }
+}

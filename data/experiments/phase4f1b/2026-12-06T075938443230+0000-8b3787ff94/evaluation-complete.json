@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "validation_queries": 45,
+  "informative_validation_queries": 32,
+  "heldout_queries": 0,
+  "validation_cycles": 1,
+  "live_timed": 300
+}

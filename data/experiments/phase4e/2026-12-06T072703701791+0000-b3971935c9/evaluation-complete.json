@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "saved_ranking_validation_queries": 45,
+  "informative_validation": 32,
+  "validation_cycles": 1,
+  "tuning_on_validation": false,
+  "heldout_queries_executed": 0,
+  "live_matched_measurements": 420,
+  "live_ranking_mismatches": 0,
+  "live_method_count": 7
+}

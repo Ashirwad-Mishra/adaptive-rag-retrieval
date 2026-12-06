@@ -1,0 +1,188 @@
+{
+  "state": "frozen_proposal_inactive",
+  "provider": "Groq",
+  "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+  "credential_source": "one existing key in the local .env",
+  "model": "openai/gpt-oss-120b",
+  "returned_model": null,
+  "returned_system_fingerprint": null,
+  "temperature": 0.0,
+  "seed": 13,
+  "seed_note": "Best effort only. Verify live parameter acceptance and record system_fingerprint when supplied.",
+  "n": 1,
+  "service_tier": "on_demand",
+  "reasoning_effort": "low",
+  "include_reasoning": false,
+  "unsupported_omitted": [
+    "reasoning_format",
+    "store"
+  ],
+  "stream": false,
+  "sdk_automatic_retries": 0,
+  "tools": [],
+  "features_disabled": [
+    "web_search",
+    "external_grounding",
+    "code_execution",
+    "flex",
+    "performance",
+    "batch",
+    "model_fallback"
+  ],
+  "assessment": {
+    "prompt_version": "evidence-assessment-prompt-v2",
+    "max_completion_tokens": 384,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "rag_evidence_assessment_v2",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "type": "string",
+              "enum": [
+                "sufficient",
+                "insufficient",
+                "partially_sufficient",
+                "uncertain"
+              ]
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "supporting_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "missing_information": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "unresolved_requirements": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "contradictory_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "confidence": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "state",
+            "rationale",
+            "supporting_ids",
+            "missing_information",
+            "unresolved_requirements",
+            "contradictory_ids",
+            "confidence"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "generation": {
+    "prompt_version": "grounded-generation-prompt-v2",
+    "max_completion_tokens": 768,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "rag_grounded_generation_v2",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "answered",
+                "partially_answered",
+                "abstained"
+              ]
+            },
+            "claims": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "evidence_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "text",
+                  "evidence_ids"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "unresolved": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "status",
+            "claims",
+            "unresolved"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "local_validation": "Keep existing parsers, context citation checks and semantic constraints. Stop on unsupported proposed fields or unexpected model/fingerprint changes. Confirm strict schema acceptance live before any pilot.",
+  "response_fields": [
+    "model",
+    "system_fingerprint",
+    "id",
+    "x_groq.id",
+    "usage.prompt_tokens",
+    "usage.completion_tokens",
+    "usage.total_tokens",
+    "usage.prompt_tokens_details.cached_tokens"
+  ],
+  "retention": "Groq says ordinary inference content is not retained by default, with reliability/abuse exceptions up to 30 days unless legally required longer. Account data controls unverified. Automatic volatile prompt caching cannot be disabled, adds no fee, and may change latency.",
+  "runtime": {
+    "packer": "sticky-diversity-v2",
+    "context": {
+      "max_items": 12,
+      "max_characters": 16000
+    },
+    "max_rounds": 2,
+    "max_assessments": 3,
+    "max_backend_calls": 6,
+    "safe_saturation_stop": true
+  },
+  "docs": [
+    "https://console.groq.com/docs/api-reference",
+    "https://console.groq.com/docs/reasoning",
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/your-data",
+    "https://console.groq.com/docs/prompt-caching"
+  ]
+}

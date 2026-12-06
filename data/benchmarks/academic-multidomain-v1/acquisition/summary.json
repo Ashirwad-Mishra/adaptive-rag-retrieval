@@ -1,0 +1,61 @@
+{
+  "benchmark_version": "academic-multidomain-v1",
+  "candidates_shortlisted": 60,
+  "primary_candidates": 50,
+  "reserve_candidates": 10,
+  "pdfs_downloaded": 50,
+  "accepted": 50,
+  "rejected_after_pdf_inspection": 0,
+  "failed_acquisitions": 1,
+  "unused_candidates": 9,
+  "historical_papers_reused": 0,
+  "new_papers_downloaded_and_accepted": 50,
+  "domain_counts": {
+    "nlp_llm_rag": 10,
+    "machine_learning": 10,
+    "cybersecurity_privacy": 10,
+    "distributed_cloud": 10,
+    "networks_iot": 10
+  },
+  "publication_year_counts": {
+    "2025": 33,
+    "2026": 17
+  },
+  "publication_status_counts": {
+    "peer_reviewed": 49,
+    "preprint": 1
+  },
+  "venue_counts": {
+    "ACL (Long Papers)": 6,
+    "EMNLP (Main Conference)": 3,
+    "ICML (PMLR 267)": 10,
+    "USENIX ATC": 10,
+    "USENIX NSDI": 10,
+    "USENIX Security": 10,
+    "arXiv": 1
+  },
+  "licensing_counts": {
+    "CC BY 4.0 for ACL materials; third-party rights may differ": 9,
+    "arXiv nonexclusive distribution license; separate redistribution rights unverified": 1,
+    "CC BY 4.0 with original PMLR citation and link": 10,
+    "Public USENIX proceedings; authors retain copyright; redistribution not verified": 30
+  },
+  "pages": 1079,
+  "usable_pages": 1073,
+  "empty_pages": 0,
+  "extractable_characters": 4364037,
+  "estimated_chunks": 6949,
+  "pdf_bytes": 184883591,
+  "papers_with_warnings": 35,
+  "warning_counts": {
+    "metadata_or_references": 97,
+    "short_text": 2,
+    "pdf_partial": 4,
+    "poor_extraction": 6
+  },
+  "subset_counts": {
+    "10": 10,
+    "25": 25,
+    "50": 50
+  }
+}

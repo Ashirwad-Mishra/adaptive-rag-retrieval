@@ -1,0 +1,335 @@
+{
+  "schema": "phase4f1b-training-protocol-v1",
+  "parent_f1_seal": "36e8a11e9c12770a9ece78ba88253b4890bfa793bf9ccd07a33e2fe61df95d2f",
+  "parent_e_seal": "c5e523a2e8687acfefd33945838bd219e2475e941ff32d8bbc9093d3ac374aa3",
+  "candidates": {
+    "matched_tree_retrieval": {
+      "profile": "retrieval_aware",
+      "learning": "historical_tree",
+      "grid": [
+        3
+      ],
+      "all_training": false,
+      "control": true
+    },
+    "matched_tree_v1": {
+      "profile": "v1",
+      "learning": "historical_tree",
+      "grid": [
+        3
+      ],
+      "all_training": false,
+      "control": true
+    },
+    "matched_ridge_retrieval": {
+      "profile": "retrieval_aware",
+      "learning": "rr",
+      "grid": [
+        10
+      ],
+      "all_training": false,
+      "control": true
+    },
+    "matched_ridge_v1": {
+      "profile": "v1",
+      "learning": "rr",
+      "grid": [
+        10
+      ],
+      "all_training": false,
+      "control": true
+    },
+    "rr_v1": {
+      "profile": "v1",
+      "learning": "rr",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "rr_v2_numeric": {
+      "profile": "v2_numeric",
+      "learning": "rr",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "rr_v2_tfidf": {
+      "profile": "v2_tfidf",
+      "learning": "rr",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "weighted_rr_v1": {
+      "profile": "v1",
+      "learning": "weighted_rr",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "weighted_rr_v2": {
+      "profile": "v2_tfidf",
+      "learning": "weighted_rr",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "class_balanced_v2": {
+      "profile": "v2_tfidf",
+      "learning": "balanced",
+      "grid": [
+        0.2,
+        0.8
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "tie_aware_v2": {
+      "profile": "v2_tfidf",
+      "learning": "tie",
+      "grid": [
+        0.2,
+        0.8
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "utility_v1": {
+      "profile": "v1",
+      "learning": "utility",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": true,
+      "control": false
+    },
+    "utility_v2": {
+      "profile": "v2_tfidf",
+      "learning": "utility",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": true,
+      "control": false
+    },
+    "pairwise_v2": {
+      "profile": "v2_tfidf",
+      "learning": "pairwise",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": false,
+      "control": false
+    },
+    "cost_components_v2": {
+      "profile": "v2_tfidf",
+      "learning": "components",
+      "grid": [
+        10,
+        50
+      ],
+      "all_training": true,
+      "control": false
+    }
+  },
+  "fold_seed_start": 42071,
+  "fold_strategy": "Shared grouped folds, try stratification up to 5. All-miss stratum is for stratification only, with no preferred action labels.",
+  "quality_selection": [
+    "mean_rr",
+    "mean_complete",
+    "mean_nominal_utility",
+    "fewer_calls"
+  ],
+  "utility_selection": [
+    "mean_nominal_utility",
+    "mean_rr",
+    "mean_complete",
+    "fewer_calls"
+  ],
+  "grid_selection": "Utility order for direct or decomposed utility learners; quality order otherwise. Exact ties use earlier grid index; shortlist ties use lexicographic candidate ID.",
+  "shortlist_size_max": 2,
+  "feature_profiles": {
+    "query-only-v1": [
+      "character_count",
+      "token_count",
+      "unique_token_count",
+      "unique_token_ratio",
+      "mean_token_length",
+      "wh_opening",
+      "starts_what_which",
+      "starts_who_where_when",
+      "starts_why",
+      "starts_how",
+      "numeric_expression_count",
+      "measurement_indicator",
+      "comparison_indicator",
+      "definition_indicator",
+      "causal_indicator",
+      "procedural_indicator",
+      "technical_token_count",
+      "acronym_count",
+      "max_acronym_length",
+      "quoted_span_count",
+      "question_mark_count",
+      "punctuation_count",
+      "compositional_marker_count"
+    ],
+    "query-only-v2": {
+      "numeric_order": [
+        "character_count",
+        "token_count",
+        "unique_token_count",
+        "unique_token_ratio",
+        "mean_token_length",
+        "wh_opening",
+        "starts_what_which",
+        "starts_who_where_when",
+        "starts_why",
+        "starts_how",
+        "numeric_expression_count",
+        "measurement_indicator",
+        "comparison_indicator",
+        "definition_indicator",
+        "causal_indicator",
+        "procedural_indicator",
+        "technical_token_count",
+        "acronym_count",
+        "max_acronym_length",
+        "quoted_span_count",
+        "question_mark_count",
+        "punctuation_count",
+        "compositional_marker_count",
+        "content_token_ratio",
+        "long_token_ratio",
+        "token_entropy_bits",
+        "uppercase_token_ratio",
+        "mixed_case_token_ratio",
+        "mixed_letter_digit_ratio",
+        "identifier_separator_ratio",
+        "path_like_token_ratio",
+        "numeric_token_ratio",
+        "quoted_character_ratio"
+      ],
+      "v2_numeric": "numeric-only ablation",
+      "v2_tfidf": {
+        "block_order": [
+          "standardized_numeric",
+          "word_tfidf",
+          "character_tfidf"
+        ],
+        "tfidf_settings": {
+          "word": {
+            "ngram_range": [
+              1,
+              2
+            ],
+            "min_df": 2,
+            "max_features": 160,
+            "lowercase": true
+          },
+          "character": {
+            "analyzer": "char_wb",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "min_df": 2,
+            "max_features": 240,
+            "lowercase": false
+          }
+        },
+        "default_tf_normalization": "l2 per block",
+        "vocabulary_scope": "fold training rows; final fit uses training only"
+      }
+    },
+    "retrieval_aware_matched_control": [
+      "query_length",
+      "unique_terms",
+      "unique_ratio",
+      "question_mark",
+      "contains_what",
+      "contains_why",
+      "contains_how",
+      "contains_compare",
+      "contains_advantage",
+      "contains_definition",
+      "dense_top_score",
+      "dense_second_score",
+      "dense_score_gap",
+      "dense_score_mean",
+      "dense_score_std",
+      "bm25_top_score",
+      "bm25_second_score",
+      "bm25_score_gap",
+      "bm25_score_mean",
+      "bm25_score_std",
+      "overlap_count",
+      "overlap_ratio"
+    ],
+    "semantic_query_embeddings": "Considered and deferred to isolate lexical representation. Dense retrieval embedding runs are timed separately; no router shares embedding state."
+  },
+  "utility_weights": {
+    "mrr": 1.0,
+    "complete_group": 1.0,
+    "span_fraction": 0.5,
+    "latency_per_100_ms": 0.1,
+    "backend_call": 0.05
+  },
+  "fit_scope": "95 informative except three utility regressors use all 138. Selection scores all 138 OOF.",
+  "selection_quotas": null,
+  "validation_exposure": "Prior Phases 4D through 4F.1 exposed validation. New shortlist is locked from training CV before scoring validation; no post-validation reselection.",
+  "timing_ids": [
+    "question-v1:2a6d7667ca2d5d719392809c4582dbea0e70ad6791334bb921a518b04e61dae2",
+    "question-v1:30a5eda368d06130752acb196da6337218237cc5828af8375e75042bdc29023e",
+    "question-v1:31dd27c36274fa23b04b4656f73ee67e2dd9e9738b4b7f2ec3e2351f75f28988",
+    "question-v1:3601fa6fd17d77fbc1504c4faf9407364fe5836fc6626b73f5c6165123586349",
+    "question-v1:5e1eb766f430af46e173a67cc07a68f7f5e0db990b745748cece8161b76c16b4",
+    "question-v1:7495c68d8d87d7449e7a3985689f806ee0b59ffcee5fde57e71dd25430e91177",
+    "question-v1:77112b7ff22f415f02d0449c3aeb72cc2b85a318789ed6e641b58e8d934f67bc",
+    "question-v1:b5676bd99a7be7af4866ad3e80101f8be0af9b87fa51f88691cc41a42f9a5878",
+    "question-v1:d55f636447e634125a8d777dd6b1b2edc126a16a2976591cbc483578509412cd",
+    "question-v1:fd32b684bcd71332fec2bb62fcd41c95ad010c29768cb1d28c8a2c1ab0005927",
+    "question-v1:0495b00a0ac81cd081c811a4ed33006a10786d00eec6b27a36480cfcc9b9c7e6",
+    "question-v1:04d443eec708bf757a50ada40030191fba9ebcfc0c81d6ed8c883ac27ed5ba3f",
+    "question-v1:33ce4399e20471c5f392fa80a3b65c1b5cbcb866ca2f3349ec986dd5df2ee24a",
+    "question-v1:4efbdc0de90f92e42ecbd743ad322002edc3d77e71c9bec66e86624e981ce855",
+    "question-v1:50a0cd8eb12847370b00400c55c9927b8dac9191be78596a584a2e3894f9c9cc",
+    "question-v1:693e5850f0b1f5f971756a9aaeeaf3a306ab8595bb285ae7552146a9bf1869e6",
+    "question-v1:a1853609e6b505bb77a7a148ec1e3803b19c179ea93e3e6ca611e922d182b5f6",
+    "question-v1:d3b079c8b6a1cdf249ac90abd5b2a3bd88e62f8ba668f429c19cb13918e1e72e",
+    "question-v1:dda9351baf8e7f76bd9391f1c8521dafeb4a5e7caed1d6fe7befe576d58fe0ec",
+    "question-v1:e5235424fd5b4a6b2f27b2f9625ea57a83d46536a38c9c4870a261c066d22f79"
+  ],
+  "warmup_ids": [
+    "question-v1:d320136fbb6e2f862043844398b7b414dbcf7b6d4075a8301596db44d05b38e7",
+    "question-v1:ff42ea16b76a497316691c23ab3a2c1af8ad573a3af60802728e02663a5fe1ae",
+    "question-v1:240199e3ea575134f4d3a7aa6738318cf55bca29f8448c8bc626da7471d3f492"
+  ],
+  "repetitions": 3,
+  "threads": 2,
+  "live_order_seed": 42081,
+  "guards": {
+    "concentration_fraction": 0.95,
+    "unique_opportunity_n": 3,
+    "prediction_mean_bias": 0.05,
+    "strategy_specific_mean_regret": 0.25
+  }
+}

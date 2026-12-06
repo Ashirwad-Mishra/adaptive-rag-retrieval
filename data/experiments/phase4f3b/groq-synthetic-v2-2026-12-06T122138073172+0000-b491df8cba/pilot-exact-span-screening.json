@@ -1,0 +1,1117 @@
+{
+  "status": "matched_external_sharing_not_cleared",
+  "local_jobs": 16,
+  "context_occurrences": 24,
+  "exact_spans": 25,
+  "span_clearance_counts": {
+    "cc_by_recorded_exact_span_needs_third_party_review": 22,
+    "redistribution_rights_unverified": 3
+  },
+  "approved_span_ids": [],
+  "approved_question_versions": [],
+  "context_variants": [
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_dense",
+      "round": 0,
+      "payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a19d1db99917446f48dd2b7c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_bm25",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "fixed_hybrid",
+      "round": 0,
+      "payload_sha256": "3071f0e2d41bfc7d2f22390c29b8075581cedb2920ff34358f4178d9f4e18bf4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_55f4ed66e8de41cfd2f50c6c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "original_retrieval_aware",
+      "round": 0,
+      "payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+      "evidence_ids": [
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a19d1db99917446f48dd2b7c"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_assessed",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 1,
+      "payload_sha256": "b1c46d2d4b711bd97285321257373380fda2886bd8ac45e88db1d4c09bb53e69",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_4f3a15c1b369d70262c14331"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_escalation",
+      "round": 2,
+      "payload_sha256": "cfc823105a0505a4478164017d5ad05a3797365b5bc560aa2d16bdc97130cabc",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_626c5bd98d92c624df5582f4"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 0,
+      "payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_4f1f3c7154e11c9670317ceb"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "payload_sha256": "b1c46d2d4b711bd97285321257373380fda2886bd8ac45e88db1d4c09bb53e69",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_a2acb7af8aba32a1a2c029cb",
+        "ev_4f3a15c1b369d70262c14331"
+      ]
+    },
+    {
+      "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "payload_sha256": "cfc823105a0505a4478164017d5ad05a3797365b5bc560aa2d16bdc97130cabc",
+      "evidence_ids": [
+        "ev_55f4ed66e8de41cfd2f50c6c",
+        "ev_b3a9548c0601f61d2e4dcc16",
+        "ev_e41c08266a994244eadf7f2c",
+        "ev_c608ffa5dfe35cfb833efa30",
+        "ev_f2eae8dd0912b167f38cc125",
+        "ev_f769f694d81d11ca8b6509cb",
+        "ev_4f3a15c1b369d70262c14331",
+        "ev_06310a37c0c8393f22b25e6a",
+        "ev_a65ccd0c346a71057b3f9eec",
+        "ev_4f1f3c7154e11c9670317ceb",
+        "ev_a19d1db99917446f48dd2b7c",
+        "ev_626c5bd98d92c624df5582f4"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "fixed_dense",
+      "round": 0,
+      "payload_sha256": "c52d2dec6fa78cbcddf7d7b2c388dc9f640c1d845d83708cdf7160fe92679911",
+      "evidence_ids": [
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_2b667acf7fa75d4c31e4243c",
+        "ev_541c17684d86eefe6f3f2ee4"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "fixed_bm25",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "fixed_hybrid",
+      "round": 0,
+      "payload_sha256": "fdf0732033ba5959097c502783eb9f6efd89e0282c14d0e74bfb5f42bef208cb",
+      "evidence_ids": [
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_7b6a5cc769b4582f245dfe88"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "original_retrieval_aware",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_assessed",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_escalation",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_escalation",
+      "round": 1,
+      "payload_sha256": "076441f2c1cebee3d95ef1d907caf31a59395e76152fdaa58b97d1a26a6226f0",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_2b667acf7fa75d4c31e4243c",
+        "ev_68c1e6f81c9a11cae31ed348",
+        "ev_541c17684d86eefe6f3f2ee4",
+        "ev_71e151f920c1285a80b50ed6",
+        "ev_1e53058f2bc63589c484a578"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_escalation",
+      "round": 2,
+      "payload_sha256": "076441f2c1cebee3d95ef1d907caf31a59395e76152fdaa58b97d1a26a6226f0",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_2b667acf7fa75d4c31e4243c",
+        "ev_68c1e6f81c9a11cae31ed348",
+        "ev_541c17684d86eefe6f3f2ee4",
+        "ev_71e151f920c1285a80b50ed6",
+        "ev_1e53058f2bc63589c484a578"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_strict_abstention",
+      "round": 0,
+      "payload_sha256": "16f10f0944f99c55ba69f8330e82f7a20ba51dd8d7d07fd7296f23af9394fc0c",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_68c1e6f81c9a11cae31ed348"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_strict_abstention",
+      "round": 1,
+      "payload_sha256": "076441f2c1cebee3d95ef1d907caf31a59395e76152fdaa58b97d1a26a6226f0",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_2b667acf7fa75d4c31e4243c",
+        "ev_68c1e6f81c9a11cae31ed348",
+        "ev_541c17684d86eefe6f3f2ee4",
+        "ev_71e151f920c1285a80b50ed6",
+        "ev_1e53058f2bc63589c484a578"
+      ]
+    },
+    {
+      "question_id": "question-v1:3de56aad7321b9a988afd302451447b7ac57844cab9ad4bec9ae2849db4de495",
+      "system": "query_only_strict_abstention",
+      "round": 2,
+      "payload_sha256": "076441f2c1cebee3d95ef1d907caf31a59395e76152fdaa58b97d1a26a6226f0",
+      "evidence_ids": [
+        "ev_15025e0b9e23aadffaad4799",
+        "ev_e74d6161e1aabee6fe02102c",
+        "ev_4041123f4a16a6a89a02e051",
+        "ev_9b57f5100c52a136e290be3d",
+        "ev_cab192b1b09b07f8ca30b784",
+        "ev_62c5e123b194ff4fbec91070",
+        "ev_7b6a5cc769b4582f245dfe88",
+        "ev_2b667acf7fa75d4c31e4243c",
+        "ev_68c1e6f81c9a11cae31ed348",
+        "ev_541c17684d86eefe6f3f2ee4",
+        "ev_71e151f920c1285a80b50ed6",
+        "ev_1e53058f2bc63589c484a578"
+      ]
+    }
+  ],
+  "spans": {
+    "ev_c608ffa5dfe35cfb833efa30": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:5859d8007af11fdb96aef279f4e301413c0446d5fef915c8e32d24a1c23ae9c5",
+        "start": 2576,
+        "end": 3365
+      },
+      "text_sha256": "7ac91fcfde840bab70ab5906b36fdf480f03fab410962c40fa06df4b73cd579c",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "122b1ef209cbce2111fe56b8f631dd4ddd883e8dea4d6bd30112cc1965bcf7d7",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_f2eae8dd0912b167f38cc125": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 24,
+        "chunk_id": "chunk-v1:ced1f8155ebcfcb9db466b481bc7ebe9b5a563e422c15de06722d5914b6e85db",
+        "start": 5465,
+        "end": 5826
+      },
+      "text_sha256": "b20e5c11b5405478ddaa07e7d4ebc48287911f71660b0b49e9435ef50dfa882d",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "69c457d87d82ed472446ee34f8b0b194bcb0b1e174e38959f0d2c657dae88096",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_f769f694d81d11ca8b6509cb": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:1551bcab4d7920b1f3c394d16a8fc68b5cbcd2338fbbc249e9553f035b461402",
+        "start": 1952,
+        "end": 2708
+      },
+      "text_sha256": "9066cf0190d201b99c543278bf094179332feeb005bf36604afa71d10135b767",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_06310a37c0c8393f22b25e6a": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 11,
+        "chunk_id": "chunk-v1:bc3b232cf59552d18629c72a9a6de2825819ae94365c9a0f9ea0e31451266a3e",
+        "start": 0,
+        "end": 800
+      },
+      "text_sha256": "a52cfd81e2cf520bf4a5b9efb2f70dd6485d0c3e938439384aa323822888b8ac",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "34c0a66ef3aa4d5d1b36afeee5909e01f8e6b36c4c269f18fdfce85075968a1d",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a19d1db99917446f48dd2b7c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 12,
+        "chunk_id": "chunk-v1:14338df42478606ef0050d5afb6d52013e586e9f8b67795e17c659442c125de5",
+        "start": 3258,
+        "end": 3858
+      },
+      "text_sha256": "af47321218e68fe6b491540306ea9131dbdd8064a99076fd3e90e29d195766b1",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "5551930a2b6b530c3e192cbcbfddad8228b82f74648bca33636dc8c16f661dad",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_55f4ed66e8de41cfd2f50c6c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:62400403e762d1c688e6292c0f1fcd66ae48b70c91f35da976f0d7a9178e25e2",
+        "start": 3223,
+        "end": 3977
+      },
+      "text_sha256": "dfa2dcac110e4d6e57b9287cf58e7194aeedff067257378101aa302f2b161bd0",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_b3a9548c0601f61d2e4dcc16": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 2,
+        "chunk_id": "chunk-v1:a7c7e979642a313f41df342f81f3a2091bb9bbfc5f621be31a15afec65c0b4c4",
+        "start": 1953,
+        "end": 2705
+      },
+      "text_sha256": "41b6539910d3773f1b5c50641c79e3b4cd79c52f4d2e67f5bf4450755d8ef85e",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "0da3e3d68a8663ad615ae2b5369408218baf89fe391f2231f2354c10f1eaa040",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_e41c08266a994244eadf7f2c": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 5,
+        "chunk_id": "chunk-v1:801905a8f8bc07818d3ec06b4adcfdfabd9f64bf003c29982ab30d06f048a56c",
+        "start": 0,
+        "end": 791
+      },
+      "text_sha256": "f80fa91d03ea6229195b95808df9814f4dcb4e4fcb0b860ba6d8454ff5add066",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "9ab6ad7e5b3894e2f807840040cd9b442b810236203da6673a55bd6861e2740b",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_4f1f3c7154e11c9670317ceb": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 4,
+        "chunk_id": "chunk-v1:379102f74c53b854852d6b092302e26abc11f0f0e3db4e4f607d5b48e10bc464",
+        "start": 3257,
+        "end": 4000
+      },
+      "text_sha256": "1f18591cf23ba2a4d55747066aa6089de62071b4cbca30d7b82f14ca9f617e94",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "50872eee47b6f9342e36001b8b9ec0e14de8f4be14b5ceb6c4e507e00c48936c",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_4f3a15c1b369d70262c14331": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:403c99db4e2f882737ae180d1d2e7f47624b15679a534d554b90bc7cae8b0573",
+        "start": 2591,
+        "end": 3337
+      },
+      "text_sha256": "286c563f8e744b3392eab8960fe64d0d60a06dbaa71743c2f0356231df5dfd02",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a65ccd0c346a71057b3f9eec": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 3,
+        "chunk_id": "chunk-v1:4f9c00567efb2f61bd1bfed943ff1da336ec7cf36d0529be0046442514f44e85",
+        "start": 1928,
+        "end": 2693
+      },
+      "text_sha256": "9664c74ccb7f7cc5f339dbc3c8d1bdee8a10b19838bcc677e62300ebb78b8f11",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "122b1ef209cbce2111fe56b8f631dd4ddd883e8dea4d6bd30112cc1965bcf7d7",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_a2acb7af8aba32a1a2c029cb": {
+      "source": {
+        "document_id": "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "filename": "ml25-busbridge25a-distillation-scaling-laws.pdf",
+        "page": 25,
+        "chunk_id": "chunk-v1:c6a7df2e9bc11c63f0183c680aad6b8bcdc61a9f23998b298e6bedd83cc7b95d",
+        "start": 0,
+        "end": 681
+      },
+      "text_sha256": "95782b2fef7251fce0029d46222d6be556f9414adaff14a8acd6801b4d5cf188",
+      "pdf_sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "page_text_sha256": "6538801450d56136debcef199f11bab15f9bf8e49d7931d392eda8599523e66c",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Distillation Scaling Laws",
+        "authors": [
+          "Dan Busbridge",
+          "Amitis Shidani",
+          "Floris Weers",
+          "Jason Ramapuram",
+          "Etai Littwin",
+          "Russell Webb"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/busbridge25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_626c5bd98d92c624df5582f4": {
+      "source": {
+        "document_id": "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "filename": "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:50f2ed54a92fe7ae4b5014e7929d6ae7c9fee10c972ddddc9e809d9c07fd14de",
+        "start": 3867,
+        "end": 4635
+      },
+      "text_sha256": "32a2eb1dbd0229f72cdb228ce0de1e13d5db719ec9f2cfc33bf089b1a71c882c",
+      "pdf_sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "page_text_sha256": "131568db0b1c2d2bf952e23df9263dcab56334915abae1717c5a4e01f5b8b643",
+      "license_record": "CC BY 4.0 with original PMLR citation and link",
+      "attribution": {
+        "title": "Upcycling Text-to-Image Diffusion Models for Multi-Task Capabilities",
+        "authors": [
+          "Ruchika Chavhan",
+          "Abhinav Mehrotra",
+          "Malcolm Chadwick",
+          "Alberto Gil Couto Pimentel Ramos",
+          "Luca Morreale",
+          "Mehdi Noroozi",
+          "Sourav Bhattacharya"
+        ],
+        "source_url": "https://proceedings.mlr.press/v267/chavhan25a.html",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_62c5e123b194ff4fbec91070": {
+      "source": {
+        "document_id": "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+        "filename": "acl26-2026-acl-long-189-disco-rag-discourse-aware-retrieval-augmented-generat.pdf",
+        "page": 9,
+        "chunk_id": "chunk-v1:b3f66f6045b7be05252652a5af6483e73ecc9efa9f19ad66fc92036bc556c4d1",
+        "start": 2561,
+        "end": 3319
+      },
+      "text_sha256": "bf5d7aa6c21389b71d5b55740561dc1304070adbae7d314f484acd417fe9fec9",
+      "pdf_sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "page_text_sha256": "69954489f4407fbd7b56a8afc2eb288d58deaa7ec7171315175f187873ef2c50",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "authors": [
+          "Dongqi Liu",
+          "Hang Ding",
+          "Qiming Feng",
+          "Xurong Xie",
+          "Zhucun Xue",
+          "Chengjie Wang",
+          "Jian Li",
+          "Jiangning Zhang",
+          "Yabiao Wang"
+        ],
+        "source_url": "https://aclanthology.org/2026.acl-long.189/",
+        "publication_year": 2026
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_cab192b1b09b07f8ca30b784": {
+      "source": {
+        "document_id": "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+        "filename": "acl25-2025-emnlp-main-95-unstructured-evidence-attribution-for-long-context-qu.pdf",
+        "page": 16,
+        "chunk_id": "chunk-v1:1159740247a69594c02a035e103d5f9eccfd6000610cd4b97af6e17b93fc2e52",
+        "start": 1298,
+        "end": 1749
+      },
+      "text_sha256": "9e97323b7777dac3f6116fb32a509759f9bcbc684cf96ce969dfa7731673a97e",
+      "pdf_sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "page_text_sha256": "f2667461682025eb3cea39f229889df666e8c28b4fa9e7fd98fd44d20949c9d7",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Unstructured Evidence Attribution for Long Context Query Focused Summarization",
+        "authors": [
+          "Dustin Wright",
+          "Zain Muhammad Mujahid",
+          "Lu Wang",
+          "Isabelle Augenstein",
+          "David Jurgens"
+        ],
+        "source_url": "https://aclanthology.org/2025.emnlp-main.95/",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_7b6a5cc769b4582f245dfe88": {
+      "source": {
+        "document_id": "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+        "filename": "acl25-2025-emnlp-main-95-unstructured-evidence-attribution-for-long-context-qu.pdf",
+        "page": 27,
+        "chunk_id": "chunk-v1:daefe9638afe6068a69e49e04644c916eb3ac1d084683568531d1d920e578f6d",
+        "start": 1233,
+        "end": 2023
+      },
+      "text_sha256": "c03ee05e69f89f4e94799b5cb3e043e6376d97b9bf0bb98c75db1fff4a5d40bf",
+      "pdf_sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "page_text_sha256": "7163bdc4cec951338d7087d976c2b0003db9dc8b89ceb8d51a43c7b575098a3d",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Unstructured Evidence Attribution for Long Context Query Focused Summarization",
+        "authors": [
+          "Dustin Wright",
+          "Zain Muhammad Mujahid",
+          "Lu Wang",
+          "Isabelle Augenstein",
+          "David Jurgens"
+        ],
+        "source_url": "https://aclanthology.org/2025.emnlp-main.95/",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_2b667acf7fa75d4c31e4243c": {
+      "source": {
+        "document_id": "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+        "filename": "ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+        "page": 32,
+        "chunk_id": "chunk-v1:9ad88f5f767603b4c3aa896e152bdb90931dc138f6b30f06f4eac58e9550139b",
+        "start": 0,
+        "end": 795
+      },
+      "text_sha256": "0fb21622b0e360a3269a8a410532f16568859e29f2c6af4a1e310fc818aced55",
+      "pdf_sha256": "e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+      "page_text_sha256": "fede0e8f4b4ece04200e2d302bdb38a94a65a390b86386b70046349839b9e0d2",
+      "license_record": "arXiv nonexclusive distribution license; separate redistribution rights unverified",
+      "attribution": {
+        "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+        "authors": [
+          "Wang, Ziqi",
+          "Zhu, Xi",
+          "Lin, Shuhang",
+          "Xue, Haochen",
+          "Guo, Minghao",
+          "Zhang, Yongfeng"
+        ],
+        "source_url": "https://arxiv.org/abs/2602.00296",
+        "publication_year": 2026
+      },
+      "clearance": "redistribution_rights_unverified"
+    },
+    "ev_541c17684d86eefe6f3f2ee4": {
+      "source": {
+        "document_id": "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+        "filename": "acl26-2026-acl-long-189-disco-rag-discourse-aware-retrieval-augmented-generat.pdf",
+        "page": 9,
+        "chunk_id": "chunk-v1:4f4c860d57ce9f033b17ee2e5ee78f796ed7d9be762b8a9a9134086dddcffe77",
+        "start": 1900,
+        "end": 2661
+      },
+      "text_sha256": "8859b63a837c1642ec9207eee804d25f6854dac74caac5d5026bb0bea52ff74e",
+      "pdf_sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "page_text_sha256": "69954489f4407fbd7b56a8afc2eb288d58deaa7ec7171315175f187873ef2c50",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "authors": [
+          "Dongqi Liu",
+          "Hang Ding",
+          "Qiming Feng",
+          "Xurong Xie",
+          "Zhucun Xue",
+          "Chengjie Wang",
+          "Jian Li",
+          "Jiangning Zhang",
+          "Yabiao Wang"
+        ],
+        "source_url": "https://aclanthology.org/2026.acl-long.189/",
+        "publication_year": 2026
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_15025e0b9e23aadffaad4799": {
+      "source": {
+        "document_id": "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+        "filename": "atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+        "page": 10,
+        "chunk_id": "chunk-v1:32d43823c99293fa13c8b9a8ba8243d115857d0d8edc7f4e6a6f0250ab700a8d",
+        "start": 1961,
+        "end": 2741
+      },
+      "text_sha256": "604ea90b5d60d6ac80ca306ed70f197caf7ecb8b5f4ddf60e1f707ad77732027",
+      "pdf_sha256": "cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+      "page_text_sha256": "fb6c1c9031f340229fe1ffdccd06e98b687a777521516fb902597e497f2ba533",
+      "license_record": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "attribution": {
+        "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+        "authors": [
+          "Jianjun Zhao",
+          "Haikun Liu",
+          "Shuhao Zhang",
+          "Haodi Lu",
+          "Yancan Mao",
+          "Zhuohui Duan",
+          "Xiaofei Liao",
+          "Hai Jin"
+        ],
+        "source_url": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+        "publication_year": 2025
+      },
+      "clearance": "redistribution_rights_unverified"
+    },
+    "ev_e74d6161e1aabee6fe02102c": {
+      "source": {
+        "document_id": "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+        "filename": "acl26-2026-acl-long-189-disco-rag-discourse-aware-retrieval-augmented-generat.pdf",
+        "page": 19,
+        "chunk_id": "chunk-v1:f740987b088a5fdacd40f25d16333a2df24d47e2b0df83fde1ec99d9b1825fb0",
+        "start": 1260,
+        "end": 1935
+      },
+      "text_sha256": "da7517b48337f328eee043a72cade3965e401448297a3c1d1207420b893eff66",
+      "pdf_sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "page_text_sha256": "05d84a3f349466c95b65767133b85fa6f78e32d80a8a98ff5fd65f640c6b53ad",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "authors": [
+          "Dongqi Liu",
+          "Hang Ding",
+          "Qiming Feng",
+          "Xurong Xie",
+          "Zhucun Xue",
+          "Chengjie Wang",
+          "Jian Li",
+          "Jiangning Zhang",
+          "Yabiao Wang"
+        ],
+        "source_url": "https://aclanthology.org/2026.acl-long.189/",
+        "publication_year": 2026
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_4041123f4a16a6a89a02e051": {
+      "source": {
+        "document_id": "doc-v1:d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+        "filename": "acl26-2026-acl-long-189-disco-rag-discourse-aware-retrieval-augmented-generat.pdf",
+        "page": 17,
+        "chunk_id": "chunk-v1:788cc29263bc70783a1a8ce41a7fe96ba5a570ea04bd7dcd3710be7a6b17976d",
+        "start": 2560,
+        "end": 3335
+      },
+      "text_sha256": "d9535e8b2c13a08ba6396ef908c5585b4a4caa502306f2819460b9d488647fb7",
+      "pdf_sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "page_text_sha256": "e1da1e8badb13a00e20a88c68b13cf16585219b78cd4e0ba1d82ba9e58dadf38",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Disco-RAG: Discourse-Aware Retrieval-Augmented Generation",
+        "authors": [
+          "Dongqi Liu",
+          "Hang Ding",
+          "Qiming Feng",
+          "Xurong Xie",
+          "Zhucun Xue",
+          "Chengjie Wang",
+          "Jian Li",
+          "Jiangning Zhang",
+          "Yabiao Wang"
+        ],
+        "source_url": "https://aclanthology.org/2026.acl-long.189/",
+        "publication_year": 2026
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_9b57f5100c52a136e290be3d": {
+      "source": {
+        "document_id": "doc-v1:c4ea4f45ba0f631270286f43c1f435f52554c16925f89cd248c27dbf6486ddc6",
+        "filename": "acl26-2026-acl-long-103-chatr1-reinforcement-learning-for-conversational-reas.pdf",
+        "page": 16,
+        "chunk_id": "chunk-v1:b46a61d6f929b0a43f42af8f923f4890bbac2bf8c0bb4f3020e8cb98fcdaebf6",
+        "start": 1295,
+        "end": 2027
+      },
+      "text_sha256": "db987d1f7576bfeca3cc0ccc03167704167a56eee6335303bd32d36d4084570b",
+      "pdf_sha256": "c4ea4f45ba0f631270286f43c1f435f52554c16925f89cd248c27dbf6486ddc6",
+      "page_text_sha256": "390606803b241c32bd06243a0b8d43d3f1d38d1e9979592272398b06b7c13719",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "ChatR1: Reinforcement Learning for Conversational Reasoning and Retrieval Augmented Question Answering",
+        "authors": [
+          "Simon Lupart",
+          "Mohammad Aliannejadi",
+          "Evangelos Kanoulas"
+        ],
+        "source_url": "https://aclanthology.org/2026.acl-long.103/",
+        "publication_year": 2026
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_68c1e6f81c9a11cae31ed348": {
+      "source": {
+        "document_id": "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+        "filename": "security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+        "page": 6,
+        "chunk_id": "chunk-v1:10f6e4250d3a372ff34d3eb11839a35df776091b26dc18686a8cb1754bb5fb9b",
+        "start": 2586,
+        "end": 3382
+      },
+      "text_sha256": "c06c28368ab7613481656c1f5798bf0b178eb1df7b2cc9ada539cffea48f4228",
+      "pdf_sha256": "b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+      "page_text_sha256": "ad1988939366da158ae466d43b784603281c1fda26aaf10f5be20362a1168e61",
+      "license_record": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+      "attribution": {
+        "title": "A Stakeholder-Based Framework to Highlight Tensions when Implementing Privacy Features",
+        "authors": [
+          "Julia Netter",
+          "Tim Nelson",
+          "Skyler Austen",
+          "Eva Lau",
+          "Colton Rusch",
+          "Malte Schwarzkopf",
+          "Kathi Fisler"
+        ],
+        "source_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+        "publication_year": 2025
+      },
+      "clearance": "redistribution_rights_unverified"
+    },
+    "ev_71e151f920c1285a80b50ed6": {
+      "source": {
+        "document_id": "doc-v1:9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+        "filename": "acl25-2025-emnlp-main-95-unstructured-evidence-attribution-for-long-context-qu.pdf",
+        "page": 6,
+        "chunk_id": "chunk-v1:eb4dcb38867feac3aa48701c95b9a03818bf5a256b853446c78b9d602be08f43",
+        "start": 0,
+        "end": 735
+      },
+      "text_sha256": "119fe2933a226d973118849f7cdcb4579b13bd2bb15eb386b644c4843e253c6a",
+      "pdf_sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "page_text_sha256": "f727d3b0b1201aa7acd9fcb73470fae6a02d20e1c96d86913bd9bb34e79e43ce",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "Unstructured Evidence Attribution for Long Context Query Focused Summarization",
+        "authors": [
+          "Dustin Wright",
+          "Zain Muhammad Mujahid",
+          "Lu Wang",
+          "Isabelle Augenstein",
+          "David Jurgens"
+        ],
+        "source_url": "https://aclanthology.org/2025.emnlp-main.95/",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    },
+    "ev_1e53058f2bc63589c484a578": {
+      "source": {
+        "document_id": "doc-v1:00be7a5f44ed4b726668861dddca97875127abbdaed1083bf8b2a6ba1df86452",
+        "filename": "acl25-2025-emnlp-main-365-infogain-rag-boosting-retrieval-augmented-generation-.pdf",
+        "page": 8,
+        "chunk_id": "chunk-v1:f9b8dc71733f71a67d2594520e65babeb1afac0f872f2cefa1317dff35718082",
+        "start": 2593,
+        "end": 3392
+      },
+      "text_sha256": "935b1ca731936c7670bd1a3446220f4234c79b8c0bc6d97af0b7560cc15271f4",
+      "pdf_sha256": "00be7a5f44ed4b726668861dddca97875127abbdaed1083bf8b2a6ba1df86452",
+      "page_text_sha256": "93e94a39ef29db226650c235ee83a72eb094d8e860f18c58c6e575c4cc64547a",
+      "license_record": "CC BY 4.0 for ACL materials; third-party rights may differ",
+      "attribution": {
+        "title": "InfoGain-RAG: Boosting Retrieval-Augmented Generation through Document Information Gain-based Reranking and Filtering",
+        "authors": [
+          "Zihan Wang",
+          "Zihan Liang",
+          "Zhou Shao",
+          "Yufei Ma",
+          "Huangyu Dai",
+          "Ben Chen",
+          "Lingtao Mao",
+          "Chenyi Lei",
+          "Yuqing Ding",
+          "Han Li"
+        ],
+        "source_url": "https://aclanthology.org/2025.emnlp-main.365/",
+        "publication_year": 2025
+      },
+      "clearance": "cc_by_recorded_exact_span_needs_third_party_review"
+    }
+  },
+  "inputs": {
+    "corpus": "354b8fdd3b267ce5f50b12d6934e84cb14864ed762d30db5d1fd1fb245001575",
+    "index": "0db2cbf3df8e0def83f0b076ab224bff5ada0070513833461b1a753f63255d6d",
+    "ridge": "3bc1818d55a748ae00361f751081fda0c5602b7a5746c7091b49e35a213db35b",
+    "original": "9a7076230c6c43a46efb1a72bd72edea9c0c0b2ce933112ee3556a3a963acb34"
+  },
+  "provider_requests": 0,
+  "method": "Local deterministic escalation path assumes insufficient at each eligible assessment, covering every prefix that earlier sufficient/error/abstention decisions could stop at, using the existing two-round ladder and packer.",
+  "clearance_requirement": "Every packed span needs permission and compliant attribution for provider transmission, including review of third-party text. Draft query sharing also needs clearance. Fixing the full matched comparison would require permission or an explicitly approved change in retrieval scope."
+}

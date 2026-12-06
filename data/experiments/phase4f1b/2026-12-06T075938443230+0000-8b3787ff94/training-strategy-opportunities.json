@@ -1,0 +1,446 @@
+[
+  {
+    "scope": "all_training",
+    "n": 138,
+    "method": "dense",
+    "pareto_count": 137,
+    "mean_rr": 0.19444444444444445,
+    "complete_group_rate": 0.2753623188405797,
+    "mean_partial_coverage": 0.3179518622928292,
+    "mean_utility": 0.5666910168952068,
+    "mean_saved_backend_calls": 1,
+    "median_saved_retrieval_ms": 11.7065,
+    "pairwise_comparisons": {
+      "bm25": {
+        "reciprocal_rank": {
+          "mean_difference": -0.19106280193236716,
+          "lower_count": 57,
+          "higher_count": 16,
+          "tie_count": 65
+        },
+        "complete_group": {
+          "mean_difference": -0.2463768115942029,
+          "lower_count": 38,
+          "higher_count": 4,
+          "tie_count": 96
+        },
+        "utility": {
+          "mean_difference": -0.55683618373432,
+          "lower_count": 64,
+          "higher_count": 74,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -8.808510869565218,
+          "lower_count": 137,
+          "higher_count": 1,
+          "tie_count": 0
+        }
+      },
+      "hybrid": {
+        "reciprocal_rank": {
+          "mean_difference": -0.14227053140096618,
+          "lower_count": 52,
+          "higher_count": 4,
+          "tie_count": 82
+        },
+        "complete_group": {
+          "mean_difference": -0.18115942028985507,
+          "lower_count": 26,
+          "higher_count": 1,
+          "tie_count": 111
+        },
+        "utility": {
+          "mean_difference": -0.35708017774825324,
+          "lower_count": 57,
+          "higher_count": 81,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -21.09883695652174,
+          "lower_count": 138,
+          "higher_count": 0,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 4,
+    "reciprocal_rank_tied": 22,
+    "complete_evidence_unique": 1,
+    "complete_evidence_tied": 53,
+    "quality_first_unique": 20,
+    "quality_first_tied": 1,
+    "quality_cost_utility_unique": 21,
+    "quality_cost_utility_tied": 0
+  },
+  {
+    "scope": "all_training",
+    "n": 138,
+    "method": "bm25",
+    "pareto_count": 64,
+    "mean_rr": 0.3855072463768116,
+    "complete_group_rate": 0.5217391304347826,
+    "mean_partial_coverage": 0.5743620244474595,
+    "mean_utility": 1.123527200629527,
+    "mean_saved_backend_calls": 1,
+    "median_saved_retrieval_ms": 19.223599999999998,
+    "pairwise_comparisons": {
+      "dense": {
+        "reciprocal_rank": {
+          "mean_difference": 0.19106280193236716,
+          "lower_count": 16,
+          "higher_count": 57,
+          "tie_count": 65
+        },
+        "complete_group": {
+          "mean_difference": 0.2463768115942029,
+          "lower_count": 4,
+          "higher_count": 38,
+          "tie_count": 96
+        },
+        "utility": {
+          "mean_difference": 0.55683618373432,
+          "lower_count": 74,
+          "higher_count": 64,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 8.808510869565218,
+          "lower_count": 1,
+          "higher_count": 137,
+          "tie_count": 0
+        }
+      },
+      "hybrid": {
+        "reciprocal_rank": {
+          "mean_difference": 0.048792270531400964,
+          "lower_count": 26,
+          "higher_count": 43,
+          "tie_count": 69
+        },
+        "complete_group": {
+          "mean_difference": 0.06521739130434782,
+          "lower_count": 6,
+          "higher_count": 15,
+          "tie_count": 117
+        },
+        "utility": {
+          "mean_difference": 0.19975600598606677,
+          "lower_count": 26,
+          "higher_count": 112,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -12.290326086956522,
+          "lower_count": 138,
+          "higher_count": 0,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 43,
+    "reciprocal_rank_tied": 25,
+    "complete_evidence_unique": 15,
+    "complete_evidence_tied": 73,
+    "quality_first_unique": 57,
+    "quality_first_tied": 1,
+    "quality_cost_utility_unique": 57,
+    "quality_cost_utility_tied": 0
+  },
+  {
+    "scope": "all_training",
+    "n": 138,
+    "method": "hybrid",
+    "pareto_count": 17,
+    "mean_rr": 0.3367149758454106,
+    "complete_group_rate": 0.45652173913043476,
+    "mean_partial_coverage": 0.5274499883207368,
+    "mean_utility": 0.9237711946434601,
+    "mean_saved_backend_calls": 2,
+    "median_saved_retrieval_ms": 31.3402,
+    "pairwise_comparisons": {
+      "dense": {
+        "reciprocal_rank": {
+          "mean_difference": 0.14227053140096618,
+          "lower_count": 4,
+          "higher_count": 52,
+          "tie_count": 82
+        },
+        "complete_group": {
+          "mean_difference": 0.18115942028985507,
+          "lower_count": 1,
+          "higher_count": 26,
+          "tie_count": 111
+        },
+        "utility": {
+          "mean_difference": 0.35708017774825324,
+          "lower_count": 81,
+          "higher_count": 57,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 21.09883695652174,
+          "lower_count": 0,
+          "higher_count": 138,
+          "tie_count": 0
+        }
+      },
+      "bm25": {
+        "reciprocal_rank": {
+          "mean_difference": -0.048792270531400964,
+          "lower_count": 43,
+          "higher_count": 26,
+          "tie_count": 69
+        },
+        "complete_group": {
+          "mean_difference": -0.06521739130434782,
+          "lower_count": 15,
+          "higher_count": 6,
+          "tie_count": 117
+        },
+        "utility": {
+          "mean_difference": -0.19975600598606677,
+          "lower_count": 112,
+          "higher_count": 26,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 12.290326086956522,
+          "lower_count": 0,
+          "higher_count": 138,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 17,
+    "reciprocal_rank_tied": 31,
+    "complete_evidence_unique": 3,
+    "complete_evidence_tied": 76,
+    "quality_first_unique": 17,
+    "quality_first_tied": 0,
+    "quality_cost_utility_unique": 17,
+    "quality_cost_utility_tied": 0
+  },
+  {
+    "scope": "informative_training",
+    "n": 95,
+    "method": "dense",
+    "pareto_count": 95,
+    "mean_rr": 0.2824561403508772,
+    "complete_group_rate": 0.4,
+    "mean_partial_coverage": 0.4618669157516887,
+    "mean_utility": 0.8512312708583005,
+    "mean_saved_backend_calls": 1,
+    "median_saved_retrieval_ms": 11.7064,
+    "pairwise_comparisons": {
+      "bm25": {
+        "reciprocal_rank": {
+          "mean_difference": -0.2775438596491228,
+          "lower_count": 57,
+          "higher_count": 16,
+          "tie_count": 22
+        },
+        "complete_group": {
+          "mean_difference": -0.35789473684210527,
+          "lower_count": 38,
+          "higher_count": 4,
+          "tie_count": 53
+        },
+        "utility": {
+          "mean_difference": -0.8130340247930122,
+          "lower_count": 63,
+          "higher_count": 32,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -8.63932105263158,
+          "lower_count": 95,
+          "higher_count": 0,
+          "tie_count": 0
+        }
+      },
+      "hybrid": {
+        "reciprocal_rank": {
+          "mean_difference": -0.20666666666666667,
+          "lower_count": 52,
+          "higher_count": 4,
+          "tie_count": 39
+        },
+        "complete_group": {
+          "mean_difference": -0.2631578947368421,
+          "lower_count": 26,
+          "higher_count": 1,
+          "tie_count": 68
+        },
+        "utility": {
+          "mean_difference": -0.5513125582027257,
+          "lower_count": 57,
+          "higher_count": 38,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -20.6738,
+          "lower_count": 95,
+          "higher_count": 0,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 4,
+    "reciprocal_rank_tied": 22,
+    "complete_evidence_unique": 1,
+    "complete_evidence_tied": 53,
+    "quality_first_unique": 20,
+    "quality_first_tied": 1,
+    "quality_cost_utility_unique": 21,
+    "quality_cost_utility_tied": 0
+  },
+  {
+    "scope": "informative_training",
+    "n": 95,
+    "method": "bm25",
+    "pareto_count": 63,
+    "mean_rr": 0.56,
+    "complete_group_rate": 0.7578947368421053,
+    "mean_partial_coverage": 0.8343364144605202,
+    "mean_utility": 1.6642652956513126,
+    "mean_saved_backend_calls": 1,
+    "median_saved_retrieval_ms": 18.448,
+    "pairwise_comparisons": {
+      "dense": {
+        "reciprocal_rank": {
+          "mean_difference": 0.2775438596491228,
+          "lower_count": 16,
+          "higher_count": 57,
+          "tie_count": 22
+        },
+        "complete_group": {
+          "mean_difference": 0.35789473684210527,
+          "lower_count": 4,
+          "higher_count": 38,
+          "tie_count": 53
+        },
+        "utility": {
+          "mean_difference": 0.8130340247930122,
+          "lower_count": 32,
+          "higher_count": 63,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 8.63932105263158,
+          "lower_count": 0,
+          "higher_count": 95,
+          "tie_count": 0
+        }
+      },
+      "hybrid": {
+        "reciprocal_rank": {
+          "mean_difference": 0.07087719298245614,
+          "lower_count": 26,
+          "higher_count": 43,
+          "tie_count": 26
+        },
+        "complete_group": {
+          "mean_difference": 0.09473684210526316,
+          "lower_count": 6,
+          "higher_count": 15,
+          "tie_count": 74
+        },
+        "utility": {
+          "mean_difference": 0.2617214665902865,
+          "lower_count": 26,
+          "higher_count": 69,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": -12.034478947368422,
+          "lower_count": 95,
+          "higher_count": 0,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 43,
+    "reciprocal_rank_tied": 25,
+    "complete_evidence_unique": 15,
+    "complete_evidence_tied": 73,
+    "quality_first_unique": 57,
+    "quality_first_tied": 1,
+    "quality_cost_utility_unique": 57,
+    "quality_cost_utility_tied": 0
+  },
+  {
+    "scope": "informative_training",
+    "n": 95,
+    "method": "hybrid",
+    "pareto_count": 17,
+    "mean_rr": 0.48912280701754385,
+    "complete_group_rate": 0.6631578947368421,
+    "mean_partial_coverage": 0.7661905093501229,
+    "mean_utility": 1.4025438290610264,
+    "mean_saved_backend_calls": 2,
+    "median_saved_retrieval_ms": 30.3201,
+    "pairwise_comparisons": {
+      "dense": {
+        "reciprocal_rank": {
+          "mean_difference": 0.20666666666666667,
+          "lower_count": 4,
+          "higher_count": 52,
+          "tie_count": 39
+        },
+        "complete_group": {
+          "mean_difference": 0.2631578947368421,
+          "lower_count": 1,
+          "higher_count": 26,
+          "tie_count": 68
+        },
+        "utility": {
+          "mean_difference": 0.5513125582027257,
+          "lower_count": 38,
+          "higher_count": 57,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 20.6738,
+          "lower_count": 0,
+          "higher_count": 95,
+          "tie_count": 0
+        }
+      },
+      "bm25": {
+        "reciprocal_rank": {
+          "mean_difference": -0.07087719298245614,
+          "lower_count": 43,
+          "higher_count": 26,
+          "tie_count": 26
+        },
+        "complete_group": {
+          "mean_difference": -0.09473684210526316,
+          "lower_count": 15,
+          "higher_count": 6,
+          "tie_count": 74
+        },
+        "utility": {
+          "mean_difference": -0.2617214665902865,
+          "lower_count": 69,
+          "higher_count": 26,
+          "tie_count": 0
+        },
+        "retrieval_ms": {
+          "mean_difference": 12.034478947368422,
+          "lower_count": 0,
+          "higher_count": 95,
+          "tie_count": 0
+        }
+      }
+    },
+    "reciprocal_rank_unique": 17,
+    "reciprocal_rank_tied": 31,
+    "complete_evidence_unique": 3,
+    "complete_evidence_tied": 76,
+    "quality_first_unique": 17,
+    "quality_first_tied": 0,
+    "quality_cost_utility_unique": 17,
+    "quality_cost_utility_tied": 0
+  }
+]

@@ -1,0 +1,1336 @@
+{
+  "schema_version": 1,
+  "candidate_manifest_sha256": "05f47cac79fae4a3481da739e457c7f93f924293813b2afb6681bfe991adc809",
+  "records": {
+    "acl26:2026.acl-long.38": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+      "file_bytes": 1559374,
+      "page_count": 11,
+      "usable_page_count": 11,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 45067,
+        "words": 7221,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 72,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.38.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-38-fastv-rag-towards-fast-and-fine-grained.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl26:2026.acl-long.103": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "c4ea4f45ba0f631270286f43c1f435f52554c16925f89cd248c27dbf6486ddc6",
+      "file_bytes": 838975,
+      "page_count": 18,
+      "usable_page_count": 18,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 65439,
+        "words": 10634,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 107,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.103.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-103-chatr1-reinforcement-learning-for-conversational-reas.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl26:2026.acl-long.177": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "8c2401d80a1901839efdd0d9a43316e86557b9f8ae790318b1c66ab990efb2d1",
+      "file_bytes": 2360990,
+      "page_count": 29,
+      "usable_page_count": 29,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 113544,
+        "words": 18968,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 183,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.177.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-177-universalrag-retrieval-augmented-generation-over-corp.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl26:2026.acl-long.189": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "d418fbd6fdac7686d5bfbbd7ea11f5fa8d40132f5c8e7d14fccedce583183195",
+      "file_bytes": 16596643,
+      "page_count": 31,
+      "usable_page_count": 31,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 108338,
+        "words": 17640,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 1
+      },
+      "warning_counts": {
+        "metadata_or_references": 1
+      },
+      "estimated_chunks": 176,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.189.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-189-disco-rag-discourse-aware-retrieval-augmented-generat.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl26:2026.acl-long.282": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "9d146239cef435dc5dc392f4be97a5f5b997fbc1bdd996fe003e0d1bfec8ffd0",
+      "file_bytes": 3035082,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 60834,
+        "words": 9683,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 99,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.282.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-282-citeguard-faithful-citation-attribution-for-llms-via.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl26:2026.acl-long.445": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "82b75d829d180af00167aab73b01fc2af2a06b2fce73f11383a760fada32a5d5",
+      "file_bytes": 3767008,
+      "page_count": 20,
+      "usable_page_count": 20,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 70787,
+        "words": 11077,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 115,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2026.acl-long.445.pdf",
+      "local_path": "source/pdfs/acl26-2026-acl-long-445-trace-traversal-retrieval-augmented-chain-of-evidence.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl25:2025.emnlp-main.33": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "b99a4257559ffbad5c8e999c0d3c2dfb4f02909d4fb95a52bb36b95182bb334d",
+      "file_bytes": 1221764,
+      "page_count": 20,
+      "usable_page_count": 20,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 82393,
+        "words": 13267,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 132,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2025.emnlp-main.33.pdf",
+      "local_path": "source/pdfs/acl25-2025-emnlp-main-33-training-a-utility-based-retriever-through-shared.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl25:2025.emnlp-main.95": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "9297ee320ab3407cfea09c2f5fa07df9ac69a0a573ab4b6e83426f066a350825",
+      "file_bytes": 635025,
+      "page_count": 29,
+      "usable_page_count": 29,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 84430,
+        "words": 14544,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 139,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2025.emnlp-main.95.pdf",
+      "local_path": "source/pdfs/acl25-2025-emnlp-main-95-unstructured-evidence-attribution-for-long-context-qu.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "acl25:2025.emnlp-main.365": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "00be7a5f44ed4b726668861dddca97875127abbdaed1083bf8b2a6ba1df86452",
+      "file_bytes": 31605692,
+      "page_count": 15,
+      "usable_page_count": 15,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 48556,
+        "words": 8101,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {
+        "short_text": 2
+      },
+      "estimated_chunks": 81,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://aclanthology.org/2025.emnlp-main.365.pdf",
+      "local_path": "source/pdfs/acl25-2025-emnlp-main-365-infogain-rag-boosting-retrieval-augmented-generation-.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ragrouter:ragrouter": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+      "file_bytes": 2758491,
+      "page_count": 40,
+      "usable_page_count": 39,
+      "extraction_status": "partial",
+      "text_statistics": {
+        "characters": 125659,
+        "words": 22456,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 1,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {
+        "pdf_partial": 1,
+        "poor_extraction": 1
+      },
+      "estimated_chunks": 187,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://arxiv.org/pdf/2602.00296",
+      "local_path": "source/pdfs/ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:abbahaddou25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "28d7101a7886bdcf615fc7358c8e184d6a2a2f362105c684f89c35f4707787c3",
+      "file_bytes": 606987,
+      "page_count": 24,
+      "usable_page_count": 24,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 89533,
+        "words": 15801,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 145,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/abbahaddou25a/abbahaddou25a.pdf",
+      "local_path": "source/pdfs/ml25-abbahaddou25a-graph-neural-network-generalization-with-gaussian-mix.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:agarwal25c": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "17cef5b7e5f321c35389957edb2f6cf0409246c6afaeaf0ba7d19e0668e2caff",
+      "file_bytes": 919474,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 66526,
+        "words": 11333,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 106,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/agarwal25c/agarwal25c.pdf",
+      "local_path": "source/pdfs/ml25-agarwal25c-fedecado-a-dynamical-system-model-of-federated.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:alkhouri25b": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "7a760abcc761e7dcfd2322a7ad21143de831486109aaada381171d2ac036e47f",
+      "file_bytes": 7953203,
+      "page_count": 31,
+      "usable_page_count": 31,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 108249,
+        "words": 20192,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 174,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/alkhouri25b/alkhouri25b.pdf",
+      "local_path": "source/pdfs/ml25-alkhouri25b-sitcom-step-wise-triple-consistent-diffusion-sampling.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:arad25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "ed9c0354f1bd66ab1d3ebb6ac0b09e7bde40c2ec5f654a433f86b501e5ecdd45",
+      "file_bytes": 1511637,
+      "page_count": 30,
+      "usable_page_count": 29,
+      "extraction_status": "partial",
+      "text_statistics": {
+        "characters": 76140,
+        "words": 13715,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 1,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {
+        "pdf_partial": 1,
+        "poor_extraction": 1
+      },
+      "estimated_chunks": 119,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/arad25a/arad25a.pdf",
+      "local_path": "source/pdfs/ml25-arad25a-improving-multi-class-calibration-through-normalizati.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:areces25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "aa5a0f9f379a7ac8ebbafe472c05d3ddc7a64c5a86e146a91658e13fc4301c79",
+      "file_bytes": 748260,
+      "page_count": 46,
+      "usable_page_count": 46,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 126327,
+        "words": 25295,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 206,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/areces25a/areces25a.pdf",
+      "local_path": "source/pdfs/ml25-areces25a-online-conformal-prediction-via-online-optimization.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:busbridge25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+      "file_bytes": 5075371,
+      "page_count": 69,
+      "usable_page_count": 68,
+      "extraction_status": "partial",
+      "text_statistics": {
+        "characters": 249449,
+        "words": 42982,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 1,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {
+        "pdf_partial": 1,
+        "poor_extraction": 1
+      },
+      "estimated_chunks": 399,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/busbridge25a/busbridge25a.pdf",
+      "local_path": "source/pdfs/ml25-busbridge25a-distillation-scaling-laws.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:buitrago25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "92392f4dc10de41ef02e2a624f0243d4bbeb1ff988426e03d43f96b95f8498ee",
+      "file_bytes": 1262057,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 69330,
+        "words": 11460,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 112,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/buitrago25a/buitrago25a.pdf",
+      "local_path": "source/pdfs/ml25-buitrago25a-understanding-and-improving-length-generalization-in-.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:chavhan25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+      "file_bytes": 18441031,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 62310,
+        "words": 10622,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 100,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chavhan25a/chavhan25a.pdf",
+      "local_path": "source/pdfs/ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:fuhrer25a": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "0b77ee7b627abbd5c06afc08c52f034a39d9a5415d9bdd148b3f824999ff5f3d",
+      "file_bytes": 3463655,
+      "page_count": 26,
+      "usable_page_count": 26,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 84388,
+        "words": 14070,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 137,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/fuhrer25a/fuhrer25a.pdf",
+      "local_path": "source/pdfs/ml25-fuhrer25a-gradient-boosting-reinforcement-learning.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "ml25:gao25i": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "1ea2387c89a1af5d501370732f5d128ac61a3c48a3b4770da887605699fc80f8",
+      "file_bytes": 692387,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 64453,
+        "words": 11522,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 0
+      },
+      "warning_counts": {},
+      "estimated_chunks": 103,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gao25i/gao25i.pdf",
+      "local_path": "source/pdfs/ml25-gao25i-model-uncertainty-quantification-by-conformal-predict.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:diaa": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "b7f9b860753b5a76f6aa8c4fa5072022c35cfe7dc3a610130eba3a0f31274a18",
+      "file_bytes": 674836,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 90672,
+        "words": 15671,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 144,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-diaa.pdf",
+      "local_path": "source/pdfs/security25-diaa-fastlloyd-federated-accurate-secure-and-tunable-k.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:he-xingyu": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "ce72fa4f5b6e41ede1b4ad7e819b40e5dcff733df84bd6a8283eca31d14fbb5b",
+      "file_bytes": 1014255,
+      "page_count": 18,
+      "usable_page_count": 18,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 74280,
+        "words": 13310,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 119,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-he-xingyu.pdf",
+      "local_path": "source/pdfs/security25-he-xingyu-addressing-sensitivity-distinction-in-local-different.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:fang": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "a387b0979e2eb5d95ff1da1ac59ed1fbaddbebd1d4c30405036110fa91a3d68e",
+      "file_bytes": 613938,
+      "page_count": 18,
+      "usable_page_count": 18,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 66775,
+        "words": 11970,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 107,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-fang.pdf",
+      "local_path": "source/pdfs/security25-fang-further-study-on-frequency-estimation-under-local.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:agarwal-shubham": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+      "file_bytes": 1059260,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 107084,
+        "words": 16644,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 173,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-agarwal-shubham.pdf",
+      "local_path": "source/pdfs/security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:liu-yuxin": {
+      "status": "failed",
+      "reason": "Empty PDF or response size exceeded the configured limit",
+      "attempted_on": "2026-12-05"
+    },
+    "security25:wang-zhiqiang": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "0e6a0b4b94f56aff2614bc2a7a55ec9e4442729bdb3a56e6f6d27f7ce9aac35a",
+      "file_bytes": 9376629,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 83187,
+        "words": 13068,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 133,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-wang-zhiqiang.pdf",
+      "local_path": "source/pdfs/security25-wang-zhiqiang-task-oriented-training-data-privacy-protection-for.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:hausladen": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+      "file_bytes": 1181604,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 96966,
+        "words": 16578,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 154,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-hausladen.pdf",
+      "local_path": "source/pdfs/security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:netter": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+      "file_bytes": 866600,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 91819,
+        "words": 14645,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 146,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-netter.pdf",
+      "local_path": "source/pdfs/security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:song-lushan": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "778d9f4ddadf3cb476be6ae7d50877d8f749a67a51748e1d66c4bd10e1fdcea7",
+      "file_bytes": 5833953,
+      "page_count": 21,
+      "usable_page_count": 18,
+      "extraction_status": "partial",
+      "text_statistics": {
+        "characters": 93087,
+        "words": 16815,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 3,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2,
+        "pdf_partial": 1,
+        "poor_extraction": 3
+      },
+      "estimated_chunks": 128,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-song-lushan.pdf",
+      "local_path": "source/pdfs/security25-song-lushan-suda-an-efficient-and-secure-unbalanced-data.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:zhang-jingmiao": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+      "file_bytes": 1199767,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 85671,
+        "words": 13914,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 137,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-zhang-jingmiao.pdf",
+      "local_path": "source/pdfs/security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:chang": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+      "file_bytes": 1413547,
+      "page_count": 20,
+      "usable_page_count": 20,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 95572,
+        "words": 14832,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 6
+      },
+      "warning_counts": {
+        "metadata_or_references": 6
+      },
+      "estimated_chunks": 151,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-chang.pdf",
+      "local_path": "source/pdfs/atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:barcelona-pons": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+      "file_bytes": 1631450,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 90853,
+        "words": 14305,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 145,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-barcelona-pons.pdf",
+      "local_path": "source/pdfs/atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:fan": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+      "file_bytes": 608297,
+      "page_count": 11,
+      "usable_page_count": 11,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 45577,
+        "words": 7031,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 72,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-fan.pdf",
+      "local_path": "source/pdfs/atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:qiu": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+      "file_bytes": 1282164,
+      "page_count": 16,
+      "usable_page_count": 16,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 73028,
+        "words": 12708,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 116,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-qiu.pdf",
+      "local_path": "source/pdfs/atc25-qiu-hotrap-hot-record-retention-and-promotion-for.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:pan": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "0375c37c501e3345856c37aa30365d25c7c96eef938dc93ec1bb95a664511f0c",
+      "file_bytes": 2297992,
+      "page_count": 16,
+      "usable_page_count": 16,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 71142,
+        "words": 11524,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 115,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-pan.pdf",
+      "local_path": "source/pdfs/atc25-pan-solfs-an-operation-log-versioning-file-system.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:huang-rongji": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "df482e5c77108fb07fbe15ec3c6886accaa171fc512a6fb1cbaf08952a29e1f1",
+      "file_bytes": 6820866,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 104263,
+        "words": 18077,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 166,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-huang-rongji.pdf",
+      "local_path": "source/pdfs/atc25-huang-rongji-chitu-avoiding-unnecessary-fallback-in-byzantine-cons.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:lu": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+      "file_bytes": 5031109,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 84165,
+        "words": 14428,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 135,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-lu.pdf",
+      "local_path": "source/pdfs/atc25-lu-fast-distributed-transactions-for-rdma-based-disaggre.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:dong": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "ae622417032d8e8d12d835bed040de5bb2a0ec07350e3e7c1493ee41f6a5b729",
+      "file_bytes": 655553,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 80853,
+        "words": 12932,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 129,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-dong.pdf",
+      "local_path": "source/pdfs/atc25-dong-understanding-and-detecting-fail-slow-hardware-failur.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:lian": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+      "file_bytes": 2591364,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 80685,
+        "words": 12295,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 129,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-lian.pdf",
+      "local_path": "source/pdfs/atc25-lian-universal-checkpointing-a-flexible-and-efficient-dist.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "atc25:zhao-jianjun": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+      "file_bytes": 1314829,
+      "page_count": 18,
+      "usable_page_count": 18,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 86584,
+        "words": 13321,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 138,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/atc25-zhao-jianjun.pdf",
+      "local_path": "source/pdfs/atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:chen-jiayi": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "9d2ab570c9efc03f148cab982f02241604e9c00930f5afe6a4928884c68b76b7",
+      "file_bytes": 6242264,
+      "page_count": 19,
+      "usable_page_count": 19,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 85829,
+        "words": 13365,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 134,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-chen-jiayi.pdf",
+      "local_path": "source/pdfs/nsdi26-chen-jiayi-unum-a-new-framework-for-network-control.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:guo-fengqian": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+      "file_bytes": 1915589,
+      "page_count": 22,
+      "usable_page_count": 22,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 100097,
+        "words": 16638,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 158,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-guo-fengqian.pdf",
+      "local_path": "source/pdfs/nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:miao": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+      "file_bytes": 1450433,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 83505,
+        "words": 13086,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 132,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-miao.pdf",
+      "local_path": "source/pdfs/nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:liu-jia": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "e681c36244eb98a7edd0fb29f2e57433f16c2cec3b0e7ce3398ccbc6dab3e60b",
+      "file_bytes": 7630938,
+      "page_count": 15,
+      "usable_page_count": 15,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 68406,
+        "words": 11418,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 109,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-liu-jia.pdf",
+      "local_path": "source/pdfs/nsdi26-liu-jia-decoding-rssi-compression-in-rfid-dynamic-rcs.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:fan": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+      "file_bytes": 1987632,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 103641,
+        "words": 16634,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 164,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-fan.pdf",
+      "local_path": "source/pdfs/nsdi26-fan-bifrost-alibaba-s-next-generation-vpc-network.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:chen-xiang": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "e8d936e900975fbdb1b90acdf8b787c4db3a79bacf61684f4cc9ede864ed1a52",
+      "file_bytes": 1491161,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 85059,
+        "words": 14267,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 136,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-chen-xiang.pdf",
+      "local_path": "source/pdfs/nsdi26-chen-xiang-sketchpipe-toward-accurate-sketch-based-network-measu.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:lei-syncwise": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+      "file_bytes": 5686561,
+      "page_count": 18,
+      "usable_page_count": 18,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 90789,
+        "words": 15107,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 145,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-lei-syncwise.pdf",
+      "local_path": "source/pdfs/nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:lee": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+      "file_bytes": 5503289,
+      "page_count": 20,
+      "usable_page_count": 20,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 91000,
+        "words": 14786,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 4
+      },
+      "warning_counts": {
+        "metadata_or_references": 4
+      },
+      "estimated_chunks": 144,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-lee.pdf",
+      "local_path": "source/pdfs/nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:kataria": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "2cde7658a9de2725496d9a3ef969ebca695b52557a1d556a716aca56cd13c924",
+      "file_bytes": 780825,
+      "page_count": 15,
+      "usable_page_count": 15,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 74558,
+        "words": 11697,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 2
+      },
+      "warning_counts": {
+        "metadata_or_references": 2
+      },
+      "estimated_chunks": 118,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-kataria.pdf",
+      "local_path": "source/pdfs/nsdi26-kataria-learning-to-tune-optical-wans-a-field.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "nsdi26:mishra": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "20e476688e39344900a9508aec1b890050a8c6211a27f01c4a6a9f6e3e4c5a6e",
+      "file_bytes": 1192339,
+      "page_count": 17,
+      "usable_page_count": 17,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 76133,
+        "words": 12668,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 3
+      },
+      "warning_counts": {
+        "metadata_or_references": 3
+      },
+      "estimated_chunks": 122,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/nsdi26-mishra.pdf",
+      "local_path": "source/pdfs/nsdi26-mishra-managing-congestion-control-heterogeneity-on-the-inte.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    },
+    "security25:xie": {
+      "status": "accepted",
+      "reason": null,
+      "duplicate_status": "unique_bytes",
+      "sha256": "1af6d752087a45fde654dd906158bc59fafe5a58b33e80a20481de1d1e9a0bb1",
+      "file_bytes": 481441,
+      "page_count": 21,
+      "usable_page_count": 21,
+      "extraction_status": "ok",
+      "text_statistics": {
+        "characters": 101005,
+        "words": 16369,
+        "empty_pages": 0,
+        "image_only_pages": 0,
+        "poor_extraction_pages": 0,
+        "metadata_or_reference_pages": 5
+      },
+      "warning_counts": {
+        "metadata_or_references": 5
+      },
+      "estimated_chunks": 158,
+      "origin": "downloaded",
+      "resolved_pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-xie.pdf",
+      "local_path": "source/pdfs/security25-xie-evaluating-privacy-policies-under-modern-privacy-laws.pdf",
+      "acquired_on": "2026-12-05",
+      "validated_on": "2026-12-05"
+    }
+  }
+}

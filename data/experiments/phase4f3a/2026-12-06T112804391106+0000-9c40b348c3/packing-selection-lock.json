@@ -1,0 +1,107 @@
+{
+  "selected_profile": "sticky-diversity-v2",
+  "rule": [
+    "Maximize complete group coverage on the 138 eligible training cases.",
+    "Then maximize mean best-group annotated span fraction, then minimize mean serialized characters.",
+    "Exact ties use the declared packer order. Validation observes original and the locked winner once."
+  ],
+  "training_summaries": [
+    {
+      "profile": "phase4bc-interleave-v1",
+      "partition": "train",
+      "n": 138,
+      "complete_count": 87,
+      "mean_complete": 0.6304347826086957,
+      "mean_fraction": 0.6985130101860576,
+      "mean_context_items": 12,
+      "mean_context_characters": 14462.920289855072,
+      "mean_context_estimated_tokens": 3616.144927536232,
+      "pack_wall_ms": {
+        "n": 414,
+        "mean": 0.761765458937198,
+        "median": 0.40275,
+        "sample_sd": 3.2892275495438312,
+        "p95": 1.5174750000000001,
+        "min": 0.127,
+        "max": 66.5803
+      },
+      "backend_calls_in_recorded_path": 552,
+      "provably_avoidable_backend_calls": 0,
+      "exact_payload_repeat_requests": 5,
+      "archived_context_order_matches": 414
+    },
+    {
+      "profile": "preserve-context-v2",
+      "partition": "train",
+      "n": 138,
+      "complete_count": 85,
+      "mean_complete": 0.6159420289855072,
+      "mean_fraction": 0.6840202565628691,
+      "mean_context_items": 12,
+      "mean_context_characters": 14449.753623188406,
+      "mean_context_estimated_tokens": 3612.81884057971,
+      "pack_wall_ms": {
+        "n": 414,
+        "mean": 0.6347512077294686,
+        "median": 0.41885,
+        "sample_sd": 0.6188322650659656,
+        "p95": 1.540335,
+        "min": 0.1321,
+        "max": 6.2424
+      },
+      "backend_calls_in_recorded_path": 552,
+      "provably_avoidable_backend_calls": 150,
+      "exact_payload_repeat_requests": 75,
+      "archived_context_order_matches": 188
+    },
+    {
+      "profile": "rank-diversity-v2",
+      "partition": "train",
+      "n": 138,
+      "complete_count": 87,
+      "mean_complete": 0.6304347826086957,
+      "mean_fraction": 0.6985130101860576,
+      "mean_context_items": 12,
+      "mean_context_characters": 14459.833333333334,
+      "mean_context_estimated_tokens": 3615.340579710145,
+      "pack_wall_ms": {
+        "n": 414,
+        "mean": 0.8118282608695652,
+        "median": 0.49455,
+        "sample_sd": 0.8395318463089675,
+        "p95": 2.0586249999999997,
+        "min": 0.1465,
+        "max": 6.4781
+      },
+      "backend_calls_in_recorded_path": 552,
+      "provably_avoidable_backend_calls": 0,
+      "exact_payload_repeat_requests": 5,
+      "archived_context_order_matches": 267
+    },
+    {
+      "profile": "sticky-diversity-v2",
+      "partition": "train",
+      "n": 138,
+      "complete_count": 87,
+      "mean_complete": 0.6304347826086957,
+      "mean_fraction": 0.6985130101860576,
+      "mean_context_items": 12,
+      "mean_context_characters": 14459.04347826087,
+      "mean_context_estimated_tokens": 3615.1376811594205,
+      "pack_wall_ms": {
+        "n": 414,
+        "mean": 0.7929635265700483,
+        "median": 0.47665,
+        "sample_sd": 0.8643591056856647,
+        "p95": 2.004085,
+        "min": 0.1445,
+        "max": 6.6828
+      },
+      "backend_calls_in_recorded_path": 552,
+      "provably_avoidable_backend_calls": 0,
+      "exact_payload_repeat_requests": 7,
+      "archived_context_order_matches": 170
+    }
+  ],
+  "validation_selected_using_outcomes": false
+}

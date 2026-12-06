@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Test discovery and mocks use the Python 3.12 standard library.
+# pip is the local development environment inspection and provisioning tool.
+pip==26.2.1

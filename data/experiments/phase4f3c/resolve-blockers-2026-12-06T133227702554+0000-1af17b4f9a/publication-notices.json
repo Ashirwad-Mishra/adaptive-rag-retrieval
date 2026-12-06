@@ -1,0 +1,191 @@
+{
+  "doc-v1:11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4": {
+    "title": "BLADE: Adaptive Wi-Fi Contention Control for Next-Generation Real-Time Communication",
+    "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/guo-fengqian",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-guo-fengqian-blade-adaptive-wi-fi-contention-control-for.pdf",
+    "bound_pdf_sha256": "11a04d8066d50ac52fc9b218cb996b685ad6affef10deb765e644cc0878dc8d4",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 22
+  },
+  "doc-v1:206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565": {
+    "title": "Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/chang",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-chang-poby-smartnic-accelerated-image-provisioning-for-cold.pdf",
+    "bound_pdf_sha256": "206d9f8e9b65905dfe74755ee4e4bf25fde798c1237a270c8372cdd489053565",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 15
+  },
+  "doc-v1:2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880": {
+    "title": "FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation",
+    "publisher_listing": "https://aclanthology.org/2026.acl-long.38/",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/acl26-2026-acl-long-38-fastv-rag-towards-fast-and-fine-grained.pdf",
+    "bound_pdf_sha256": "2b6ec73c6d0ba72520f3513da8b315dabe00b40df0b9e12f75330d9501aef880",
+    "archived_rights": "CC BY 4.0 for ACL materials; third-party rights may differ",
+    "first_two_pdf_pages_notices": [
+      "©2026 Association for Computational Linguistics"
+    ],
+    "public_url_references_on_first_two_pages": [
+      "https://github.com/FastVRAG/FastV-RAG"
+    ],
+    "blocked_span_count": 1
+  },
+  "doc-v1:40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69": {
+    "title": "MirrorNet: High-fidelity and Scalable Network Emulation for Software-defined WAN",
+    "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/miao",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-miao-mirrornet-high-fidelity-and-scalable-network-emulatio.pdf",
+    "bound_pdf_sha256": "40552d24e47b198ec49cbec5c9187639cdc7f5d63a53d7d12f81045d00b0ab69",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 11
+  },
+  "doc-v1:8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d": {
+    "title": "GPREEMPT: GPU Preemptive Scheduling Made General and Efficient",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/fan",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-fan-gpreempt-gpu-preemptive-scheduling-made-general-and.pdf",
+    "bound_pdf_sha256": "8bb9162e939041d837a1bc6272ab2d078b9f3fb4a752a49c9660baf4e5f64a1d",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 15
+  },
+  "doc-v1:91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0": {
+    "title": "Burst Computing: Quick, Sudden, Massively Parallel Processing on Serverless Resources",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/barcelona-pons",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-barcelona-pons-burst-computing-quick-sudden-massively-parallel-proce.pdf",
+    "bound_pdf_sha256": "91c60da4f9702c9dc794efef8bfa2225f1f16f5199dd41232fcaf9fe9c5d50f0",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 12
+  },
+  "doc-v1:a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12": {
+    "title": "\"I have no idea how to make it safer\": Studying Security and Privacy Mindsets of Browser Extension Developers",
+    "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/agarwal-shubham",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-agarwal-shubham-i-have-no-idea-how-to-make.pdf",
+    "bound_pdf_sha256": "a6d0f5cd1b08be00678a1f7923cf004a6f8b975b9f0b3a3d6a450518d3ffcb12",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 17
+  },
+  "doc-v1:a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d": {
+    "title": "Fast Distributed Transactions for RDMA-based Disaggregated Memory",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/lu",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-lu-fast-distributed-transactions-for-rdma-based-disaggre.pdf",
+    "bound_pdf_sha256": "a876c879cf93008f225796cb2252f0a38e8b13ea1310272657f716c78b17914d",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 1
+  },
+  "doc-v1:aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f": {
+    "title": "Bifrost: Alibaba's Next-Generation VPC Network with High-Performance Multipath Reliable Transport",
+    "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/fan",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-fan-bifrost-alibaba-s-next-generation-vpc-network.pdf",
+    "bound_pdf_sha256": "aa8093d5ec4ff91160a63832a6fe7a8d342fff88668820744c48fdaa15d2ee1f",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 1
+  },
+  "doc-v1:b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e": {
+    "title": "A Stakeholder-Based Framework to Highlight Tensions when Implementing Privacy Features",
+    "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/netter",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-netter-a-stakeholder-based-framework-to-highlight-tensions.pdf",
+    "bound_pdf_sha256": "b4c83503bbbd75084807ad915f06548731e4f6e7e0953f3695ad8fc32b353d7e",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 2
+  },
+  "doc-v1:c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f": {
+    "title": "Universal Checkpointing: A Flexible and Efficient Distributed Checkpointing System for Large-Scale DNN Training with Reconfigurable Parallelism",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/lian",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-lian-universal-checkpointing-a-flexible-and-efficient-dist.pdf",
+    "bound_pdf_sha256": "c70eedd045aac3d0d51f93842891761996bdfa6d38fb1b1c75803c6f7ad94b0f",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 1
+  },
+  "doc-v1:cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3": {
+    "title": "Towards High-Performance Transactional Stateful Serverless Workflows with Affinity-Aware Leasing",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/zhao-jianjun",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-zhao-jianjun-towards-high-performance-transactional-stateful-serve.pdf",
+    "bound_pdf_sha256": "cccfc17313037bc9da87bbf56412ef6923d0ad003048346f4197163c3d1e6cc3",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 9
+  },
+  "doc-v1:ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822": {
+    "title": "SyncWise: Error-Aware Time Synchronization for Reconfigurable Data Center Networks",
+    "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/lei-syncwise",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-lei-syncwise-syncwise-error-aware-time-synchronization-for-reconfi.pdf",
+    "bound_pdf_sha256": "ce2cd7f97842541ec5312f505d30652c584ae5104e0dc7ba4663906400561822",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 3
+  },
+  "doc-v1:cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6": {
+    "title": "SpeechGuard: Recoverable and Customizable Speech Privacy Protection",
+    "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-jingmiao",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-zhang-jingmiao-speechguard-recoverable-and-customizable-speech-priva.pdf",
+    "bound_pdf_sha256": "cec9a7cb1d3a147b839daf7530efd949a4121c9ca9c4c2c6125b2e0e803f27b6",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 6
+  },
+  "doc-v1:de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09": {
+    "title": "Websites' Global Privacy Control Compliance at Scale and over Time",
+    "publisher_listing": "https://www.usenix.org/conference/usenixsecurity25/presentation/hausladen",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/security25-hausladen-websites-global-privacy-control-compliance-at-scale.pdf",
+    "bound_pdf_sha256": "de22deab0c18299fa57e3e30307576ac7c0be2a84d4374a4902ba705ff332e09",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 13
+  },
+  "doc-v1:e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7": {
+    "title": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing",
+    "publisher_listing": "https://arxiv.org/abs/2602.00296",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/ragrouter-ragrouter-ragrouter-bench-a-dataset-and-benchmark-for.pdf",
+    "bound_pdf_sha256": "e2ba370d18438bc189b12dbed48918cc65cc817a836d90edd04f94f31b90d0d7",
+    "archived_rights": "arXiv nonexclusive distribution license; separate redistribution rights unverified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [
+      "https://arxiv.org/abs/2602.00296v2",
+      "https://github.com/ziqiwang0908/RAGRouter-Bench",
+      "https://huggingface.co/datasets/Chaplain0908/RAGRouter",
+      "https://huggingface.co/spaces/Chaplain0908/RAGRouter-Leaderboard"
+    ],
+    "blocked_span_count": 2
+  },
+  "doc-v1:f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f": {
+    "title": "HotRAP: Hot Record Retention and Promotion for LSM-trees with Tiered Storage",
+    "publisher_listing": "https://www.usenix.org/conference/atc25/presentation/qiu",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/atc25-qiu-hotrap-hot-record-retention-and-promotion-for.pdf",
+    "bound_pdf_sha256": "f14ad424c4347b19b7f429447bd9c1de6fc799d4cade91fd513d7f182abec00f",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 1
+  },
+  "doc-v1:ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a": {
+    "title": "QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity",
+    "publisher_listing": "https://www.usenix.org/conference/nsdi26/presentation/lee",
+    "bound_pdf": "data/benchmarks/academic-multidomain-v1/source/pdfs/nsdi26-lee-qcon-seamless-qoe-aware-5g-streaming-via.pdf",
+    "bound_pdf_sha256": "ff8f41b6a7730cd12ea49b2d407e2e72d940ab6b2931f1f3dbb6975e01ff794a",
+    "archived_rights": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "first_two_pdf_pages_notices": [],
+    "public_url_references_on_first_two_pages": [],
+    "blocked_span_count": 5
+  }
+}

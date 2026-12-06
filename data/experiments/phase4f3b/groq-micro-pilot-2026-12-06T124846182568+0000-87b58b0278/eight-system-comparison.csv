@@ -1,0 +1,9 @@
+system,planned_jobs,completed_jobs,answered,abstained,assessment_requests_http,escalated_jobs,retrieval_backend_calls,provider_attempts,valid_generated_outputs,generation_requests_http,valid_citation_identifiers,citation_identifiers_checked,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens_included_in_completion,requests_with_reported_usage,median_end_to_end_ms
+fixed_dense,2,2,0,2,0,0,2,2,2,2,0,0,5095,259,5354,111,2,1546.16
+fixed_bm25,2,2,1,1,0,0,2,2,2,2,1,1,4826,316,5142,122,2,20674.52
+fixed_hybrid,2,2,1,1,0,0,4,2,2,2,1,1,4965,259,5224,73,2,22548.4
+original_retrieval_aware,2,2,0,2,0,0,4,2,2,2,0,0,5021,273,5294,113,2,20094.59
+query_only,2,2,1,1,0,0,2,2,2,2,1,1,4826,306,5132,100,2,21613.1
+query_only_assessed,2,2,1,1,2,0,2,4,2,2,1,1,9750,764,10514,257,4,40040.47
+query_only_escalation,2,2,1,1,4,1,5,6,2,2,1,1,22445,1234,23679,353,6,91666.58
+query_only_strict_abstention,2,2,1,1,4,1,5,5,1,1,1,1,17471,1122,18593,304,5,74108.2

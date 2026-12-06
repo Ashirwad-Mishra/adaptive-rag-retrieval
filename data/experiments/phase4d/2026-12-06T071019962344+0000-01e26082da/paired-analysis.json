@@ -1,0 +1,552 @@
+[
+  {
+    "axis": "50-paper method",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      50,
+      "dense"
+    ],
+    "metric": "mrr",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.14307832422586522,
+    "wins": 69,
+    "ties": 108,
+    "losses": 6,
+    "bootstrap_95_ci": [
+      0.10619452662721893,
+      0.18100563063063063
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "50-paper method",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      50,
+      "dense"
+    ],
+    "metric": "span_complete_group",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": 0.17486338797814208,
+    "wins": 33,
+    "ties": 149,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      0.115852053915276,
+      0.2412223910248919
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "50-paper method",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      50,
+      "bm25"
+    ],
+    "metric": "mrr",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": -0.05018214936247723,
+    "wins": 34,
+    "ties": 93,
+    "losses": 56,
+    "bootstrap_95_ci": [
+      -0.11292822427690849,
+      0.01217875100875287
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "50-paper method",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      50,
+      "bm25"
+    ],
+    "metric": "span_complete_group",
+    "queries": 183,
+    "groups": 88,
+    "mean_difference": -0.06557377049180328,
+    "wins": 8,
+    "ties": 155,
+    "losses": 20,
+    "bootstrap_95_ci": [
+      -0.12027162539239622,
+      -0.010749828414550447
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "dense"
+    ],
+    "right": [
+      10,
+      "dense"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.005747126436781609,
+    "wins": 0,
+    "ties": 85,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.014285714285714285,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "dense"
+    ],
+    "right": [
+      10,
+      "dense"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.011494252873563218,
+    "wins": 0,
+    "ties": 86,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.0379746835443038,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "dense"
+    ],
+    "right": [
+      25,
+      "dense"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.0022988505747126436,
+    "wins": 0,
+    "ties": 86,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.00759493670886076,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "dense"
+    ],
+    "right": [
+      25,
+      "dense"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.011494252873563218,
+    "wins": 0,
+    "ties": 86,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.0379746835443038,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "dense"
+    ],
+    "right": [
+      10,
+      "dense"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.008045977011494253,
+    "wins": 0,
+    "ties": 84,
+    "losses": 3,
+    "bootstrap_95_ci": [
+      -0.020769662921348315,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "dense"
+    ],
+    "right": [
+      10,
+      "dense"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.022988505747126436,
+    "wins": 0,
+    "ties": 85,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.0759493670886076,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "bm25"
+    ],
+    "right": [
+      10,
+      "bm25"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.01149425287356322,
+    "wins": 5,
+    "ties": 75,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.03825163398692811,
+      0.015386904761904763
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "bm25"
+    ],
+    "right": [
+      10,
+      "bm25"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": 0.011494252873563218,
+    "wins": 2,
+    "ties": 84,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.024103732001175434,
+      0.05557511737089201
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "bm25"
+    ],
+    "right": [
+      25,
+      "bm25"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.014942528735632184,
+    "wins": 4,
+    "ties": 75,
+    "losses": 8,
+    "bootstrap_95_ci": [
+      -0.03725686274509804,
+      0.004506834420627525
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "bm25"
+    ],
+    "right": [
+      25,
+      "bm25"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.034482758620689655,
+    "wins": 1,
+    "ties": 82,
+    "losses": 4,
+    "bootstrap_95_ci": [
+      -0.07692307692307693,
+      0.012824675324675325
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "bm25"
+    ],
+    "right": [
+      10,
+      "bm25"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.026436781609195402,
+    "wins": 8,
+    "ties": 68,
+    "losses": 11,
+    "bootstrap_95_ci": [
+      -0.05908044395523757,
+      0.003988609291244788
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "bm25"
+    ],
+    "right": [
+      10,
+      "bm25"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.022988505747126436,
+    "wins": 2,
+    "ties": 81,
+    "losses": 4,
+    "bootstrap_95_ci": [
+      -0.06863590263691685,
+      0.038461538461538464
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "hybrid"
+    ],
+    "right": [
+      10,
+      "hybrid"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.006513409961685823,
+    "wins": 5,
+    "ties": 75,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.025882352941176474,
+      0.007835072685106623
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      25,
+      "hybrid"
+    ],
+    "right": [
+      10,
+      "hybrid"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.022988505747126436,
+    "wins": 0,
+    "ties": 85,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.06453366058906031,
+      0.0
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      25,
+      "hybrid"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": 0.010344827586206895,
+    "wins": 7,
+    "ties": 78,
+    "losses": 2,
+    "bootstrap_95_ci": [
+      -0.0025354042388088657,
+      0.028935763888888893
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      25,
+      "hybrid"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": 0,
+    "wins": 1,
+    "ties": 85,
+    "losses": 1,
+    "bootstrap_95_ci": [
+      -0.028050734312416552,
+      0.0353046218487395
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      10,
+      "hybrid"
+    ],
+    "metric": "mrr",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": 0.0038314176245210717,
+    "wins": 10,
+    "ties": 70,
+    "losses": 7,
+    "bootstrap_95_ci": [
+      -0.01928298560094035,
+      0.028360864218234666
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  },
+  {
+    "axis": "common corpus-size",
+    "left": [
+      50,
+      "hybrid"
+    ],
+    "right": [
+      10,
+      "hybrid"
+    ],
+    "metric": "span_complete_group",
+    "queries": 87,
+    "groups": 36,
+    "mean_difference": -0.022988505747126436,
+    "wins": 1,
+    "ties": 83,
+    "losses": 3,
+    "bootstrap_95_ci": [
+      -0.07058823529411765,
+      0.02197802197802198
+    ],
+    "seed": 42044,
+    "resamples": 1000,
+    "minimum_groups": 10
+  }
+]

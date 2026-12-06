@@ -1,0 +1,8 @@
+{
+  "questions": 250,
+  "semantic_contexts": 39,
+  "dense_cases": 21,
+  "exact_unique_source_units": 514,
+  "repeated_source_units": 63,
+  "human_judgments_added": 0
+}

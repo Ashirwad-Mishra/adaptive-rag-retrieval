@@ -1,0 +1,13 @@
+corpus,configuration,strategy,answerability,evaluation_status,n,empty_results,mean_retrieved,known_canonical_hits
+50,independent-top20-expanded-hybrid,bm25,partially_answerable,descriptive_only,4,0,20,0
+50,independent-top20-expanded-hybrid,bm25,unanswerable,descriptive_only,14,0,20,0
+50,independent-top20-expanded-hybrid,dense,partially_answerable,descriptive_only,4,0,20,0
+50,independent-top20-expanded-hybrid,dense,unanswerable,descriptive_only,14,0,20,0
+50,independent-top20-expanded-hybrid,hybrid,partially_answerable,descriptive_only,4,0,20,0
+50,independent-top20-expanded-hybrid,hybrid,unanswerable,descriptive_only,14,0,20,0
+50,independent-top5,bm25,partially_answerable,descriptive_only,4,0,5,0
+50,independent-top5,bm25,unanswerable,descriptive_only,14,0,5,0
+50,independent-top5,dense,partially_answerable,descriptive_only,4,0,5,0
+50,independent-top5,dense,unanswerable,descriptive_only,14,0,5,0
+50,independent-top5,hybrid,partially_answerable,descriptive_only,4,0,5,0
+50,independent-top5,hybrid,unanswerable,descriptive_only,14,0,5,0

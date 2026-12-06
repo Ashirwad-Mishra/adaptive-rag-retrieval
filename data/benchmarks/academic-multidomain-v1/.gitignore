@@ -1,0 +1,5 @@
+# Keep acquired PDFs and intermediate bytes out of Git.
+/source/pdfs/
+/acquisition/staging/
+/acquisition/rejected-pdfs/
+/acquisition/acquisition.lock

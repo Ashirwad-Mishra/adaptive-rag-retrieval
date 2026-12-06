@@ -1,336 +1,1902 @@
 [
     {
-        "id": "train_001",
+        "id": "candidate_004",
+        "split": "train",
+        "category": "causal",
+        "question": "Why do the authors argue that prior RAG research lacks a systematic understanding of how RAG paradigms behave across different query–corpus contexts and effectiveness‑efficiency trade‑offs?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p1:c611"
+        ],
+        "evidence": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing\nAnonymous ACL submission\nAbstract\n001\nRetrieval-Augmented Generation (RAG) has\n002\nbecome a core paradigm for grounding large\n003\nlanguage models with external knowledge. De-\n004\nspite extensive efforts exploring diverse re-\n005\ntrieval strategies, existing studies predomi-\n006\nnantly focus on query-side complexity or iso-\n007\nlated method improvements, lacking a system-\n008\natic understanding of how RAG paradigms be-\n009\nhave across different query–corpus contexts\n010\nand effectiveness–efficiency trade-offs. In this\n011\nwork, we introduce RAGRouter-Bench, the\n012\nfirst dataset and benchmark designed for adap-\n013\ntive RAG routing. RAGRouter-Bench revis-\n014\nits retrieval from a query–corpus compatibility\n015"
+    },
+    {
+        "id": "candidate_009",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the article state that Simon Knollmeyer and Oğuz Caymazer contributed equally to the work?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p1:c1904"
+        ],
+        "evidence": "SURVEY ARTICLE\nSN Computer Science\nSN Computer Science           (2026) 7:576 \nhttps://doi.org/10.1007/s42979-026-05134-x\n Simon Knollmeyer and Oğuz Caymazer have contributed equally to \nthis work.\n\t\n Simon Knollmeyer\nSimon.Knollmeyer@thi.de\nOğuz Caymazer\no_caym01@uni-muenster.de\nLeonid Koval\nLeonid.Koval@thi.de\nMuhammad Uzair Akmal\nMuhammadUzair.Akmal@thi.de\nSaara Asif\nSaara.Asif@thi.de\nSelvine G. Mathias\nSelvineGeorge.Mathias@thi.de\nDaniel Großmann\nDaniel.Grossmann@thi.de\n1\t\nTechnische Hochschule Ingolstadt, AImotion Bavaria, \nApplication Cluster “Digital Production”, Esplanade 10, \n85049 Ingolstadt, Bavaria, Germany\n2\t\nDepartment of Information Systems, University of Münster, \nSchlossplatz 2, 48149 Münster, North Rhine-Westphalia, \nGermany\nAbstract"
+    },
+    {
+        "id": "candidate_011",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the passage include citations to works on zero‑shot entity linking and relation‑aware subgraph retrieval for knowledge‑base question answering?",
+        "relevant_documents": [
+            "3777378.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3777378.pdf",
+                "page": 46
+            }
+        ],
+        "relevant_chunks": [
+            "3777378.pdf:p46:c295"
+        ],
+        "evidence": "35:46\nB. Peng et al.\n[149] Lajanugen Logeswaran, Ming-Wei Chang, Kenton Lee, Kristina Toutanova, Jacob Devlin, and Honglak Lee. 2019.\nZero-shot entity linking by reading entity descriptions. In Proceedings of the 57th Conference of the Association for\nComputational Linguistics (ACL ’19), Long Papers, Vol. 1, 3449–3460.\n[150] Dan Luo, Jiawei Sheng, Hongbo Xu, Lihong Wang, and Bin Wang. 2023. Improving complex knowledge base question\nanswering with relation-aware subgraph retrieval and reasoning network. In Proceedings of the International Joint\nConference on Neural Networks (IJCNN ’23), 1–8.\n[151] Haoran Luo, Haihong E., Guanting Chen, Yandan Zheng, Xiaobao Wu, Yikai Guo, Qika Lin, Yu Feng, Zemin Kuang,"
+    },
+    {
+        "id": "candidate_018",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the RAGAS evaluation framework include a Context Relevance metric measured as Extracted Sentences divided by Total Sentences?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 21
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p21:c473"
+        ],
+        "evidence": "A Survey on Retrieval-Augmented Text Generation for Large Language Models\n300:21\nTable 2. The Comparison of Different RAG Evaluation Frameworks\nEvaluation Framework\nAspects\nMethods\nMetrics\nDatasets\nRAGAS [37]\nQuality of RAG Systems\nContext Relevance\nExtracted Sentences / Total Sentences\nWikiEval3\nAnswer Relevance\nAverage Cosine Similarity\nFaithfulness\nSupported Statements / Total Statements\nARES [135]\nImproving RAGAS\nContext Relevance\nConfidence Intervals\nKILT [124]\nSuperGLUE [159]\nAnswer Relevance\nAnswer Faithfulness\nRECALL [104]\nCounterfactual Robustness\nResponse Quality\nAccuracy (QA)\nBLEU [121], ROUGE-L (Generation)\nEventKG [45]\nUJ [55]\nRobustness\nMisleading Rate (QA)\nMistake Reappearance Rate (Generation)\nRGB [16]\nImpact of RAG on LLMs\nNoise Robustness\nAccuracy\nSynthetic"
+    },
+    {
+        "id": "candidate_025",
+        "split": "train",
+        "category": "causal",
+        "question": "According to the passage, how do attributes such as corpus structure, connectivity, and semantic accuracy cause changes in the response quality of an RAG router?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 3
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p3:c626"
+        ],
+        "evidence": "What alternative currency \nwas discussed in a meeting \nattended by character whose \napartment exploded? \nLLM-only\nNaiveRAG\nGraphRAG\nHybridRAG\nIterativeRAG\nWikipedia\n(MuSiQue)\nMedical\n(GraphRAG-Bench)\nLiterature\n(QuALITY)\nLegal\n(UltraDomain)\nWhat are the different roles \nor significances of beauty \nas depicted in the provided \ndocuments?\nHow far does the Imperial \nValley extend southward \nfrom the southern end of \nthe Salton Sea?\nSummary \nQueries\nFactual \nQueries\nReasoning\nQueries\n…\n…\nRAG Router\nQuery\nCorpus\nResponse Quality\nCorpus Metadata\nStructure\nConnectivity\nClustering\nDensity\nSemantic\nIntrinsic \nDimension\nDispersion\nSemantic \nAccuracy\nInformation \nCoverage\nLogical \nConsistency\nPerformance\nResource Efficiency\nConstruction \nToken Cost\nInference \nToken Cost\nLLM-as-\na-Judge\nHubness"
+    },
+    {
+        "id": "candidate_032",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the Faithfulness (Hard) metric act as a primary mechanism for detecting hallucinations in generated responses?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 18
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p18:c737"
+        ],
+        "evidence": "1251\nthe reference.\n1252\nFaithfulness Metrics.\nThe Faithfulness metric\n1253\nevaluates whether the generated response is faithful\n1254\nto the retrieved context, serving as a primary mech-\n1255\nanism for detecting hallucinations. We segment the\n1256\ngenerated response into individual sentences and\n1257\ncalculate the semantic support for each sentence\n1258\nagainst the retrieved content.\n1259\nFaithfulness (Hard) utilizes a strict threshold to\n1260\ndetermine the proportion of sentences in the answer\n1261\nthat are supported by the retrieval:\n1262\nFaithhard =\n1\n|Sans|\nX\nsi∈Sans\n⊮\n\u0014\nmax\ncj∈C cos(esi, ecj) ≥τ\n\u0015\n(15)\n1263\nwhere Sans denotes the set of answer sentences,\n1264\nC denotes the set of retrieved context sentences,\n1265\nτ = 0.7 serves as the similarity threshold, and ⊮[·]\n1266"
+    },
+    {
+        "id": "candidate_039",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the Dialog-Based Knowledge Encoding (DBKE) method improve Clinical Camel’s capacity for multi‑turn dialog?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 32
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p32:c969"
+        ],
+        "evidence": "general-purpose LLMs like GPT-Neo on various biomedical tasks, such as BioASQ, PubMedQA, and MedQA,\nunderscoring its specialized training advantages in terms of accuracy and reliability.\nClinical Camel [65]: An open medical language model ﬁne-tuned from LLaMA-2 and optimized to deliver\nhigh performance across clinical research tasks. Using the innovative Dialog-Based Knowledge Encoding\n(DBKE) method, Clinical Camel transforms dense medical literature into synthetic dialogs, enhancing the\nmodel’s ability to understand and generate contextually accurate responses in conversational settings. This DBKE\napproach improves Clinical Camel’s capacity for multi-turn dialog, allowing it to perform complex tasks such as"
+    },
+    {
+        "id": "candidate_046",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does incorporating an external knowledge base in retrieval‑augmented generation help alleviate large language models’ problems with outdated information and insufficient domain‑specific expertise?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p1:c1278"
+        ],
+        "evidence": "date issues, and lacking domain-specific expertise. The appearance of retrieval-augmented \ngeneration (RAG), which leverages an external knowledge base to augment LLMs, miti­\ngates these limitations. This paper presents a systematic review of RAG techniques for \nnatural language processing (NLP), with a focus on retrievers and retrieval fusions. We \nintroduce a novel taxonomy of retrieval fusions, such as query-based, logits-based, latent, \nand parametric fusion, and provide structured comparisons across accessibility, efficiency, \nand use cases. The paper further examines RAG applications across diverse NLP tasks, \ndiscusses evaluation methodologies and benchmark limitations, and analyzes training \nparadigms with and without knowledge base updates. Finally, we explore industrial de­"
+    },
+    {
+        "id": "candidate_053",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does the passage argue that RAG evaluation should go beyond answer accuracy and retrieval metrics to incorporate security and privacy robustness?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 38
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p38:c1473"
+        ],
+        "evidence": "1 3\n  192 \n \nPage 38 of 53\nS. Wu et al.\nSecurity evaluation for RAG. Given these risks, RAG evaluation should extend beyond \nanswer accuracy and retrieval metrics to include security/privacy robustness (e.g., leak­\nage rate, prompt-injection success rate, poisoning success rate). Benchmarks such as Saf­\neRAG (Liang et al. 2025) facilitate systematic security evaluation of RAG pipelines. For \ndefenses, recent research explores instruction detection and removal pipelines for indirect \nprompt injection, but results also suggest that robustness is far from solved, motivating \nfuture work on principled trust modeling of retrieval sources, provenance-aware ingestion, \nand secure fusion strategies that minimize exposure while preserving utility (Chen et al. \n2025a).\n10.2  Retrieval quality"
+    },
+    {
+        "id": "candidate_060",
+        "split": "train",
+        "category": "causal",
+        "question": "Why does Retrieval‑Augmented Fine‑Tuning (RAFT) achieve superior performance over traditional RAG in specialized domains such as medicine?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 4
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p4:c1606"
+        ],
+        "evidence": "retrieval-augmented\nﬁne-tuning\n(RAFT)\ncombines the advantages of RAG and ﬁne-tuning, creating\nsynthetic datasets for ﬁne-tuning models to speciﬁc\ndomains (Zhang et al. 2024). RAFT outperforms tradi-\ntional RAG in specialized domains such as medicine. It\ninvolves the creation of a synthetic dataset of queries,\nrelevant documents, and target responses. A model can be\nﬁne-tuned on this dataset to align it with the domain\nknowledge and style. RAFT allows the model to ‘‘study’’\nthe domain knowledge in advance, resulting in better per-\nformance than traditional RAG.\nInnovative methods such as RA-ISF (retrieval-aug-\nmented iterative self-feedback) decompose tasks into sub-\nmodules, enhancing factual reasoning and reducing hallu-\ncinations (Liu et al. 2024)."
+    },
+    {
+        "id": "candidate_005",
+        "split": "train",
+        "category": "comparative",
+        "question": "What advantages do RAG models provide over standard LLMs for medical question answering, diagnostics, and treatment planning according to the passage?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p1:c791"
+        ],
+        "evidence": "RAG models address critical limitations of LLMs, such as the tendency to ‘‘hallucinate’’ or produce inaccurate\ninformation—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature.\nThis dual process of retrieving and generating ensures that responses are both contextually accurate and aligned\nwith the latest clinical evidence, making RAG models especially valuable for medical question answering,\ndiagnostics, and treatment planning. This paper presents an in-depth exploration of RAG models and LLMs,\nspeciﬁcally within healthcare contexts, to meet the unique demands of medical data processing and decision\nsupport. It reviews various RAG architectures, including Naive, Advanced, and Modular RAG approaches,"
+    },
+    {
+        "id": "candidate_010",
+        "split": "train",
+        "category": "comparative",
+        "question": "In what ways do the strengths and drawbacks of KG‑augmented LLMs differ from those of LLM‑augmented KGs as described in the evaluation?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p1:c2022"
+        ],
+        "evidence": "of AI systems. This research comprehensively analyzes this integration, classifying approaches into three fundamental \nparadigms: KG-augmented LLMs, LLM-augmented KGs, and synergized frameworks. The evaluation examines each para-\ndigm’s methodology, strengths, drawbacks, and practical applications in real-life scenarios. The findings highlight the \nsubstantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, \nand promoting innovation across various domains. In this paper, we also describe essential evaluation metrics and \nbenchmarks for assessing the performance of these integrations, addressing challenges like scalability and computa-"
+    },
+    {
+        "id": "candidate_012",
+        "split": "train",
+        "category": "comparative",
+        "question": "How do the objectives of the two cited works differ, with one using the web as a knowledge base for answering complex questions and the other presenting a commonsense‑focused QA challenge?",
+        "relevant_documents": [
+            "3777378.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3777378.pdf",
+                "page": 49
+            }
+        ],
+        "relevant_chunks": [
+            "3777378.pdf:p49:c324"
+        ],
+        "evidence": "and knowledge graphs. In Findings of the Association for Computational Linguistics (ACL ’24), 7417–7431.\n[214] Alon Talmor and Jonathan Berant. 2018. The web as a knowledge-base for answering complex questions. In Proceedings\nof the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language\nTechnologies (NAACL-HLT ’18), Long Papers, Vol. 1, 641–651.\n[215] Alon Talmor, Jonathan Herzig, Nicholas Lourie, and Jonathan Berant. 2019. CommonsenseQA: A question answering\nchallenge targeting commonsense knowledge. In Proceedings of the 2019 Conference of the North American Chapter\nof the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT ’19), Long and Short\nPapers, Vol. 1, 4149–4158."
+    },
+    {
+        "id": "candidate_019",
+        "split": "train",
+        "category": "comparative",
+        "question": "How do HyDE and SageRAG differ in their approaches to improving retrieval for unclear queries, and what trade‑offs does each method entail?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 25
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p25:c498"
+        ],
+        "evidence": "retrieval models to surface relevant documents. Techniques like generating a pseudo-document that\ncaptures the query’s essence, as demonstrated by HyDE [41], can help bridge this gap. By allowing\nretrieval systems to find more relevant documents even from suboptimal queries, HyDE improves\nretrieval accuracy, albeit with a tradeoff in computational cost. Another way to handle unclear\nqueries is through interactive refinement. SageRAG [158] uses a human-in-the-loop mechanism\nto rewrite queries to avoid the drift that can happen in fully automated systems. This method\nevaluates the initial query and produces multiple improved versions for the user to review. The\nuser then selects the most accurate version before retrieval begins. This curation ensures the search"
+    },
+    {
+        "id": "candidate_026",
+        "split": "train",
+        "category": "comparative",
+        "question": "How does the proportion of reasoning versus factual queries differ between the MuSiQue and QuALITY datasets?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 5
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p5:c642"
+        ],
+        "evidence": "definition. Right: Query type distribution across four datasets.\nMuSiQue contains only reasoning queries, while\n286\nQuALITY is over 90% factual (Trivedi et al., 2022;\n287\nPang et al., 2022). To enable cross-type compar-\n288\nison within each corpus, we augment queries via\n289\nLLM-based generation guided by strcuture-aware\n290\nexpanding (Xiao et al., 2025). This workflow is\n291\nvalidated using a verify-then-filter protocol (Chen\n292\net al., 2024) to mitigate potential bias in LLM-\n293\nbased evaluation. Specifically, human verification\n294\nis conducted on a stratified sample of 200 queries\n295\n(50 per corpus), achieving a 94% agreement rate\n296\nwith automated judgments.\n297\nTo decouple query characteristics from corpus\n298\nstructure, we generate three query categories across\n299"
+    },
+    {
+        "id": "candidate_033",
+        "split": "train",
+        "category": "comparative",
+        "question": "How does the computational burden of HybridRAG differ from that of GraphRAG according to the passage?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 20
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p20:c752"
+        ],
+        "evidence": "1402\ntotal cost of 31.14M (vs. 44.22M), a reduction of\n1403\napproximately 30%. However, the Legal dataset\n1404\npresents an exception; here, GraphRAG’s Avg-Ctx\n1405\nsurges to 179,728. This anomaly arises from the\n1406\ndense entity interconnectivity characteristic of le-\n1407\ngal documents, where graph traversal retrieves a\n1408\nvoluminous amount of associated content.\n1409\nHybridRAG incurs the highest computational\n1410\nburden, as it utilizes results from both vector and\n1411\n20"
+    },
+    {
+        "id": "candidate_040",
+        "split": "train",
+        "category": "comparative",
+        "question": "What advantages does LLaVA‑Med have over its predecessor LLaVA and other representative methods according to the passage?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 39
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p39:c1015"
+        ],
+        "evidence": "regarding biomedical images.\nComparative evaluations reveal that all variants of LLaVA-Med outperform its predecessor, LLaVA [81], and\nother representative methods in multiple benchmarks. Although the differences in language model initialization\nbetween LLaVA-Med and models like Vicuna are minimal, LLaVA-Med beneﬁts from a vision encoder ini-\ntialized with BioMed CLIP, which provides improved performance compared to general-domain CLIP models.\nFurthermore, LLaVA-Med demonstrates superior ﬁne-tuning performance against state-of-the-art supervised\nmodels on closed-set questions in datasets such as VQA-RAD and PathVQA, indicating its proﬁciency in\nfollowing instructions to complete biomedical tasks effectively."
+    },
+    {
+        "id": "candidate_047",
+        "split": "train",
+        "category": "comparative",
+        "question": "What are the differences between the standard features retained from earlier Valkyria Chronicles titles and the adjustments introduced in Valkyria Chronicles II, such as making the game more forgiving for newcomers?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 5
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p5:c1306"
+        ],
+        "evidence": "on Valkyria Chronicles II .\nWhile\nit\nretained\nthe\nstandard features of the\nseries , it also underwent\nmultiple\nadjustments\n,\nsuch as making the game\nmore forgiving for series\nnewcomers . …\nThe game began development in 2010 …\nWhile it retained the standard features …\nIt met with positive sales in Japan , and …\nAs with previous Valkyira Chronicles …\nTroops are divided into five classes …\nSource Documents\nChunks\n0.93\n0.49\n0.78\n0.80\n⋯\n0.22\n0.49\n0.97\n0.92\n⋯\n0.94\n0.14\n0.98\n0.38\n⋯\n0.70\n0.87\n0.23\n0.56\n⋯\n0.37\n0.96\n0.28\n0.97\n⋯\n0.83\n0.75\n0.33\n0.65\n⋯\n0.57\n0.51\n0.31\n0.59\n⋯\n0.98\n0.93\n0.64\n0.54\n⋯\n0.10\n0.15\n0.64\n0.07\n⋯\n0.39\n0.68\n0.01\n0.10\n⋯\n0.87\n0.95\n0.25\n0.20\n⋯\nEmbeddings\nChunking\nEncoding\nVector Database\nIndexing\nDatastore\nBuilding\n(b) Querying the retriever.\nwhere did they film …\nwho does annie …"
+    },
+    {
+        "id": "candidate_054",
+        "split": "train",
+        "category": "comparative",
+        "question": "What are the primary research focuses of the works cited as TEMPO, the study on large‑scale pre‑training limits, and GQA, respectively?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 43
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p43:c1500"
+        ],
+        "evidence": "1 3\nPage 43 of 53 \n  192 \nRetrieval-augmented generation for natural language processing: a…\nAbdallah A, Ali M, Abdul-Mageed M, et al (2026) TEMPO: A realistic multi-domain benchmark for tempo­\nral reasoning-intensive retrieval. CoRR arXiv:abs/2601.09523\nAbnar S, Dehghani M, Neyshabur B (2022) Exploring the limits of large scale pre-training. In: Proceedings \nof the tenth international conference on learning representations (ICLR)\nAinslie J, Lee-Thorp J, de Jong M, et al (2023) GQA: training generalized multi-query transformer models \nfrom multi-head checkpoints. In: Bouamor H, Pino J, Bali K (eds) Proceedings of the 2023 conference \non empirical methods in natural language processing (EMNLP), pp 4895–4901"
+    },
+    {
+        "id": "candidate_061",
+        "split": "train",
+        "category": "comparative",
+        "question": "What are the differences between using real-time web retrieval and user‑uploaded documents as additional data sources in RAG systems?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 5
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p5:c1614"
+        ],
+        "evidence": "RAG can be used to integrate additional data sources to provide real-time\ninformation retrieval. For example, the ChatGPT Android app retrieves\ninformation from the web in real time to improve the timeliness and accuracy\nof results. External and current material can also be incorporated by allowing\nusers to upload documents ‘‘on the ﬂy’’ and to use this information in the\ngeneration process.\nAmri et al. (2024) and Khan et al. (2024)\nContext-\nspeciﬁc\nanswers\nRAG can be used to enhance the development of applications that require\nspeciﬁc information. For example, AI-empowered programming assistants\nthat are tailored to course-speciﬁc content can use additional data sources\n(such as course materials) to improve the accuracy of results and include a\nreference to the relevant material."
+    },
+    {
+        "id": "candidate_003",
+        "split": "train",
+        "category": "conceptual",
+        "question": "How does the article conceptualize the RAG paradigm by dividing it into pre‑retrieval, retrieval, post‑retrieval, and generation stages, and what perspective does this organization offer on RAG’s mechanics?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p1:c356"
+        ],
+        "evidence": "provides a cost-effective solution to the generation of plausible but possibly incorrect responses by LLMs,\nthereby enhancing the accuracy and reliability of their outputs through the use of real-world data. As RAG\ngrows in complexity and incorporates multiple concepts that can influence its performance, this article\norganizes the RAG paradigm into four categories: pre-retrieval, retrieval, post-retrieval, and generation,\noffering a detailed perspective from the retrieval viewpoint. It outlines RAG’s mechanics and discusses the\nfield’s progression through the analysis of significant studies. Additionally, the article introduces evaluation\nmethods for RAG, addressing the challenges faced and proposing future research directions. By offering an"
+    },
+    {
+        "id": "candidate_008",
+        "split": "train",
+        "category": "conceptual",
+        "question": "According to the abstract, which factors are identified as driving recent advancements in the field?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p1:c1671"
+        ],
+        "evidence": "REVIEW/SURVEY PAPERS\nData Science and Engineering (2026) 11:1–29\nhttps://doi.org/10.1007/s41019-025-00335-5\nPenghao Zhao and Hailin Zhang have contributed equally to this \nwork.\n\t\n Fangcheng Fu\nccchengff@sjtu.edu.cn\n\t\n Wentao Zhang\nwentao.zhang@pku.edu.cn\n\t\n Bin Cui\nbin.cui@pku.edu.cn\nPenghao Zhao\nhymiezhao@gmail.com\nHailin Zhang\nz.hl@pku.edu.cn\nQinhan Yu\nyuqinhan@stu.pku.edu.cn\nZhengren Wang\nwzr@stu.pku.edu.cn\nYunteng Geng\n1800012997@pku.edu.cn\nLing Yang\nyangling0818@163.com\nJie Jiang\nzeus@tencent.com\n1 \nPeking University, Beijing, China\n2\t\nTencent, Shenzhen, China\n3\t\nShanghai Jiao Tong University, Shanghai, China\nAbstract\nAdvancements in model algorithms, the growth of foundational models, and access to high-quality datasets have propelled"
+    },
+    {
+        "id": "candidate_017",
+        "split": "train",
+        "category": "conceptual",
+        "question": "In what way does the CRAG “decompose‑then‑recompose” approach conceptually differ from using the main language model for filtering retrieved documents?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 17
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p17:c450"
+        ],
+        "evidence": "retrieved from original, externally augmented, and internally augmented queries. Both methods\nshow that the main model’s own understanding can be used to clean the retrieved information\nbefore generation.\nOther methods use different components or operate on smaller pieces of information instead\nof whole documents. For instance, CRAG [173] uses a “decompose-then-recompose” strategy. It\nbreaks retrieved documents into smaller “knowledge strips” and uses a separate, fine-tuned T5\nmodel to evaluate the relevance of each strip. Only the relevant strips are reassembled to form a\nrefined set of information for the generator. This is different from using the main language model\nbecause it uses a specialized model just for filtering. Another approach, RECOMP [171], filters"
+    },
+    {
+        "id": "candidate_024",
+        "split": "train",
+        "category": "conceptual",
+        "question": "What is the main purpose of RAGRouter‑Bench, and how does it address the limitations of previous RAG studies that focused mainly on query‑side complexity?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p1:c611"
+        ],
+        "evidence": "RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing\nAnonymous ACL submission\nAbstract\n001\nRetrieval-Augmented Generation (RAG) has\n002\nbecome a core paradigm for grounding large\n003\nlanguage models with external knowledge. De-\n004\nspite extensive efforts exploring diverse re-\n005\ntrieval strategies, existing studies predomi-\n006\nnantly focus on query-side complexity or iso-\n007\nlated method improvements, lacking a system-\n008\natic understanding of how RAG paradigms be-\n009\nhave across different query–corpus contexts\n010\nand effectiveness–efficiency trade-offs. In this\n011\nwork, we introduce RAGRouter-Bench, the\n012\nfirst dataset and benchmark designed for adap-\n013\ntive RAG routing. RAGRouter-Bench revis-\n014\nits retrieval from a query–corpus compatibility\n015"
+    },
+    {
+        "id": "candidate_031",
+        "split": "train",
+        "category": "conceptual",
+        "question": "What function does the 'PPR Alpha' parameter serve in the GraphRAG paradigm?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 16
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p16:c721"
+        ],
+        "evidence": "1103\nCategory\nParameter\nValue\nDescription\nLLM\nModel\nDeepSeek-V3\nGeneration backbone\nTemperature\n0.3\nFocused generation\nMax Tokens\n1000\nResponse length limit\nTimeout\n120s\nAPI request limit\nRetrieval\nToken Budget\n8000\nContext length limit\nSimilarity\nCosine\nDistance metric\nMin Threshold\n0.4\nRelevance filter\nTable 9:\nShared hyperparameters across all RAG\nparadigms.\nParadigm\nParameter\nValue\nDescription\nLLM-only\nTemperature\n0.7\nCreative generation\nMax Tokens\n1000\nResponse length\nNaiveRAG\nTop-K\n100\nMax chunks retrieved\nGraphRAG\nSeed Entities\n20\nInitial anchors\nPPR Alpha\n0.85\nDamping factor\nPPR Max Nodes\n100\nSubgraph size limit\nMax Triplets\n500\nSerialization limit\nIterativeRAG\nBase Retriever\nGraphRAG\nUnderlying method\nMax Iterations\n3\nReasoning loop limit\nEval Temp.\n0.1\nEvaluator setting"
+    },
+    {
+        "id": "candidate_038",
+        "split": "train",
+        "category": "conceptual",
+        "question": "How does the automated pipeline described for MedTrinity-25 M generate multigranular annotations from unpaired images?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 25
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p25:c923"
+        ],
+        "evidence": "research in multimodal clinical applications, ultimately aiming to improve patient outcomes through more\ninformed decision-making.\nMedTrinity-25 M [49]: Is the largest multimodal medical dataset to date, comprising 25 million image-ROI-\ndescription triplets spanning 10 imaging modalities (including X-ray, CT, and MRI) and covering over 65\ndiseases. Unlike previous datasets that rely on manually paired image-text data, it introduces an automated\npipeline combining domain-speciﬁc expert models and retrieval-augmented generation to produce multigranular\nannotations from unpaired images. Each triplet includes regions of interest (ROIs) with bounding boxes/seg-\nmentation masks and structured descriptions detailing disease types, regional abnormalities, and anatomical\nrelationships."
+    },
+    {
+        "id": "candidate_045",
+        "split": "train",
+        "category": "conceptual",
+        "question": "Why does balancing system performance with explainability requirements pose a technical challenge in medical RAG systems, and what implications does this have for stakeholders such as patients, physicians, and regulators?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 71
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p71:c1232"
+        ],
+        "evidence": "The technical challenge involves balancing system performance with explainability requirements, ensuring that\nexplanation systems don’t become additional sources of error, and developing explanation approaches that are\nmeaningful to different stakeholders (patients, physicians, regulators).\n7.5 Domain-specific research directions\n7.5.1 Rare disease and long-tail medical knowledge\nCurrent RAG systems often perform well on common medical conditions but struggle with rare diseases or\nunusual presentations. CliniqIR [110]’s focus on rare disease diagnosis represents early work in this area, but\nsigniﬁcant challenges remain in developing systems that can effectively retrieve and reason about low-prevalence\nconditions."
+    },
+    {
+        "id": "candidate_052",
+        "split": "train",
+        "category": "conceptual",
+        "question": "How do the different training goals for dense encoders determine whether the original encoder is replaced with a smaller model or fine‑tuned on domain‑specific data?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 32
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p32:c1446"
+        ],
+        "evidence": "statistical methods without parameters, training the encoder pertains only to dense encod­\ning methods. Different training methods may have different goals, such as improving the \nsemantic representations, accelerating the encoding process, or learning the domain-specific \nrepresentations. The first two goals are often achieved by replacing the original encoder with \na more powerful or tiny encoder, such as DistilBERT (Sanh et al. 2019), or TinyBERT (Jiao \net al. 2020). The last requires training the original encoder on the domain-specific corpus. \nREPLUG (Shi et al. 2024) updated the retriever by minimizing KL divergence between"
+    },
+    {
+        "id": "candidate_059",
+        "split": "train",
+        "category": "conceptual",
+        "question": "How does the augmentation step operate within the RAG pipeline, and why is constructing a vector database considered less resource‑intensive than fine‑tuning the model?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 3
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p3:c1598"
+        ],
+        "evidence": "vector information (i.e., embedding) is generated using an\nembedding model and contextual data. This separate part is\ncalled the non-parametric memory. As we will explain\nlater, the vector database is used for augmentation with the\nLLM to improve its result. The creation of a vector data-\nbase is even less resource intensive compared to ﬁne-tun-\ning (Balaguer et al. 2024). Therefore, with sufﬁcient\ntechnological capabilities, this is in principle feasible for\nmany organizations.\nUsing a RAG architecture results in a pipeline, which is\nshown in Fig. 2. The RAG pipeline begins with a query and\nends with a result. In between, there are three fundamental\nparts, namely retrieval, augmentation, and generation.\nNote that the augmentation is the output of the retriever"
+    },
+    {
+        "id": "candidate_001",
         "split": "train",
         "category": "definition",
-        "question": "What is Retrieval-Augmented Generation?",
-        "relevant_documents": ["3805774.pdf", "s12599-025-00945-3.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 1},
-            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        "question": "What is Retrieval‑Augmented Generation (RAG) and how does it mitigate issues such as hallucination, lack of domain‑specific knowledge, and outdated information in large language models?",
+        "relevant_documents": [
+            "3777378.pdf"
         ],
-        "evidence": "Both pages introduce RAG as retrieval-augmented generation."
+        "relevant_pages": [
+            {
+                "document": "3777378.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "3777378.pdf:p1:c1"
+        ],
+        "evidence": "State Key Laboratory of General Artificial Intelligence, Peking University, Beijing, China\nSILIANG TANG, College of Computer Science and Technology, Zhejiang University, Hangzhou, China\nRecently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges\nof Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge\nbase, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific\nknowledge, and outdated information. However, the complex structure of relationships among different\nentities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural"
     },
     {
-        "id": "train_002",
-        "split": "train",
-        "category": "motivation",
-        "question": "Why do large language models need external knowledge in RAG systems?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 2},
-            {"document": "3805774.pdf", "page": 3}
-        ],
-        "evidence": "The survey describes static training data, hallucination, and up-to-date information limits."
-    },
-    {
-        "id": "train_003",
-        "split": "train",
-        "category": "workflow",
-        "question": "Which phases make up the RAG workflow in the text-generation survey?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 3}
-        ],
-        "evidence": "The page lists pre-retrieval, retrieval, post-retrieval, and generation phases."
-    },
-    {
-        "id": "train_004",
-        "split": "train",
-        "category": "reranking",
-        "question": "What is the purpose of post-retrieval re-ranking in RAG?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 6}
-        ],
-        "evidence": "The post-retrieval section explains reassessing, scoring, and reorganizing retrieved documents."
-    },
-    {
-        "id": "train_005",
-        "split": "train",
-        "category": "adaptive",
-        "question": "Which survey includes an adaptive retrieval algorithm with maximum iterations N?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 16}
-        ],
-        "evidence": "Page 16 contains Algorithm 4, Adaptive Retrieval Strategy in RAG."
-    },
-    {
-        "id": "train_006",
-        "split": "train",
-        "category": "evaluation",
-        "question": "Which page compares RAG evaluation frameworks such as RAGAS, ARES, KILT, RECALL, and RGB?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 21}
-        ],
-        "evidence": "Table 2 compares different RAG evaluation frameworks."
-    },
-    {
-        "id": "train_007",
+        "id": "candidate_015",
         "split": "train",
         "category": "definition",
-        "question": "What is GraphRAG?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 1},
-            {"document": "3777378.pdf", "page": 3}
+        "question": "What is query expansion, and how does generating a pseudo‑document with an LLM help broaden the original query?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "The GraphRAG survey introduces graph retrieval-augmented generation and contrasts it with RAG."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 9
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p9:c403"
+        ],
+        "evidence": "query to improve its clarity and precision. A third strategy is prompt-based rewriting, which uses\nthe instructions given to LLMs to guide how the query is understood and processed.\nQuery Expansion. Query expansion makes a query broader by adding related terms to it. This\nmethod helps find more relevant documents, which is useful when the original query terms do not\nexactly match the terms in the documents. One way to do this is to use the LLM itself to generate\nnew terms. Query2doc [162] instructs an LLM to generate a full pseudo-document that seems\nlike a good answer to the query. This generated text is then used to enrich the original query,\nhelping both sparse and dense retrieval systems find documents with similar content. Another"
     },
     {
-        "id": "train_008",
+        "id": "candidate_022",
         "split": "train",
-        "category": "comparison",
-        "question": "How does GraphRAG differ from standard textual RAG in the survey figure?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 3}
+        "category": "definition",
+        "question": "How is the term 'Chain-of-knowledge' defined in the cited 2024 work?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "Figure 1 compares Direct LLM, RAG, and GraphRAG."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 33
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p33:c566"
+        ],
+        "evidence": "[95] Siran Li, Linus Stenzel, Carsten Eickhoff, and Seyed Ali Bahrainian. 2025. Enhancing retrieval-augmented generation:\nA study of best practices. In Proceedings of the 31st International Conference on Computational Linguistics ACL,\n6705–6717.\n[96] Xingxuan Li, Ruochen Zhao, Yew Ken Chia, Bosheng Ding, Shafiq R. Joty, Soujanya Poria, and Lidong Bing. 2024.\nChain-of-knowledge: Grounding large language models via dynamic knowledge adapting over heterogeneous sources.\nIn Proceedings of the International Conference on Learning Representations.\nACM Comput. Surv., Vol. 58, No. 12, Article 300. Publication date: May 2026."
     },
     {
-        "id": "train_009",
+        "id": "candidate_029",
         "split": "train",
-        "category": "graph-data",
-        "question": "What kinds of graph data are used in GraphRAG according to the G-Indexing section?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 11}
+        "category": "definition",
+        "question": "What role does semantic parse labeling play in knowledge base question answering as described in the passage?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
         ],
-        "evidence": "The section classifies graph data as open knowledge graphs and self-constructed graph data."
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 11
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p11:c691"
+        ],
+        "evidence": "819\nHuman Language Technologies, pages 535–546.\n820\nWen-tau Yih, Matthew Richardson, Christopher Meek,\n821\nMing-Wei Chang, and Jina Suh. 2016. The value of\n822\nsemantic parse labeling for knowledge base question\n823\nanswering. In Proceedings of the 54th Annual Meet-\n824\ning of the Association for Computational Linguistics\n825\n(Volume 2: Short Papers), pages 201–206.\n826\nTianyi Zhang, Varsha Kishore, Felix Wu, Kilian Q.\n827\nWeinberger, and Yoav Artzi. 2020.\nBERTscore:\n828\nEvaluating text generation with BERT.\nIn Inter-\n829\nnational Conference on Learning Representations\n830\n(ICLR 2020).\n831\nLianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan\n832\nZhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin,\n833\nZhuohan Li, Dacheng Li, Eric Xing, Hao Zhang,\n834\nJoseph E. Gonzalez, and Ion Stoica. 2023. Judging"
     },
     {
-        "id": "train_010",
+        "id": "candidate_036",
         "split": "train",
-        "category": "retrieval",
-        "question": "How are language models used as retrievers in GraphRAG?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 16}
+        "category": "definition",
+        "question": "What does the term \"Advanced RAG\" refer to in the context of the passage?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The LM-Based Retriever section lists encoder, relation path, and retrieval-control uses."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 9
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p9:c836"
+        ],
+        "evidence": "multiple retrieved chunks in coherent ways, resolving conﬂicts and synthesizing complementary information.\nBy organizing data optimally before it reaches the language model, Advanced RAG enhances response quality,\nparticularly for high-stakes domains like healthcare and law, where accuracy is paramount. Integration within\nestablished frameworks like LangChain and HayStack provides robust infrastructure for implementing these\nadvanced techniques while maintaining system reliability.\nNeural Computing and Applications (2025) 37:28191–28267\n123\nhttps://doi.org/10.1007/s00521-025-11666-9\n28199"
     },
     {
-        "id": "train_011",
+        "id": "candidate_043",
         "split": "train",
-        "category": "query-processing",
-        "question": "What is query decomposition in GraphRAG?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 21}
+        "category": "definition",
+        "question": "What is Omni‑RAG and what are its primary components as presented in the passage?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The page explains breaking a user query into smaller sub-queries."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 56
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p56:c1144"
+        ],
+        "evidence": "Omni-RAG [124]: presented a multi-source Retrieval-Augmented Generation (RAG) framework designed to\nimprove factual consistency in medical applications. The approach introduces MedOmniKB, a structured and\nmulti-genre medical knowledge repository, incorporating books, clinical guidelines, research papers, medical\nwikis, and knowledge graphs. The study further develops a Source Planning Optimization (SPO) method that\nenhances multi-source utilization by dynamically selecting and integrating relevant knowledge sources for each\nquery. Experimental results show that Omni-RAG outperforms existing RAG methods, achieving higher retrieval\nprecision and medical reasoning accuracy. Omni-RAG employs an expert LLM for query planning, generating"
     },
     {
-        "id": "train_012",
+        "id": "candidate_050",
         "split": "train",
-        "category": "benchmarks",
-        "question": "Which GraphRAG page lists tasks, benchmarks, methods, and metrics such as WebQSP and Hit@1?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 31}
+        "category": "definition",
+        "question": "Define the logits‑based fusion method that feeds retrieved source text into the model to obtain next‑token logits, aggregates these logits, and optionally calibrates them to improve generation robustness.",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
         ],
-        "evidence": "Table 3 lists GraphRAG tasks, benchmarks, methods, and metrics."
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 23
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p23:c1392"
+        ],
+        "evidence": "similar translations according to the source text and concatenate corresponding target texts \nor pairs of source and target texts as examples into inputs. Other works (Hossain et al. 2020; \nKhandelwal et al. 2021; Zheng et al. 2021) feed the retrieved source text into the models \nand obtain the logits of the next target tokens, then aggregate all logits to generate the final \npredictions. Moreover, Jiang et al. (Jiang et al. 2022) and Li et al. (Li et al. 2023c) use the \nlogits of retrieved examples to calibrate the aggregated logits, improving the robustness of \nthe generation. Another branch of works (Zhu et al. 2023; Zhong et al. 2022) injects external \nknowledge into the objective function during the training stage, refining the representation"
     },
     {
-        "id": "train_013",
+        "id": "candidate_057",
         "split": "train",
-        "category": "healthcare",
-        "question": "Why are RAG models important for healthcare applications?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 1},
-            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        "category": "definition",
+        "question": "What are Conversational agents (CAs) powered by AI and transformer-based LLMs, and what primary benefit do they offer compared to traditional enterprise search systems?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
         ],
-        "evidence": "The healthcare survey discusses precision, accountability, hallucination risk, and trusted medical sources."
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p1:c1583"
+        ],
+        "evidence": "tunately, current systems are not able to adequately meet\nemployees’ expectations. In fact, studies have shown that\n79% of employees are dissatisﬁed with the user interfaces\nof enterprise search systems (Cleverley and Burnett 2019).\nThis has led to a need for new approaches that can better\naddress the information needs of organizations.\nConversational agents (CAs) powered by Artiﬁcial\nIntelligence (AI) and transformer-based large language\nmodels (LLMs) in particular (Vaswani et al. 2017) have\nrevolutionized the way information can be accessed today.\nWhen compared to traditional enterprise systems, CAs\noffer two key beneﬁts: Firstly, they enable users to pose\nquestions in a natural and intuitive manner using natural\nlanguage, receiving responses that are similarly conversa-"
     },
     {
-        "id": "train_014",
+        "id": "candidate_064",
         "split": "train",
-        "category": "healthcare",
-        "question": "What limitations of traditional LLMs are highlighted for healthcare settings?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        "category": "definition",
+        "question": "What does 'retrieval effectiveness' mean in the context of a RAG architecture?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
         ],
-        "evidence": "The page lists static knowledge, hallucination risk, domain-specific nuances, and evidence-based practice."
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 8
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p8:c1639"
+        ],
+        "evidence": "issue.\nRetrieval effectiveness\nThe effectiveness of a RAG architecture depends on how effectively the retrieval mechanism works.\nThis includes the effectiveness of the document ranking (i.e., are the most relevant documents ranked\nﬁrst?) and how well the retrieval process performs.\nFig. 3 Research questions related to RAG\n123\n558\nM. Klesel, H. F. Wittmann: Retrieval-Augmented Generation (RAG), Bus Inf Syst Eng 67(4):551–561 (2025)"
     },
     {
-        "id": "train_015",
+        "id": "candidate_002",
         "split": "train",
-        "category": "healthcare",
-        "question": "What are examples of patient-facing healthcare uses of RAG?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 6}
+        "category": "factual",
+        "question": "What supervised fine‑tuning procedure is applied to generative LLMs for training the generator, and which components are provided as inputs during this fine‑tuning?",
+        "relevant_documents": [
+            "3777378.pdf"
         ],
-        "evidence": "The page lists patient education, informed consent, medication counseling, and symptom checker systems."
+        "relevant_pages": [
+            {
+                "document": "3777378.pdf",
+                "page": 30
+            }
+        ],
+        "relevant_chunks": [
+            "3777378.pdf:p30:c180"
+        ],
+        "evidence": "provided in the prompt, heavily relying on their inherent ability to understand both the query and\nthe graph data.\n8.2.2\nTraining-Based. Training the generator can directly receive supervised signals from down-\nstream tasks. For generative LLMs, fine-tuning can be achieved using supervised fine-tuning, where\ntask descriptions, queries, and graph data are inputted, and the output is compared against the\nground truth for the downstream task [76, 80, 153]. On the other hand, for GNNs or discriminative\nmodels functioning as generators, specialized loss functions tailored to the downstream tasks are\nemployed to train the models effectively [93, 121, 217, 256, 270].\n8.3\nJoint Training\nJointly training retrievers and generators simultaneously enhances performance on downstream"
     },
     {
-        "id": "train_016",
+        "id": "candidate_016",
         "split": "train",
-        "category": "modular-rag",
-        "question": "What does the Memory module do in modular healthcare RAG systems?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 11}
+        "category": "factual",
+        "question": "What is the primary prerequisite for applying the graph‑based retrieval strategy described in the passage?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "The page describes short-term conversational context and long-term knowledge persistence."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 13
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p13:c427"
+        ],
+        "evidence": "Subsequent retrieval steps then explore the nodes directly connected to those entities, with the\nquery becoming an exploration of the graph’s local structure. This strategy is powerful for “zooming\nin” on the correct information within structured knowledge bases. Its main requirement is that the\nknowledge must be pre-organized into a hierarchical format, which is not always practical.\nConditional Retrieval Strategy. Conditional strategies (Algorithm 3) introduce pre-defined rules or\ndecision points that determine if and when retrieval should occur. This approach improves efficiency\nby avoiding unnecessary retrieval when the language model’s internal knowledge is sufficient to\nanswer a query. The decision to retrieve is often based on a specific trigger. For instance, PRCA [175]"
     },
     {
-        "id": "train_017",
+        "id": "candidate_023",
         "split": "train",
-        "category": "enterprise",
-        "question": "Why do companies need better information retrieval according to the RAG catchword article?",
-        "relevant_documents": ["s12599-025-00945-3.pdf"],
-        "relevant_pages": [
-            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        "category": "factual",
+        "question": "What is the name of the 2024 system that performs dynamic retrieval‑augmented generation based on the real‑time information needs of large language models?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "The article notes extensive company data and dissatisfaction with enterprise search interfaces."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 36
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p36:c588"
+        ],
+        "evidence": "Liu. 2025. Parametric retrieval augmented generation. In Proceedings of the 48th International ACM SIGIR Conference\non Research and Development in Information Retrieval. ACM, 1240–1250.\n[145] Weihang Su, Yichen Tang, Qingyao Ai, Zhijing Wu, and Yiqun Liu. 2024. DRAGIN: Dynamic retrieval augmented\ngeneration based on the real-time information needs of large language models. In Proceedings of the 62nd Annual\nMeeting of the Association for Computational Linguistics. 12991–13013.\n[146] Hao Sun, Hengyi Cai, Yuchen Li, Xuanbo Fan, Xiaochi Wei, Shuaiqiang Wang, Yan Zhang, and Dawei Yin. 2025.\nEnhancing retrieval-augmented generation via evidence tree search. In Proceedings of the 63rd Annual Meeting of the\nAssociation for Computational Linguistics (Volume 1: Long Papers). ACL, 24116–24127."
     },
     {
-        "id": "train_018",
+        "id": "candidate_030",
         "split": "train",
-        "category": "grounding",
-        "question": "What is grounding as an advantage of RAG?",
-        "relevant_documents": ["s12599-025-00945-3.pdf"],
-        "relevant_pages": [
-            {"document": "s12599-025-00945-3.pdf", "page": 6}
+        "category": "factual",
+        "question": "What temperature is set for the DeepSeek-V3 language model during the extraction phase?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
         ],
-        "evidence": "The page explains references to contextual data stored in the vector database."
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 14
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p14:c706"
+        ],
+        "evidence": "Stage\nParameter\nValue\nDescription\nChunking\nSize\n512\nFixed-size segment\nOverlap\n100\nSliding window\nTokenizer\ncl100k_base\nOpenAI encoding\nExtraction\nLLM\nDeepSeek-V3\nBase Model\nTemp.\n0.0\nDeterministic\nConcur.\n15\nParallel requests\nTimeout\n60s\nAPI limit\nRetries\n3\nFault tolerance\nGraph\nDirected\nFalse\nUndirected edges\nEmbedding\nModel\ntext-emb-3-small\nOpenAI Model\nDim.\n1536\nVector size\nBatch\n30\nAPI batch size\nTable 4: Hyperparameters for Corpus Preprocessing.\nDataset\nType\nGen.\nPass\nRate\nMuSiQue\nSingle-hop\n700\n398\n56.9%\n2-hop\n400\n84\n21.0%\n3-hop\n400\n89\n22.2%\nSummary\n527\n368\n69.8%\nTotal\n2,027\n939\n46.3%\nQuALITY\nSingle-hop\n500\n454\n90.8%\n2-hop\n561\n212\n37.8%\n3-hop\n600\n249\n41.5%\nSummary\n789\n283\n35.9%\nTotal\n2,450\n1,198\n48.9%\nLegal\nSingle-hop\n400\n370\n92.5%\n2-hop\n784\n238\n30.4%\n3-hop\n800\n288\n36.0%\nSummary\n983"
     },
     {
-        "id": "test_001",
-        "split": "test",
-        "category": "comparison",
-        "question": "Which document explains that GraphRAG can retrieve explicit entity and relationship representations?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 3}
+        "id": "candidate_037",
+        "split": "train",
+        "category": "factual",
+        "question": "Which dataset is highlighted as valuable for medical education and provides a rigorous evaluation framework for multitask learning in medical domains?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The figure discussion says GraphRAG uses explicit entity and relationship representations."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 19
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p19:c879"
+        ],
+        "evidence": "•\nProfessional Medicine: addresses advanced knowledge required by practicing physicians, including clinical\nguidelines and medical ethics.\n•\nAnatomy:tests detailed knowledge of the human body’s structure and clinical relevance.\nThe CAIS/MMLU dataset is particularly valuable for applications in medical education, clinical decision support,\nAI in healthcare research, and exam preparation for standardized medical licensing exams, providing a rigorous\nevaluation framework for multitask learning in medical domains.\nMedMCQA (Medical Multiple-Choice Question Answering)\n[25]: A large-scale benchmark speciﬁcally\ndesigned to evaluate the performance of models in answering real-world medical entrance exam questions. The"
     },
     {
-        "id": "test_002",
-        "split": "test",
-        "category": "adaptive",
-        "question": "In which RAG workflow phase are retrieved documents filtered or re-ranked before generation?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 6}
+        "id": "candidate_044",
+        "split": "train",
+        "category": "factual",
+        "question": "What odds ratio and p‑value did accGPT achieve relative to radiologists when providing correct imaging recommendations, as reported in the passage?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The post-retrieval phase refines retrieved documents through re-ranking and filtering."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 63
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p63:c1189"
+        ],
+        "evidence": "semi-supervised KG integration for improved\nresponse accuracy\naccGPT [93]\n2023\n50 synthetic clinical cases\nContext-aware chatbot for radiology,\noutperforming GPT\u00033.5/4, outperformed\nradiologists (OR: 3.76, p\\0:001) and GPT\u00033.5\n(OR: 2.93, p\\0:001) in providing correct\nimaging recommendations\nFraCChat [94]\n2023\nEvaluation based on AO code classiﬁcation from\nradiology reports. The model uses the AO/OTA\nFracture and Dislocation Classiﬁcation\nCompendium as its knowledge source\nRadiology doc encoding for fracture classiﬁcation,\nachieved 83% accuracy in full AO classiﬁcation\n(vs. 95% for human radiologists), signiﬁcantly\noutperforming FraCChat-GPT\u00033.5 (57%),\ngeneric GPT-4 (7%), and generic GPT\u00033.5 (5%),\nwith 71% consistency in correct AO codes, while\nreducing classiﬁcation time from 83.2 min"
     },
     {
-        "id": "test_003",
-        "split": "test",
-        "category": "adaptive",
-        "question": "What page describes an adaptive adjustment function in an iterative RAG algorithm?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 16}
+        "id": "candidate_051",
+        "split": "train",
+        "category": "factual",
+        "question": "What three distinct abilities are included in the End-to-End Robustness dimension for evaluating RAG systems?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
         ],
-        "evidence": "Algorithm 4 includes an adaptive adjustment function."
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 27
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p27:c1419"
+        ],
+        "evidence": "against a ground truth answer (Friel et al. 2024). These dimensions are conceptually dis­\ntinct: an answer can be faithful to retrieved information yet factually incorrect if the infor­\nmation itself is wrong, underscoring the need for comprehensive evaluation across all three.\nEnd-to-End Robustness extends beyond basic quality metrics to evaluate system \nbehavior under challenging conditions. Following frameworks like RAGBench (Chen et al. \n2024), this dimension encompasses several distinct “abilities”: Noise Robustness (handling \nirrelevant or distracting context), Negative Rejection (refusing to answer when retrieved \ninformation is insufficient), Information Integration (synthesizing multiple retrieved infor­"
     },
     {
-        "id": "test_004",
-        "split": "test",
-        "category": "evaluation",
-        "question": "Where are context relevance, answer relevance, faithfulness, and robustness evaluation metrics discussed?",
-        "relevant_documents": ["3805774.pdf"],
-        "relevant_pages": [
-            {"document": "3805774.pdf", "page": 21}
+        "id": "candidate_058",
+        "split": "train",
+        "category": "factual",
+        "question": "What does the term “Retrieval-Augmented Generation (RAG)” denote, and which two types of memory does it combine with a pretrained LLM?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
         ],
-        "evidence": "The evaluation table lists those aspects and metrics."
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 2
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p2:c1590"
+        ],
+        "evidence": "work on the integration of external data (Guu et al. 2020;\nKarpukhin et al. 2020; Perez et al. 2019), they coined the\nterm ‘‘Retrieval-Augmented Generation (RAG)’’ and pro-\nposed a general framework that leverages the strength of pre-\ntrained parametric memory (i.e., the LLM) with non-para-\nmetric memory (i.e., a separate database) as a new way to\nimprove the performance for knowledge-intensive tasks.\nParametric memory refers to information that is stored\nin the parameters of a model. Rather than directly storing\nreadily meaningful data, the parametric memory stores\nmodel parameters that can be used later to regenerate\ninformation. The more parameters a model has, the more\ninformation it can represent faithfully (Brown et al. 2020)."
     },
     {
-        "id": "test_005",
-        "split": "test",
-        "category": "graph-data",
-        "question": "Which GraphRAG section distinguishes open knowledge graphs from self-constructed graph data?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 11}
+        "id": "candidate_065",
+        "split": "train",
+        "category": "factual",
+        "question": "What is the DOI of the 2023 article by Bruch, Gai, and Ingber on fusion functions for hybrid retrieval?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
         ],
-        "evidence": "The G-Indexing section classifies graph data by source."
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 9
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p9:c1647"
+        ],
+        "evidence": "Bus Inf Syst Eng 66:643–652. https://doi.org/10.1007/s12599-\n024-00876-5\nBrown TB, Mann B, Ryder N, Subbiah M, Kaplan J, Dhariwal P,\nNeelakantan A, Shyam P, Sastry G, Askell A, Agarwal S,\nHerbert-Voss A, Krueger G, Henighan T, Child R, Ramesh A,\nZiegler DM, Wu J, Winter C, Hesse C, Chen M, Sigler E, Litwin\nM, Gray S, Chess B, Clark J, Berner C, McCandlish S, Radford\nA, Sutskever I, Amodei D (2020) Language models are few-shot\nlearners. In: Proceedings of the 34th international conference on\nneural information processing systems. Curran Associates Inc.,\nRed Hook, NY, USA, NIPS ’20, pp 1877–1901. https://doi.org/\n10.5555/3495724.3495883\nBruch S, Gai S, Ingber A (2023) An analysis of fusion functions for\nhybrid retrieval. ACM Trans Inf Syst 42(1):1–35. https://doi.org/\n10.1145/3596512"
     },
     {
-        "id": "test_006",
-        "split": "test",
-        "category": "query-processing",
-        "question": "How does query decomposition reduce complex GraphRAG queries?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 21}
+        "id": "candidate_007",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "What two key benefits do conversational agents provide over traditional enterprise search systems, and how do these benefits address the 79% employee dissatisfaction with existing user interfaces?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
         ],
-        "evidence": "The page says decomposition breaks original queries into smaller, more specific sub-queries."
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p1:c1583"
+        ],
+        "evidence": "tunately, current systems are not able to adequately meet\nemployees’ expectations. In fact, studies have shown that\n79% of employees are dissatisﬁed with the user interfaces\nof enterprise search systems (Cleverley and Burnett 2019).\nThis has led to a need for new approaches that can better\naddress the information needs of organizations.\nConversational agents (CAs) powered by Artiﬁcial\nIntelligence (AI) and transformer-based large language\nmodels (LLMs) in particular (Vaswani et al. 2017) have\nrevolutionized the way information can be accessed today.\nWhen compared to traditional enterprise systems, CAs\noffer two key beneﬁts: Firstly, they enable users to pose\nquestions in a natural and intuitive manner using natural\nlanguage, receiving responses that are similarly conversa-"
     },
     {
-        "id": "test_007",
-        "split": "test",
-        "category": "healthcare",
-        "question": "Which healthcare RAG survey page discusses static medical knowledge and hallucination risk?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 2}
+        "id": "candidate_014",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "What steps constitute the pre‑retrieval phase of Retrieval‑Augmented Generation, and in what way does the indexing step enhance efficient data access for question‑answering systems?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "The page lists those limitations of traditional LLMs."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 5
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p5:c379"
+        ],
+        "evidence": "and multi-hop retrieval approaches, encompassing iterative retrieve-generate cycles, follow this\nfour-phase structure. Figure 3 is the taxonomy tree of RAG’s core techniques.\n2.2.1\nPre-Retrieval. The pre-retrieval phase of retrieval-augmented generation lays the founda-\ntion for successful data preparation, ensuring efficient information retrieval. This phase includes\nessential tasks to prepare for effective data access.\nIndexing. The process starts with indexing, which establishes an organized system to enable fast\nand accurate retrieval of information. The specificity of indexing depends on the task and data\ntype. For example, sentence-level indexing is beneficial for question-answering systems to precisely"
     },
     {
-        "id": "test_008",
-        "split": "test",
-        "category": "healthcare",
-        "question": "Which medical RAG systems can create patient education, consent, medication, and symptom-checker content?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 6}
+        "id": "candidate_021",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "Which 2022 publication introduced the 'Retrieve, rerank, generate' framework, and in which conference proceedings was it presented?",
+        "relevant_documents": [
+            "3805774.pdf"
         ],
-        "evidence": "The page lists patient-facing applications of healthcare RAG."
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 31
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p31:c544"
+        ],
+        "evidence": "Proceedings of the Conference on Empirical Methods in Natural Language Processing. ACL, 6894–6910.\n[43] Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, and Haofen\nWang. 2023. Retrieval-augmented generation for large language models: A survey. arXiv:2312.10997. Retrieved from\nhttps://arxiv.org/abs/2312.10997\n[44] Michael Glass, Gaetano Rossiello, Md Faisal Mahbub Chowdhury, Ankita Naik, Pengshan Cai, and Alfio Gliozzo. 2022.\nRe2G: Retrieve, rerank, generate. In Proceedings of the Conference of the North American Chapter of the Association for\nComputational Linguistics: Human Language Technologies. ACL, 2701–2715.\n[45] Simon Gottschalk and Elena Demidova. 2018. EventKG: A multilingual event-centric temporal knowledge graph. In"
     },
     {
-        "id": "test_009",
-        "split": "test",
-        "category": "modular-rag",
-        "question": "Which page says modular RAG combines dense and sparse retrieval with knowledge graph integration?",
-        "relevant_documents": ["s00521-025-11666-9.pdf"],
-        "relevant_pages": [
-            {"document": "s00521-025-11666-9.pdf", "page": 16}
+        "id": "candidate_028",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "Which publication introduced the graph RAG approach to query-focused summarization, and which earlier work examined the contextuality of contextualized word representations?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
         ],
-        "evidence": "The core characteristics section mentions hybrid retrieval, knowledge graphs, and multi-source retrieval."
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 9
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p9:c674"
+        ],
+        "evidence": "graph RAG approach to query-focused summariza-\n609\ntion. arXiv preprint arXiv:2404.16130.\n610\nShahul Es, Jithin James, Luis Espinosa-Anke, and\n611\nSteven Schockaert. 2024. RAGAS: Automated evalu-\n612\nation of retrieval augmented generation. In Proceed-\n613\nings of the 18th Conference of the European Chap-\n614\nter of the Association for Computational Linguistics\n615\n(EACL 2024).\n616\nKawin Ethayarajh. 2019. How contextual are contextu-\n617\nalized word representations? In Proceedings of the\n618\n2019 Conference on Empirical Methods in Natural\n619\nLanguage Processing, pages 4809–4818.\n620\nElena Facco, Maria d’Errico, Alex Rodriguez, and\n621\nAlessandro Laio. 2017. Estimating the intrinsic di-\n622\nmension of datasets by a minimal neighborhood in-\n623\nformation. Scientific Reports, 7(1):1–8.\n624"
     },
     {
-        "id": "test_010",
-        "split": "test",
-        "category": "enterprise",
-        "question": "Which RAG article mentions dissatisfaction with enterprise search systems?",
-        "relevant_documents": ["s12599-025-00945-3.pdf"],
-        "relevant_pages": [
-            {"document": "s12599-025-00945-3.pdf", "page": 1}
+        "id": "candidate_035",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "How do the retrieval of trusted medical knowledge and the generation of evidence‑aligned responses together make RAG models especially valuable for medical question answering and treatment planning?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The catchword article cites employee dissatisfaction with enterprise search interfaces."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p1:c791"
+        ],
+        "evidence": "RAG models address critical limitations of LLMs, such as the tendency to ‘‘hallucinate’’ or produce inaccurate\ninformation—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature.\nThis dual process of retrieving and generating ensures that responses are both contextually accurate and aligned\nwith the latest clinical evidence, making RAG models especially valuable for medical question answering,\ndiagnostics, and treatment planning. This paper presents an in-depth exploration of RAG models and LLMs,\nspeciﬁcally within healthcare contexts, to meet the unique demands of medical data processing and decision\nsupport. It reviews various RAG architectures, including Naive, Advanced, and Modular RAG approaches,"
     },
     {
-        "id": "test_011",
-        "split": "test",
-        "category": "grounding",
-        "question": "How does RAG reduce hallucinations while providing references to stored contextual data?",
-        "relevant_documents": ["s12599-025-00945-3.pdf"],
-        "relevant_pages": [
-            {"document": "s12599-025-00945-3.pdf", "page": 6}
+        "id": "candidate_042",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "What components of the SHy pipeline contribute to its high precision on PubMedQA, and how does the combination of document‑specific retrieval and controlled generation support safe, high‑quality responses in the health sector?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
         ],
-        "evidence": "The page describes adding contextual information, reducing inaccurate answers, and grounding with references."
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 51
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p51:c1102"
+        ],
+        "evidence": "(yes/no) and long-form answer quality. The SHy pipeline achieves precision of 0.85 and BERTScore F1 of 0.83\non PubMedQA, outperforming non-RAG baselines. Manual usability evaluations further conﬁrm the system’s\neffectiveness, with most answers rated correct or near-complete across three use cases. The combination of\ndocument-speciﬁc retrieval and controlled generation enables the LLM to provide domain-relevant, veriﬁable\noutputs, thereby aligning with the model’s core goal of producing safe and high-quality responses in the health\nsector.\nCliniqIR [110]: A retrieval-based diagnostic decision support framework designed to address the challenge of\ndiagnosing rare and complex medical conditions with limited training data. The framework leverages unstruc-"
     },
     {
-        "id": "test_012",
-        "split": "test",
-        "category": "benchmarks",
-        "question": "Where does the GraphRAG survey list QA benchmarks including WebQSP, CWQ, and GrailQA?",
-        "relevant_documents": ["3777378.pdf"],
-        "relevant_pages": [
-            {"document": "3777378.pdf", "page": 31}
+        "id": "candidate_049",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "Which retrieval‑fusion type combines a white‑box approach that requires fine‑tuning decoders with high suitability for knowledge‑intensive tasks, and what are its integration complexity and architectural modification requirements?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
         ],
-        "evidence": "Table 3 includes QA benchmarks such as WebQSP, CWQ, and GrailQA."
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 17
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p17:c1362"
+        ],
+        "evidence": "etary LLMs\nQuery-based \n(Feature \nConcat)\nFID, RETRO-\nPROMPT, \nLUMEN\nWhite-box \n(require \nfine-tuning \ndecoders)\nHigh\nModerate\nModerate\nKnowledge-\nintensive tasks, \nencoder-decod­\ner architecture\nLogits-based \n(Ensemble)\nkNN-LM, \nkNN-MT, \nkNN-Adapter\nBlack-box, \nWhite-box (re­\nquire logits)\nModerate\nModerate\nModerate\nLightweight \nintegration, \nplug-and-play\nLogits-based \n(Calibration)\nRobust-kNN-MT, \nSource-Context\nBlack-box, \nWhite-box (re­\nquire logits)\nModerate\nModerate\nModerate\nRobust genera­\ntion, uncertainty \ncalibration, do­\nmain adaptation\nLatent \n(Attention)\nRETRO, \nEnc-Dec, \nLONGMEM\nWhite-box \n(require \narchitecture \nmodification)\nLow\nModerate\nHigh\nLarge-scale \npre-training, \ncomplex rea­\nsoning tasks\nLatent \n(Weighted \nAddition)\nEAE, ReFusion\nWhite-box \n(require \narchitecture"
+    },
+    {
+        "id": "candidate_056",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "Which work introduced a hybrid retrieval augmentation approach, and what specific NLP task does it aim to solve?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 49
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p49:c1554"
+        ],
+        "evidence": "tions of the association for computational linguistics 11:1316–1331. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​1​6​2​/​T​A​C​L​_​A​\n_​0​0​6​0​5​\nReid M, Savinov N, Teplyashin D (2024) Gemini 1.5: Unlocking multimodal understanding across millions \nof tokens of context. arXiv:abs/2403.05530\nReimers N, Gurevych I (2019) Sentence-bert: Sentence embeddings using siamese bert-networks. In: Pro­\nceedings of the 2019 conference on empirical methods in natural language processing and the 9th inter­\nnational joint conference on natural language processing (EMNLP-IJCNLP). pp 3980–3990\nRen Y, Cao Y, Guo P (2023) Retrieve-and-sample: Document-level event argument extraction via hybrid \nretrieval augmentation. In: Proceedings of the 61st annual meeting of the association for computational"
+    },
+    {
+        "id": "candidate_063",
+        "split": "train",
+        "category": "multi_hop",
+        "question": "According to the passage, how does incorporating Data Mesh with RAG relate to organizational performance, and what mechanism within RAG contributes to this effect?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 7
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p7:c1631"
+        ],
+        "evidence": "questions about the development of internal versus external\ncapabilities (Nevo et al. 2007). The following research\nquestions are examples of BISE scholars conducting\nresearch at the organizational level: Do high levels of data\nmanagement capability, e.g., Data Mesh including RAG,\nlead to high levels of organizational performance?, What is\nthe optimal balance of data going into RAG versus ﬁne-\nTable 2 Summary of opportunities empowered by RAG-based architectures\nOpportunities\nDescription\nEnhanced contextualized\nunderstanding\nRAG architectures ‘‘use the input sequence x to retrieve text documents z and use them as additional\ncontext’’ (Lewis et al. 2020, p. 2). Therefore, a RAG-based system does have an extended contextual\nunderstanding compared to foundation models."
+    },
+    {
+        "id": "candidate_006",
+        "split": "train",
+        "category": "procedural",
+        "question": "How does the paper categorize retrieval fusion techniques in RAG, and which dimensions are used to compare them?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p1:c1278"
+        ],
+        "evidence": "date issues, and lacking domain-specific expertise. The appearance of retrieval-augmented \ngeneration (RAG), which leverages an external knowledge base to augment LLMs, miti­\ngates these limitations. This paper presents a systematic review of RAG techniques for \nnatural language processing (NLP), with a focus on retrievers and retrieval fusions. We \nintroduce a novel taxonomy of retrieval fusions, such as query-based, logits-based, latent, \nand parametric fusion, and provide structured comparisons across accessibility, efficiency, \nand use cases. The paper further examines RAG applications across diverse NLP tasks, \ndiscusses evaluation methodologies and benchmark limitations, and analyzes training \nparadigms with and without knowledge base updates. Finally, we explore industrial de­"
+    },
+    {
+        "id": "candidate_013",
+        "split": "train",
+        "category": "procedural",
+        "question": "How does the article organize the Retrieval‑Augmented Generation paradigm into distinct phases, and what are those four categories?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p1:c356"
+        ],
+        "evidence": "provides a cost-effective solution to the generation of plausible but possibly incorrect responses by LLMs,\nthereby enhancing the accuracy and reliability of their outputs through the use of real-world data. As RAG\ngrows in complexity and incorporates multiple concepts that can influence its performance, this article\norganizes the RAG paradigm into four categories: pre-retrieval, retrieval, post-retrieval, and generation,\noffering a detailed perspective from the retrieval viewpoint. It outlines RAG’s mechanics and discusses the\nfield’s progression through the analysis of significant studies. Additionally, the article introduces evaluation\nmethods for RAG, addressing the challenges faced and proposing future research directions. By offering an"
+    },
+    {
+        "id": "candidate_020",
+        "split": "train",
+        "category": "procedural",
+        "question": "According to the passage, what steps are required to retrieve the paper identified by arXiv:2303.08774?",
+        "relevant_documents": [
+            "3805774.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "3805774.pdf",
+                "page": 28
+            }
+        ],
+        "relevant_chunks": [
+            "3805774.pdf:p28:c521"
+        ],
+        "evidence": "arXiv:2303.08774. Retrieved from https://arxiv.org/abs/2303.08774\n[2] Qingyao Ai, Keping Bi, Jiafeng Guo, and W. Bruce Croft. 2018. Learning a deep listwise context model for ranking\nrefinement. In Proceedings of the 41st International ACM SIGIR Conference on Research and Development in Information\nRetrieval. 135–144.\n[3] Alexandr Andoni, Piotr Indyk, Huy L. Nguyen, and Ilya P. Razenshteyn. 2014. Beyond locality-sensitive hashing. In\nProceedings of the 2014 Annual ACM-SIAM Symposium on Discrete Algorithms. 1018–1028.\n[4] Sunil Arya, David M. Mount, Nathan S. Netanyahu, Ruth Silverman, and Angela Y. Wu. 1998. An optimal algorithm\nfor approximate nearest neighbor searching fixed dimensions. Journal of the ACM 45, 6 (1998), 891–923."
+    },
+    {
+        "id": "candidate_027",
+        "split": "train",
+        "category": "procedural",
+        "question": "What sequence of steps is followed to evaluate a system's structural properties, semantic characteristics, generation quality, and efficiency according to the described evaluation protocol?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 7
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p7:c658"
+        ],
+        "evidence": "Evaluation.\nWe evaluate following the protocol\n439\nin Secti 4.4 across three dimensions.\nFor cor-\n440\npus analysis, we compute structural metrics (LCC\n441\nRatio, Density, Clustering Coefficient) (Newman,\n442\n2010; Sun et al., 2024; Watts and Strogatz, 1998)\n443\nand semantic metrics (Intrinsic Dimension, Dis-\n444\npersion, Hubness) (Facco et al., 2017; Wang and\n445\nIsola, 2020; Radovanovi´c et al., 2010). For genera-\n446\ntion quality, we measure Semantic F1 (Zhang et al.,\n447\n2020), Coverage, Faithfulness (Es et al., 2024),\n448\nand LLM-as-a-Judge accuracy using GPT-4o as the\n449\nevaluator (OpenAI, 2023). For efficiency, we track\n450\ntoken consumption decomposed into retrieval and\n451\ngeneration costs (Jin et al., 2024). Implementation\n452\ndetails are provided in Appendix C.1.\n453\n5.2"
+    },
+    {
+        "id": "candidate_034",
+        "split": "train",
+        "category": "procedural",
+        "question": "What steps does the algorithm follow to reject a question when knowledge leakage is detected?",
+        "relevant_documents": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "8119_RAGRouter_Bench_A_Dataset.pdf",
+                "page": 24
+            }
+        ],
+        "relevant_chunks": [
+            "8119_RAGRouter_Bench_A_Dataset.pdf:p24:c769"
+        ],
+        "evidence": "30:\nif type == \"multi_hop\" then\n31:\nfor d ∈Dsupp do\n32:\nif Meval(q, {d}) ≈a then\n▷Can single doc answer it?\n33:\nvalid ←False; break\n34:\nend if\n35:\nend for\n36:\nend if\n37:\nCheck 3: Knowledge Leakage (LLM Prior Knowledge)\n38:\naprior ←Meval(Promptclosed_book, q)\n▷Ask without context\n39:\nif Sim(aprior, a) > τleak then\n40:\nvalid ←False\n▷Reject if LLM already knows the answer\n41:\nend if\n42:\nif valid then Qfinal ←Qfinal ∪{x}\n43:\nend if\n44: end for\n45: return Qfinal\n24"
+    },
+    {
+        "id": "candidate_041",
+        "split": "train",
+        "category": "procedural",
+        "question": "How does the described hybrid LLM architecture balance domain‑specific knowledge integration with computational efficiency to improve response quality in medical dialog systems?",
+        "relevant_documents": [
+            "s00521-025-11666-9.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s00521-025-11666-9.pdf",
+                "page": 45
+            }
+        ],
+        "relevant_chunks": [
+            "s00521-025-11666-9.pdf:p45:c1058"
+        ],
+        "evidence": "balancing domain-speciﬁc knowledge integration with computational efﬁciency. This approach not only\nimproves response quality but also addresses critical healthcare needs by enabling scalable, accurate medical\ndialog systems. Future directions include expanding to multilingual medical conversations and integrating real-\ntime clinical decision support, further bridging gaps in healthcare accessibility. The work underscores the\npotential of hybrid LLM architectures to transform patient-provider interactions while maintaining rigorous\nstandards for accuracy and safety.\nNeural Computing and Applications (2025) 37:28191–28267\n123\nhttps://doi.org/10.1007/s00521-025-11666-9\n28235"
+    },
+    {
+        "id": "candidate_048",
+        "split": "train",
+        "category": "procedural",
+        "question": "How does the retrieval pipeline described in the passage process a query—from encoding and indexing to fetching top‑k results and applying post‑processing—and what are the stated time and space complexities of these steps?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 11
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p11:c1335"
+        ],
+        "evidence": "(line 2), and fetching the knowledge for fusion (line 3). These three steps depend on the \nspecific APIs of encoders, indexing, and the vector database. After obtaining the top-k \nretrievals, optimizations for post-processing are applied (line 4). The time complexity is \ninline-eq - IEq6 0\n, where inline-eq-IEq61, inline-eq-IEq62, and inline-eq-IEq63 are the cost of per­\nforming ANN search, fetching neighbor values from the disk, and post-processing. The \nspace complexity is inl i ne-eq-IEq64.\n4  Retrieval fusions\nRetrieval fusions refer to how to leverage the retrieved information to improve generators’ \nperformance. Basically, there are four types of retrieval fusions: query-based fusions, logits-\nbased fusions, latent fusions, and parametric fusions."
+    },
+    {
+        "id": "candidate_055",
+        "split": "train",
+        "category": "procedural",
+        "question": "How does the Mrag‑bench benchmark assess retrieval‑augmented multimodal models, as described in the passage?",
+        "relevant_documents": [
+            "s10462-026-11605-7.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s10462-026-11605-7.pdf",
+                "page": 46
+            }
+        ],
+        "relevant_chunks": [
+            "s10462-026-11605-7.pdf:p46:c1527"
+        ],
+        "evidence": "Hu Y, Lu Y (2024) RAG and RAU: a survey on retrieval-augmented language model in natural language \nprocessing. arXiv:abs/2404.19543\nHu W, Gu J, Dou Z (2025a) Mrag-bench: vision-centric evaluation for retrieval-augmented multimodal mod­\nels. In: Proceedings of the thirteenth international conference on learning representations (ICLR)\nHu Z, Murthy V, Pan Z (2025b) Hedrarag: Coordinating LLM generation and database retrieval in heteroge­\nneous RAG serving. arXiv:abs/2507.09138\nHui Y, Lu Y, Zhang H (2024) UDA: A benchmark suite for retrieval augmented generation in real-world \ndocument analysis. In: Advances in neural information processing systems, vol 38. (NeurIPS)\nIshiwatari S, Yao J, Liu S (2017) Chunk-based decoder for neural machine translation. In: Proceedings of the"
+    },
+    {
+        "id": "candidate_062",
+        "split": "train",
+        "category": "procedural",
+        "question": "What steps must an organization take to prepare data and infrastructure for implementing a RAG‑based system according to the passage?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 6
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p6:c1623"
+        ],
+        "evidence": "ern concepts such as data mesh structures (Dehghani 2022;\nBlohm et al. 2024) can also be considered as a useful\napproach for developing RAG-based systems. In addition,\nmuch effort is required to ensure the high quality of the\nadditional data. In practice, there may be cases where the\ndata sources contain counterfactual or even false informa-\ntion that should be eliminated. Therefore, organizations\nneed to allocate more resources and build new capabilities,\nsuch as MLOps capabilities, to implement RAG-based\nsystems.\nIn addition to data management issues, the underlying\ndata inevitably presents new challenges in terms of\nunwanted bias effects. This is because organizations have a\nnew way of adding data to the AI infrastructure via a vector"
+    },
+    {
+        "id": "candidate_067",
+        "split": "test",
+        "category": "causal",
+        "question": "What effect does retrieval augmentation have on hallucination in conversational models, according to the passage?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 11
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p11:c1663"
+        ],
+        "evidence": "gradient-based localization. In: 2017 IEEE international confer-\nence on computer vision (ICCV), pp 618–626, https://doi.org/10.\n1109/ICCV.2017.74\nShuster K, Poff S, Chen M, Kiela D, Weston J (2021) Retrieval\naugmentation reduces hallucination in conversation. https://doi.\norg/10.48550/arXiv.2104.07567\nSteck H, Ekanadham C, Kallus N (2024) Is cosine-similarity of\nembeddings really about similarity? In: Companion proceedings\nof\nthe\nACM\nweb\nconference\n2024,\nACM,\nSingapore,\npp 887–890. https://doi.org/10.1145/3589335.3651526\nStrobel G, Banh L (2024) What did the doctor say? Empowering\npatient comprehension with generative artiﬁcial intelligence. In:\nECIS 2024 proceedings, Paphos\nTouvron H, Martin L, Stone K, Albert P, Almahairi A, Babaei Y,"
+    },
+    {
+        "id": "candidate_074",
+        "split": "test",
+        "category": "causal",
+        "question": "Why does KILT utilize BLEU scores and filtering when aligning Wikipedia snapshots for retrieval?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 19
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p19:c1799"
+        ],
+        "evidence": "them through text continuation, question answering, hallu­\ncination correction, and open-domain multi-document sum­\nmary. MIRAGE [350] assesses RAG in the medical domain, \nfocusing on the performance of medical question-answering \nsystems. KILT [351] aligns Wikipedia snapshots to verify \ninformation accuracy, using BLEU scores to pinpoint rel­\nevant texts and filtering to uphold quality, thus providing \ndiverse retrieval systems for evidence-backed predictions or \ncitations.\nOne branch conditions on the original prompt, while the \nother decomposes the prompt into anatomical scripts and \nretrieves similar motions. RetDream  [50] retrieves 3D \nassets to augment the variational score distillation [333] \nof 2D diffusion models. These assets offer geometric and"
+    },
+    {
+        "id": "candidate_081",
+        "split": "test",
+        "category": "causal",
+        "question": "Why does prompt overload dilute the coherence and clarity of the generated response?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 4
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p4:c1925"
+        ],
+        "evidence": "SN Computer Science\n  576 \n \nPage 4 of 16\nSN Computer Science           (2026) 7:576 \nAdditional reranking methods reorder the initial retrieval \nresults by examining deeper semantic and contextual cues \n[6, 7]. Hybrid retrieval models that combine dense and \nsparse vector methods can further improve performance by \nleveraging the strengths of both approaches [15, 20].\nDuring the generation phase, the system integrates the \nretrieved chunks into the prompt for the LLM, ensuring that \nthe final response is grounded in relevant external knowl­\nedge [5, 15]. Effective prompt construction helps the model \nfocus on the most pertinent information and avoid prompt \noverload, where extraneous data can dilute coherence and \nclarity. Advanced filtering techniques such as passage scor­"
+    },
+    {
+        "id": "candidate_088",
+        "split": "test",
+        "category": "causal",
+        "question": "According to the title of reference 2, what phenomenon is said to be sparked by early experiments with GPT‑4?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 14
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p14:c1999"
+        ],
+        "evidence": "References\n1.\t\nBenbya H, Strich F, Tamm T. Navigating generative artificial \nintelligence promises and perils for knowledge and creative work. \nJ Assoc Inf Syst. 2024;25(1):23–36. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​7​7​0​5​/​1​j​a​i​\ns​.​0​0​8​6​1​.​\n2.\t\nBubeck S, Chandrasekaran V, Eldan R, Gehrke J, Horvitz E, \nKamar E, Lee P, Lee YT, Li Y, Lundberg S, Nori H, Palangi H, \nRibeiro MT, Zhang Y. Sparks of artificial general intelligence: \nearly experiments with GPT-4. arXiv. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​4​8​5​5​0​/​a​r​\nX​i​v​.​2​3​0​3​.​1​2​7​1​2​.​\n3.\t\nOpenAI et al. GPT-4 Technical report. arXiv. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​4​\n8​5​5​0​/​a​r​X​i​v​.​2​3​0​3​.​0​8​7​7​4​.​\n4.\t\nKandpal N, Deng H, Roberts A, Wallace E, Raffel C. Large lan­"
+    },
+    {
+        "id": "candidate_095",
+        "split": "test",
+        "category": "causal",
+        "question": "Why does translating natural language into SQL or GQL with LLMs enhance the efficiency and performance of database management systems?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 15
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p15:c2106"
+        ],
+        "evidence": "natural language can be translated into structured query language (SQL) or graph query language (GQL) using LLMs. This \nenables non-expert users to interact with the database more intuitively. In addition, LLMs can suggest relationships and \nentities for database schema design based on given data, thus improving the overall efficiency of database management \nsystems. For instance, BERT and GPT-3 models have been employed to generate and optimize queries, providing a user-\nfriendly interface for querying databases and enhancing query performance[54]. LLM-augmented KGs are categorized \ninto five groups based on task types: KG embedding, KG completion, KG construction, KG-to-text generation, and KG"
+    },
+    {
+        "id": "candidate_068",
+        "split": "test",
+        "category": "comparative",
+        "question": "How do advancements in model algorithms differ from the growth of foundational models in contributing to progress, as described in the passage?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p1:c1671"
+        ],
+        "evidence": "REVIEW/SURVEY PAPERS\nData Science and Engineering (2026) 11:1–29\nhttps://doi.org/10.1007/s41019-025-00335-5\nPenghao Zhao and Hailin Zhang have contributed equally to this \nwork.\n\t\n Fangcheng Fu\nccchengff@sjtu.edu.cn\n\t\n Wentao Zhang\nwentao.zhang@pku.edu.cn\n\t\n Bin Cui\nbin.cui@pku.edu.cn\nPenghao Zhao\nhymiezhao@gmail.com\nHailin Zhang\nz.hl@pku.edu.cn\nQinhan Yu\nyuqinhan@stu.pku.edu.cn\nZhengren Wang\nwzr@stu.pku.edu.cn\nYunteng Geng\n1800012997@pku.edu.cn\nLing Yang\nyangling0818@163.com\nJie Jiang\nzeus@tencent.com\n1 \nPeking University, Beijing, China\n2\t\nTencent, Shenzhen, China\n3\t\nShanghai Jiao Tong University, Shanghai, China\nAbstract\nAdvancements in model algorithms, the growth of foundational models, and access to high-quality datasets have propelled"
+    },
+    {
+        "id": "candidate_075",
+        "split": "test",
+        "category": "comparative",
+        "question": "In what ways do the retrieval strategies described by Robertson & Zaragoza (2009) and Karpukhin et al. (2020) differ?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 22
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p22:c1820"
+        ],
+        "evidence": "16. Raffel C, Shazeer N, Roberts A et al (2020) Exploring the limits \nof transfer learning with a unified text-to-text transformer. JMLR \n21:140\n17. Fedus W, Zoph B, Shazeer N (2022) Switch transformers: scal­\ning to trillion parameter models with simple and efficient sparsity. \nJMLR 23(120):1–39\n18. Kaplan J, McCandlish S et al (2020) Scaling laws for neural lan­\nguage models. ​h​t​t​p​s​:​/​/​a​r​x​i​v​.​o​r​g​/​a​b​s​/​2​0​0​1​.​0​8​3​6​1 \n19. Robertson SE, Zaragoza H (2009) The probabilistic relevance \nframework: BM25 and beyond. FTIR 3(4):333–389\n20. Karpukhin V, Oguz B, Min S et al (2020) Dense passage retrieval \nfor open-domain question answering. In: EMNLP\n21. Johnson J, Douze M, Jégou H (2021) Billion-scale similarity \nsearch with GPUs. IEEE Trans Big Data 7(3):535–547"
+    },
+    {
+        "id": "candidate_082",
+        "split": "test",
+        "category": "comparative",
+        "question": "How does forward and backward citation tracking compare to relying solely on database search in mitigating keyword and database bias?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 5
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p5:c1936"
+        ],
+        "evidence": "uation, or attribution that does not explicitly study RAG; \nnevertheless, we acknowledge that adjacent work may \nuse alternative terminology (e.g., “retrieval-augmented”, \n“grounded generation”) and therefore complemented the \ndatabase search with forward/backward citation tracking \nand explicitly discuss potential keyword and database bias \nas a threat to validity. As an additional mitigation, we applied \nforward and backward citation tracking to reduce the risk of \nmissing relevant work that uses alternative terminology.\nIn the concluding step of the SLR, overarching themes \ndrawn from these 12 papers were organized into a con­\ncept matrix, following the recommendations of [29]. These \nresults will be presented in the following section.\nResults"
+    },
+    {
+        "id": "candidate_089",
+        "split": "test",
+        "category": "comparative",
+        "question": "In what ways do the three cited RAG approaches differ regarding their primary application focus or target task?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 15
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p15:c2010"
+        ],
+        "evidence": "RAG: applying dynamic document relevance to retrieval-aug­\nmented generation for question-answering. arXiv. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​\n1​0​.​4​8​5​5​0​/​a​r​X​i​v​.​2​4​0​6​.​0​7​3​4​8​.​\n24.\t Yan S-Q, Gu J-C, Zhu Y, Ling Z-H. Corrective retrieval augmented \ngeneration. arXiv. https:/​/doi.or​g/10.48​550/a​rXiv.2401.15884.\n25.\t He X, Tian Y, Sun Y, Chawla NV, Laurent T, LeCun Y, Bresson X, \nHooi B. G-Retriever: retrieval-augmented generation for textual \ngraph understanding and question answering. Curran Associates, \nInc. (2024). ​h​t​t​p​s​:​/​/​p​r​o​c​e​e​d​i​n​g​s​.​n​e​u​r​i​p​s​.​c​c​/​p​a​p​e​r​_​f​​i​l​e​s​/​p​a​p​e​r​/​2​0​2​\n4​/​f​i​l​e​/​e​f​a​f​1​c​9​7​2​6​6​4​8​c​8​b​a​3​6​3​a​5​c​9​2​7​4​4​0​5​2​9​-​P​a​p​e​r​-​C​o​n​f​e​r​e​n​c​e​.​p​\nd​f​.​"
+    },
+    {
+        "id": "candidate_096",
+        "split": "test",
+        "category": "comparative",
+        "question": "How does the Structured Knowledge Transformation (SKT) module differ from the Knowledge Editing (IKE) method in terms of their function for updating domain‑specific LLMs?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 17
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p17:c2122"
+        ],
+        "evidence": "gathered in this phase is then organized into KGs, allowing for a complete grasp of the context. In the second step, a \nStructured Knowledge Transformation (SKT) module is used to convert the structured knowledge into descriptions in \nnatural language. As a result of this transformation, the knowledge becomes more usable and appropriate for updating \ndomain-specific LLMs. After that, the generated natural language descriptions are utilized to improve the LLMs through \nthe Knowledge Editing (IKE) method, which incorporates the new knowledge without requiring significant retraining. This \ntwo-stage approach enables efficient updates, which improve the LLM’s performance in specific tasks by incorporating \ncorrect and up-to-date information [65]."
+    },
+    {
+        "id": "candidate_066",
+        "split": "test",
+        "category": "conceptual",
+        "question": "What common research theme links the works cited in the passage?",
+        "relevant_documents": [
+            "s12599-025-00945-3.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s12599-025-00945-3.pdf",
+                "page": 10
+            }
+        ],
+        "relevant_chunks": [
+            "s12599-025-00945-3.pdf:p10:c1655"
+        ],
+        "evidence": "Khan AA, Hasan MT, Kemell KK, Rasku J, Abrahamsson P (2024)\nDeveloping retrieval augmented generation (RAG) based LLM\nsystems from PDFs: an experience report. https://doi.org/10.\n48550/ARXIV.2410.15944\nLewis P, Perez E, Piktus A, Petroni F, Karpukhin V, Goyal N, Ku¨ttler\nH, Lewis M, Yih Wt, Rockta¨schel T, Riedel S, Kiela D (2020)\nRetrieval-augmented generation for knowledge-intensive NLP\ntasks. In: Proceedings of the 34th international conference on\nneural information processing systems, Curran, Red Hook, NIPS\n’20, pp 9459–9474. https://doi.org/10.5555/3495724.3496517\nLins S, Pandl KD, Teigeler H, Thiebes S, Bayer C, Sunyaev A (2021)\nArtiﬁcial\nintelligence\nas\na\nservice.\nBus\nInf\nSyst\nEng\n63(4):441–456. https://doi.org/10.1007/s12599-021-00708-w"
+    },
+    {
+        "id": "candidate_073",
+        "split": "test",
+        "category": "conceptual",
+        "question": "How does the case‑based reasoning paradigm used by ECBRF facilitate prompt construction in knowledge‑graph‑based RAG systems?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 16
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p16:c1779"
+        ],
+        "evidence": "forms or entities from the knowledge graph for prompt con­\nstruction. Uni-Parser  [92] includes entities from mention \ndetection, 2-hop paths extraction, and tables from databases \ninto generator input. ECBRF [93] follows the case-based \nreasoning paradigm [267], retrieving similar triplet to build \nprompt input. FC-KBQA  [268] extracts relevant classes, \nrelations, and entities from BM25 or mention detection, \nStructGPT [269] extracts relevant triplets and nearest enti­\nties, and KAPING  [270] extracts relevant facts through \nentity matching. Sen et al. [271] replaced the retrieval with \na relation distribution generation model for weighted trip­\nlets. Retrieve-Rewrite-Answer  [272] retrieves subgraphs \ninto prompts using hop prediction, relation path prediction,"
+    },
+    {
+        "id": "candidate_080",
+        "split": "test",
+        "category": "conceptual",
+        "question": "In what way does the extended evaluation framework described in the passage integrate retrieval and generation dimensions with evaluator families, and how does it systematize dataset and question-type characteristics?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 2
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p2:c1914"
+        ],
+        "evidence": "across various dimensions and metrics?\nRQ2\t What types of datasets and questions are available for \napplying these evaluation dimensions and metrics?\nRQ3\t How can the proposed evaluation framework be effec­\ntively applied in real-world scenarios with adaptation \nto advancements in RAG methodologies?\nCompared to our KMIS 2024 conference paper, this jour­\nnal article extends the contribution in several important \nrespects by moving from a primarily metric-focused \noverview towards an end-to-end evaluation perspective \nthat explicitly links retrieval and generation dimensions \nto evaluator families. In addition, we systematize dataset \nand question-type characteristics together with the input \nprerequisites required to apply specific metrics, and we"
+    },
+    {
+        "id": "candidate_087",
+        "split": "test",
+        "category": "conceptual",
+        "question": "How does defining multiple contexts (n contexts) enable monitoring and adjustment of retrieval steps and generation evaluation in an adaptive RAG pipeline?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 13
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p13:c1988"
+        ],
+        "evidence": "often incorporate dynamic mechanisms that adjust retrieval \nstrategies based on real-time feedback or evolving contexts. \nThis necessitates measuring both the context relevance of \neach retrieval step and the coherence of the aggregated \ncontext. Accordingly, it is beneficial to define n contexts, \ndenoted as inlin e-eq- I E q 3 4\n, which are to be investigated \nand evaluated from the pipeline. This approach enables \nmonitoring the performance of different retrieval steps, with \nanalogous adjustments applied to the evaluation of the gen­\neration component [36].\nAnother important dimension is Adaptability. Evaluating \nthese adaptive features involves monitoring system Robust­\nness and Latency, ensuring that improvements in response \nquality do not compromise performance efficiency [40]."
+    },
+    {
+        "id": "candidate_094",
+        "split": "test",
+        "category": "conceptual",
+        "question": "Explain how a Knowledge Graph can be employed to detect fraudulent activity in both the financial and insurance sectors, based on the mechanisms outlined in the passage.",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 12
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p12:c2089"
+        ],
+        "evidence": "detection of complex patterns and relationships that might indicate fraudulent activity. A KG can model relationships \nbetween bank accounts, transactions, and individuals in the financial industry. By analyzing these relationships, the \nsystem can identify unusual patterns, such as a sudden increase in transactions between accounts with no previous \nconnection, which might indicate money laundering or other fraudulent activities. Similarly, in the insurance industry, \nKGs can be used to detect fraudulent claims by linking policyholders, claims, medical records, and other relevant \nentities. If a KG identifies that a particular medical provider is connected to a disproportionately high number of similar"
+    },
+    {
+        "id": "candidate_071",
+        "split": "test",
+        "category": "definition",
+        "question": "What is a multi-head attention layer and how does it contribute to the retrieval process according to the passage?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 10
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p10:c1736"
+        ],
+        "evidence": "utilizes a multi-head attention layer to capture different \ninformational aspects, thereby increasing the accuracy of \nthe retrieval process.\n3.2.3  Generator Enhancement\nIn RAG systems, the quality of the generator often deter­\nmines the quality of the final output results. Therefore, the \nability of the generator determines the upper limit of the \nentire RAG system’s effectiveness.\n3.2.3.1  Prompt \nEngineering  Technologies \nin \nprompt \nengineering  [169] that focus on improving the quality of \nLLMs’ output, such as prompt compression, Stepback \nPrompt  [170], Active Prompt  [171], Chain of Thought \nPrompt [134], etc., are all applicable to LLM generators in \nRAG systems. LLMLingua [172] applies a small model to \ncompress the overall length of the query to accelerate model"
+    },
+    {
+        "id": "candidate_078",
+        "split": "test",
+        "category": "definition",
+        "question": "What is the Retrieve‑rewrite‑answer framework and what type of enhancement does it provide for large language models?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 27
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p27:c1882"
+        ],
+        "evidence": "267. Leake D, Crandall DJ (2020) On bringing case-based reasoning \nmethodology to deep learning. In: ICCBR\n268. Zhang L, Zhang J et al (2023) FC-KBQA: a fine-to-coarse com­\nposition framework for knowledge base question answering. In: \nACL\n269. Jiang J, Zhou K et al (2023) Structgpt: a general framework for \nlarge language model to reason over structured data. In: EMNLP\n270. Baek J, Aji AF, Saffari A (2023) Knowledge-augmented lan­\nguage model prompting for zero-shot knowledge graph question \nanswering. arXiv:2306.04136\n271. Sen P, Mavadia S, Saffari A (2023) Knowledge graph-augmented \nlanguage models for complex question answering. In: NLRSE\n272. Wu Y, Hu N, Bi S et al (2023) Retrieve-rewrite-answer: a kg-to-\ntext enhanced LLMs framework for knowledge graph question"
+    },
+    {
+        "id": "candidate_085",
+        "split": "test",
+        "category": "definition",
+        "question": "What is Lexical Matching and why is it considered a reliable evaluator for correctness in existing datasets?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 10
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p10:c1967"
+        ],
+        "evidence": "ing correctness and faithfulness due to their clearly defined \nground-truth references [42–44]. These references facilitate \nthe reliable use of Lexical Matching as the primary evalua­\ntor for these datasets. In contrast, Synthetic Datasets enable \nthe direct assessment of a broader range of evaluation \ndimensions, often relying on advanced evaluators such as \nLLM-as-a-Judge. Moreover, this approach is model-agnos­\ntic, allowing for seamless integration across different LLM \narchitectures and configurations [31, 39].\nWhen comparing both approaches, existing datasets offer \nhigh reliability in evaluating Correctness due to their hand­\ncrafted question–answer pairs, which also encourage the \nformulation of realistic queries to the system. Conversely,"
+    },
+    {
+        "id": "candidate_092",
+        "split": "test",
+        "category": "definition",
+        "question": "What is a large language model (LLM) according to the passage, and which tasks does it excel at?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 6
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p6:c2056"
+        ],
+        "evidence": "the advancements and distinctions each organization contributes to Natural Language Processing through their respec-\ntive models. Figure  1 illustrates the key milestones in developing LLMs, showcasing the major advancements in the field.\n2.2  \u0007Capabilities and applications of large language models\nLLMs have revolutionized the natural language processing (NLP) field by enabling the completion of various tasks. They \nare particularly adept at generating text, showcasing their abilities in creative writing, dialogue systems, and content \ncreation [5]. Text summarizing - distilling key information from long documents very fast - is equally good as translating \ntext between different languages with high precision [15]."
+    },
+    {
+        "id": "candidate_099",
+        "split": "test",
+        "category": "definition",
+        "question": "What are adaptive integration techniques as described in the context of combining knowledge graphs with large language models?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 25
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p25:c2175"
+        ],
+        "evidence": "graphs, offering significant benefits for natural language tasks. The key findings of this survey emphasize the importance \nof adaptive integration techniques tailored to domain-specific requirements. Scalability and performance optimization \nare crucial for effectively handling large volumes of data and ensuring responsiveness in real-time applications. \nMoreover, we identified that the effectiveness of these integration approaches is best evaluated using a combination of \nquantitative metrics (e.g., precision, recall, F1-score) and qualitative assessments (e.g., interpretability, factual consistency, \nand enrichment capability). These metrics enable a holistic evaluation of how well KGs and LLMs work together to"
+    },
+    {
+        "id": "candidate_072",
+        "split": "test",
+        "category": "factual",
+        "question": "Which model incorporates a confidence network to merge probabilities from the AST prefix datastore with the seq2tree model's output?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 14
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p14:c1758"
+        ],
+        "evidence": "using edit distance, then extracts n-gram action subtrees \nfrom ASTs. During LSTM-based generation, the processed \nsubtrees are leveraged through logits at each decoding step. \nkNN-TRANX [120] uses a seq2tree model to convert NL \nto code AST. During each decoding step, hidden states are \nsearched in the AST prefix datastore to create new prob­\nabilities, later merged with the seq2tree model’s output via \na confidence network.\nToolCoder  [232] generates code containing special \ntokens. When it encounters these tokens, ToolCoder per­\nforms online searches or offline retrievals to fill in the \nblanks with API calls, which is a specialized form of specu­\nlative RAG.\n4.2.2  Code Summarization\nCode summarization tasks in turn convert the code into NL \ndescriptions."
+    },
+    {
+        "id": "candidate_079",
+        "split": "test",
+        "category": "factual",
+        "question": "List the academic and research institutions associated with the authors of the survey article mentioned in the passage.",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p1:c1904"
+        ],
+        "evidence": "SURVEY ARTICLE\nSN Computer Science\nSN Computer Science           (2026) 7:576 \nhttps://doi.org/10.1007/s42979-026-05134-x\n Simon Knollmeyer and Oğuz Caymazer have contributed equally to \nthis work.\n\t\n Simon Knollmeyer\nSimon.Knollmeyer@thi.de\nOğuz Caymazer\no_caym01@uni-muenster.de\nLeonid Koval\nLeonid.Koval@thi.de\nMuhammad Uzair Akmal\nMuhammadUzair.Akmal@thi.de\nSaara Asif\nSaara.Asif@thi.de\nSelvine G. Mathias\nSelvineGeorge.Mathias@thi.de\nDaniel Großmann\nDaniel.Grossmann@thi.de\n1\t\nTechnische Hochschule Ingolstadt, AImotion Bavaria, \nApplication Cluster “Digital Production”, Esplanade 10, \n85049 Ingolstadt, Bavaria, Germany\n2\t\nDepartment of Information Systems, University of Münster, \nSchlossplatz 2, 48149 Münster, North Rhine-Westphalia, \nGermany\nAbstract"
+    },
+    {
+        "id": "candidate_086",
+        "split": "test",
+        "category": "factual",
+        "question": "What are the three distinct steps of the evaluation process for RAG systems as outlined by Yu et al.?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 11
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p11:c1977"
+        ],
+        "evidence": "bridge the gap between theoretical development and effec­\ntive deployment in real-world settings.\nEvaluation Process\nAccording to Yu et al. [40], the evaluation process can be \ndivided into three distinct steps: \n1.\t What to Evaluate? - Definition of the Evaluation Target\n2.\t How to Evaluate? - Selection of the Dataset\n3.\t How to Measure? - Choice of Evaluation Metrics\nFirst, the evaluation target must be clearly defined. It is \nessential to decide whether the assessment will focus on \nthe retrieval component, the generation component, or both \nwithin the RAG system. As demonstrated in Table 6, this \ndecision directly influences the dataset requirements in \nthe subsequent step. Although the current evaluation met­\nrics primarily address the factual performance of the RAG"
+    },
+    {
+        "id": "candidate_093",
+        "split": "test",
+        "category": "factual",
+        "question": "What are Knowledge Graphs (KGs) and what specific role does the Google Knowledge Graph play in search results as described in the passage?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 9
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p9:c2072"
+        ],
+        "evidence": "comprehension, domain-specific knowledge, and inferencing abilities. When these two components are combined, they \ncreate a powerful synergy that can result in more accurate AI systems that can handle complex and specialized queries, \nthus ultimately enhancing the performance and trustworthiness of LLMs in different application areas.\n3.1  \u0007Fundamentals of knowledge graphs\nKnowledge Graphs (KGs) are structured knowledge representations that link entities and their relations in a graph. This \nallows for complex information integration and querying across different domains. For instance, the Google Knowledge \nGraph [28] integrates search results with linked data to provide users with more contextually relevant and comprehensive"
+    },
+    {
+        "id": "candidate_100",
+        "split": "test",
+        "category": "factual",
+        "question": "Which 2014 article introduced Wikidata as a free collaborative knowledge base?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 27
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p27:c2191"
+        ],
+        "evidence": "33.\t Vrandečić D, Krötzsch M. Wikidata: a free collaborative knowledge base. Commun ACM. 2014;57(10):78–85. https://​doi.​org/​10.​1145/​\n26294​89.\n\t34.\t Bizer C, Heath T, Berners-Lee T. Linked data-the story so far. In: Linking the World’s Information: Essays on Tim Berners-Lee’s Invention of \nthe World Wide Web, 2023; p. 115–143.\n\t35.\t Berners-Lee T, Hendler J, Lassila O. The semantic web. Sci Am. 2001;284(5):34–43. https://​doi.​org/​10.​1038/​scien​tific​ameri​can05​01-​34.\n\t36.\t Fensel D, Simsek U, Angele K, Huaman E, Kärle E, Panasiuk O, Toma I, Umbrich J, Wahler A. Knowle Graphs. Berlin: Springer; 2020.\n\t37.\t Guo Q, Zhuang F, Qin C, Zhu H, Xie X, Xiong H, He Q. A survey on knowledge graph-based recommender systems. IEEE Trans Knowle Data \nEng. 2020;34(8):3549–68."
+    },
+    {
+        "id": "candidate_070",
+        "split": "test",
+        "category": "multi_hop",
+        "question": "Which techniques mentioned in the passage aim to improve retrieval quality, and how does each technique address a distinct aspect such as dataset selection, data augmentation, or vocabulary matching?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 8
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p8:c1716"
+        ],
+        "evidence": "generate captions for language-free audio to mitigate data \nsparsity, and adds random concept audio to improve the \noriginal audio. LESS [130] optimizes dataset selection for \ndownstream tasks by analyzing gradient information, aiming \nto enhance model performance in response to instructional \nprompts. ReACC [91] employs data augmentation (includ­\ning renaming and dead code insertion) to pre-train the code \nretrieval model. Telco-RAG  [131] enhances the retrieval \naccuracy by applying a “Vocabulary for 3GPP Specifica­\ntions”, and match them to user queries with a router module.\n3.2.2  Retriever Enhancement\nIn RAG systems, the quality of retrieved content determines \nthe information fed into the generators. Lower content qual­\nity increases the risk of model hallucinations [132] or other"
+    },
+    {
+        "id": "candidate_077",
+        "split": "test",
+        "category": "multi_hop",
+        "question": "Which study in the passage focuses on code summarization, and what automatic technique does it introduce to augment language model prompts?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 25
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p25:c1861"
+        ],
+        "evidence": "a​i​r​-​a​i​/​P​r​o​m​p​t​-​E​n​g​i​n​e​e​r​i​n​g​-​G​u​i​d​e\n170. Zheng HS, Mishra S et al (2023) Take a step back: evoking reason­\ning via abstraction in large language models. arxiv:2310.06117\n171. Diao S, Wang P, Lin Y, Zhang T (2023) Active prompting with \nchain-of-thought for large language models. arxiv:2302.12246\n172. Jiang H, Wu Q, Lin C et al (2023) Llmlingua: compressing \nprompts for accelerated inference of large language models. In: \nEMNLP\n173. Liu NF, Lin K, Hewitt J et al (2023) Lost in the middle: how lan­\nguage models use long contexts. arxiv:2307.03172\n174. Ahmed T, Pai KS, Devanbu P, Barr ET (2024) Automatic seman­\ntic augmentation of language model prompts (for code summari­\nzation). arXiv:2304.06815"
+    },
+    {
+        "id": "candidate_084",
+        "split": "test",
+        "category": "multi_hop",
+        "question": "What two aspects does the LLM‑based verification approach by Gao et al. assess to evaluate citation quality in RAG settings?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 8
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p8:c1956"
+        ],
+        "evidence": "di s\npl\nay- eq-Equ9\n\b\n(9)\nOverall, lexical metrics are transparent and low-cost where \nreference answers exist, while LLM-based grading can bet­\nter reflect partial correctness at the expense of judge depen­\ndence [30, 36].\nCitation Quality\nCitation Quality evaluates whether citations included in an \nanswer are correct and useful [32]. In RAG settings that \nsupport citation or attribution, citation quality becomes a \ndistinct dimension because citations can be present yet irrel­\nevant, missing, or insufficient to support specific claims. \nGao et al. [32] propose an LLM-based verification approach \nthat checks whether each answer statement is supported by \nthe cited passages and whether each citation is necessary.\nCitation Recall (CR) evaluates whether statements are"
+    },
+    {
+        "id": "candidate_091",
+        "split": "test",
+        "category": "multi_hop",
+        "question": "What challenges arise when integrating Large Language Models with Knowledge Graphs, and how do the evaluation metrics and benchmarks discussed help mitigate those challenges?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 3
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p3:c2039"
+        ],
+        "evidence": "•\t Discussing practical applications across various domains, including healthcare, finance, and e-commerce, and \nillustrating how these paradigms improve search engines, recommendation systems, and decision-making processes.\n•\t Reviewing evaluation metrics and benchmarks essential for gauging the integration performance between Large \nLanguage Models (LLMs) and Knowledge Graphs (KGs) and illustrating how these standards help enhance accuracy, \nefficiency, and functionality in various computational tasks and applications.\n•\t Addressing challenges related to integrating LLMs with KGs, such as scalability, computational overhead, and \nalignment between structured and unstructured data, and discussing potential solutions and strategies."
+    },
+    {
+        "id": "candidate_098",
+        "split": "test",
+        "category": "multi_hop",
+        "question": "Why can under‑performing specialized generation LLMs lead to reasoning inconsistency in model outputs?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 22
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p22:c2157"
+        ],
+        "evidence": "consistent results between human judgments and automatic evaluation tools is hard. Even humans do not always \nagree on the quality of outputs. In addition, the models themselves can be biased based on their training data \n[92].\n•\t Under-performing Specialized Generation LLMs have difficulty performing adequately in specialized jobs due to \ntheir lack of domain-specific training. It is challenging to incorporate specific information without diminishing \ntheir overall ability [92].\n•\t Reasoning Inconsistency An inconsistent result between the reasoning process and the derived solution can arise \nfrom LLMs producing the correct answer after taking an improper or incorrect answer after a legitimate reasoning"
+    },
+    {
+        "id": "candidate_069",
+        "split": "test",
+        "category": "procedural",
+        "question": "How is contrastive learning used during training of dense retrieval models to modify similarity scores between positive and negative samples?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 4
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p4:c1694"
+        ],
+        "evidence": "BERT [15]) have been employed to encode queries and keys \nindividually [20]. This approach is often referred to as Dense \nPassage Retrieval (DPR). Similar to text, models have been \nproposed to encode code data [25], audio data [69], image \ndata [24], video data [70], etc. The similarity score between \ndense representations is usually computed with metrics such \nas cosine, inner product, L2-distance.\nDuring training, dense retrieval uses contrastive learning \nto increase the similarity of positive samples and decrease \nthat of negative ones. Several hard negative techniques [71] \nhave been proposed to further enhance model quality. For \nefficient searching during inference, ANN methods are \n2  Preliminary\nIn this section, we provide an overview of the general RAG"
+    },
+    {
+        "id": "candidate_076",
+        "split": "test",
+        "category": "procedural",
+        "question": "How does the Rq‑rag approach incorporate query refinement into retrieval‑augmented generation?",
+        "relevant_documents": [
+            "s41019-025-00335-5 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s41019-025-00335-5 (1).pdf",
+                "page": 24
+            }
+        ],
+        "relevant_chunks": [
+            "s41019-025-00335-5 (1).pdf:p24:c1841"
+        ],
+        "evidence": "P. Zhao et al.\n126. Gao L, Ma X, Lin J, Callan J (2023) Precise zero-shot dense \nretrieval without relevance labels. In: ACL\n127. Kim G, Kim S, Jeon B et al (2023) Tree of clarifications: answer­\ning ambiguous questions with retrieval-augmented large lan­\nguage models. In: EMNLP\n128. Chan C-M, Xu C et al (2024) Rq-rag: learning to refine queries \nfor retrieval augmented generation. arXiv:2404.00610\n129. Tayal A, Tyagi A (2024) Dynamic contexts for generating sugges­\ntion questions in rag based conversational systems. In: WWW’24 \nCompanion\n130. Xia M, Malladi S, Gururangan S et al (2024) LESS: selecting \ninfluential data for targeted instruction tuning. arXiv:2402.04333\n131. Bornea A-L, Ayed F et al (2024) Telco-rag: navigating the chal­"
+    },
+    {
+        "id": "candidate_083",
+        "split": "test",
+        "category": "procedural",
+        "question": "How is Recall@k computed to measure coverage in lexical retrieval evaluation?",
+        "relevant_documents": [
+            "s42979-026-05134-x.pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s42979-026-05134-x.pdf",
+                "page": 7
+            }
+        ],
+        "relevant_chunks": [
+            "s42979-026-05134-x.pdf:p7:c1946"
+        ],
+        "evidence": "SN Computer Science\nPage 7 of 16 \n  576 \nSN Computer Science           (2026) 7:576 \ncontexts) and it reduces the risk that irrelevant passages \ndistract the generator. Conversely, overly long or loosely \nrelated contexts may bury the crucial evidence and degrade \nanswer quality [31]. In practice, this implies a trade-off \nbetween retrieving enough evidence to support an answer \n(coverage) and maintaining a concise context (focus).\nFor lexical retrieval evaluation, Recall@k and MRR@k \nare commonly used [36, 40]. Recall@k measures cover­\nage: it quantifies how many relevant passages are retrieved \nwithin the top-k chunks:\ndisplay- e q-Equ1\n\b\n(1)\nMRR@k is rank-sensitive: it rewards retrieval setups \nthat place the first relevant passage early in the ranking. If"
+    },
+    {
+        "id": "candidate_090",
+        "split": "test",
+        "category": "procedural",
+        "question": "What components are examined when evaluating each of the three KG‑LLM integration paradigms described in the research?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 1
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p1:c2022"
+        ],
+        "evidence": "of AI systems. This research comprehensively analyzes this integration, classifying approaches into three fundamental \nparadigms: KG-augmented LLMs, LLM-augmented KGs, and synergized frameworks. The evaluation examines each para-\ndigm’s methodology, strengths, drawbacks, and practical applications in real-life scenarios. The findings highlight the \nsubstantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, \nand promoting innovation across various domains. In this paper, we also describe essential evaluation metrics and \nbenchmarks for assessing the performance of these integrations, addressing challenges like scalability and computa-"
+    },
+    {
+        "id": "candidate_097",
+        "split": "test",
+        "category": "procedural",
+        "question": "How is the F1‑Score computed from precision and recall according to the passage?",
+        "relevant_documents": [
+            "s44163-024-00175-8 (1).pdf"
+        ],
+        "relevant_pages": [
+            {
+                "document": "s44163-024-00175-8 (1).pdf",
+                "page": 20
+            }
+        ],
+        "relevant_chunks": [
+            "s44163-024-00175-8 (1).pdf:p20:c2140"
+        ],
+        "evidence": "Vol:.(1234567890)\nReview\t\n \nDiscover Artificial Intelligence (2026) 4:76 | https://doi.org/10.1007/s44163-024-00175-8\n•\t Precision It is the proportion of true positive predictions out of all positive predictions made by the model. This \nmetric measures the accuracy of the model in identifying relevant instances correctly [69]. \n•\t Recall It is the proportion of true positive predictions from all actual positive instances in the dataset. This metric \nmeasures the model’s ability to identify all relevant instances in the dataset [69]. \n•\t F1-Score It is a measure that combines precision and recall, calculated as the harmonic mean of precision and recall. \nIt is used in binary and multi-class classification tasks to provide a balanced evaluation of the model’s performance \n[69]."
     }
 ]

@@ -1,0 +1,1 @@
+This attempt ended during JSON serialization of fitted TF-IDF vocabulary indices. No validation or live retrieval ran from this attempt. Its partial model artifacts are outside the completed comparison. The serialization was corrected by converting vocabulary indices to native Python integers before hashing, and training was executed under a new run ID.

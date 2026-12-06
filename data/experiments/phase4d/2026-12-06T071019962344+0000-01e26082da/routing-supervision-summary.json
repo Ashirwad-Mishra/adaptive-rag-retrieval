@@ -1,0 +1,152 @@
+{
+  "schema": "routing-supervision-exploratory-v1",
+  "weights": {
+    "mrr": 1.0,
+    "complete_group": 1.0,
+    "span_fraction": 0.5,
+    "latency_per_100_ms": 0.1,
+    "backend_call": 0.05
+  },
+  "splits": {
+    "train": {
+      "count": 138,
+      "all_strategy_miss": 43,
+      "objectives": {
+        "reciprocal_rank": {
+          "labels": {
+            "bm25": 52,
+            "hybrid": 17,
+            "dense": 26,
+            "unlabeled_all_miss": 43
+          },
+          "tied_count": 31
+        },
+        "complete_evidence": {
+          "labels": {
+            "bm25": 38,
+            "dense": 54,
+            "unlabeled_all_miss": 43,
+            "hybrid": 3
+          },
+          "tied_count": 76
+        },
+        "quality_first": {
+          "labels": {
+            "bm25": 57,
+            "hybrid": 17,
+            "dense": 21,
+            "unlabeled_all_miss": 43
+          },
+          "tied_count": 1
+        },
+        "quality_cost_utility": {
+          "labels": {
+            "bm25": 57,
+            "hybrid": 17,
+            "dense": 21,
+            "unlabeled_all_miss": 43
+          },
+          "tied_count": 0
+        }
+      },
+      "mean_utility_regret": {
+        "dense": 1.06816769413186,
+        "bm25": 0.2551336693388479,
+        "hybrid": 0.5168551359291345
+      }
+    },
+    "validation": {
+      "count": 45,
+      "all_strategy_miss": 13,
+      "objectives": {
+        "reciprocal_rank": {
+          "labels": {
+            "bm25": 17,
+            "hybrid": 6,
+            "dense": 9,
+            "unlabeled_all_miss": 13
+          },
+          "tied_count": 12
+        },
+        "complete_evidence": {
+          "labels": {
+            "dense": 20,
+            "bm25": 12,
+            "unlabeled_all_miss": 13
+          },
+          "tied_count": 27
+        },
+        "quality_first": {
+          "labels": {
+            "bm25": 21,
+            "hybrid": 6,
+            "unlabeled_all_miss": 13,
+            "dense": 5
+          },
+          "tied_count": 0
+        },
+        "quality_cost_utility": {
+          "labels": {
+            "bm25": 22,
+            "hybrid": 5,
+            "unlabeled_all_miss": 13,
+            "dense": 5
+          },
+          "tied_count": 0
+        }
+      },
+      "mean_utility_regret": {
+        "dense": 0.9936399887690015,
+        "bm25": 0.22520199650735295,
+        "hybrid": 0.5033444217104452
+      }
+    },
+    "combined": {
+      "count": 183,
+      "all_strategy_miss": 56,
+      "objectives": {
+        "reciprocal_rank": {
+          "labels": {
+            "bm25": 69,
+            "hybrid": 23,
+            "dense": 35,
+            "unlabeled_all_miss": 56
+          },
+          "tied_count": 43
+        },
+        "complete_evidence": {
+          "labels": {
+            "bm25": 50,
+            "dense": 74,
+            "unlabeled_all_miss": 56,
+            "hybrid": 3
+          },
+          "tied_count": 103
+        },
+        "quality_first": {
+          "labels": {
+            "bm25": 78,
+            "hybrid": 23,
+            "dense": 26,
+            "unlabeled_all_miss": 56
+          },
+          "tied_count": 1
+        },
+        "quality_cost_utility": {
+          "labels": {
+            "bm25": 79,
+            "hybrid": 22,
+            "dense": 26,
+            "unlabeled_all_miss": 56
+          },
+          "tied_count": 0
+        }
+      },
+      "mean_utility_regret": {
+        "dense": 1.0493890597097226,
+        "bm25": 0.24759183051516415,
+        "hybrid": 0.5134508614803308
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "candidate_id": "security25:liu-yuxin",
+    "title": "Scoop: Mitigation of Recapture Attacks on Provenance-Based Media Authentication",
+    "authors": [
+      "Yuxin (Myles) Liu",
+      "Habiba Farrukh",
+      "Ardalan Amiri Sani",
+      "Sharad Agarwal",
+      "Gene Tsudik"
+    ],
+    "publication_year": 2025,
+    "venue": "USENIX Security",
+    "publication_status": "peer_reviewed",
+    "primary_domain": "cybersecurity_privacy",
+    "secondary_domains": [],
+    "doi": null,
+    "source_identifier": "usenix:security25:liu-yuxin",
+    "publication_url": "https://www.usenix.org/conference/usenixsecurity25/presentation/liu-yuxin",
+    "pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-liu-yuxin.pdf",
+    "access_status": "public proceedings PDF link",
+    "license_or_redistribution": "Public USENIX proceedings; authors retain copyright; redistribution not verified",
+    "selection_rationale": "Defensive provenance-based media authentication",
+    "verification_source": "https://www.usenix.org/conference/usenixsecurity25/presentation/liu-yuxin",
+    "selection": "selected",
+    "acquisition_status": "pending",
+    "local_filename": "security25-liu-yuxin-scoop-mitigation-of-recapture-attacks-on-provenance.pdf",
+    "status": "failed",
+    "reason": "Empty PDF or response size exceeded the configured limit",
+    "attempted_on": "2026-12-05"
+  }
+]

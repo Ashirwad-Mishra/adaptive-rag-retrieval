@@ -1,0 +1,535 @@
+{
+  "pilot_units": {
+    "answer_or_abstention": {
+      "9412a101c04103106e60abefd7a6ecff7b00a80c637b81b34a81fa7df59ddbcd": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "No supplied evidence describes the results of the diffusion experiment comparing keeping only the four highest-ranked experts per task with using all experts when the total number of experts is eight or sixteen."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+        "mapped_jobs": [
+          {
+            "system": "fixed_dense",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "1dfb30368a6e71ec5fdca890dd2ccb7b5673bac8e5d2a4f49f6928ce0405067f": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "When increasing the number of experts to 8 or 16 but selecting only the four highest‑ranked experts per task, performance is worse than using all experts without selection.",
+              "evidence_ids": [
+                "ev_55f4ed66e8de41cfd2f50c6c"
+              ]
+            }
+          ],
+          "unresolved": []
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+        "mapped_jobs": [
+          {
+            "system": "fixed_bm25",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          },
+          {
+            "system": "query_only_assessed",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "dee1f346016c372f7e3d40726ddb68149c189d9f3a5a8b7bb3f3d0270dbda3ff": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Selecting only the four highest‑ranked experts per task (while increasing the total number of experts to 8 or 16) underperforms compared to using all experts directly.",
+              "evidence_ids": [
+                "ev_55f4ed66e8de41cfd2f50c6c"
+              ]
+            }
+          ],
+          "unresolved": []
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "3071f0e2d41bfc7d2f22390c29b8075581cedb2920ff34358f4178d9f4e18bf4",
+        "mapped_jobs": [
+          {
+            "system": "fixed_hybrid",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "0658b5e7f9554b2b4a2214a3d0bcdf7046ddda593175cbf8cbee6e8f267c821e": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "No supplied evidence contains information about the diffusion experiment with eight or sixteen experts and a comparison between keeping only the four highest-ranked experts per task versus using all experts."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+        "mapped_jobs": [
+          {
+            "system": "original_retrieval_aware",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "2892946a81402ab588ae560e88f54ef0a7d59ab081ab2f6b5dbf07fd4b7e8685": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "When increasing the number of experts to 8 or 16 but selecting only the four highest‑ranked experts per task (keeping active parameters equal to the original FFN), performance underperforms compared to using all experts directly.",
+              "evidence_ids": [
+                "ev_55f4ed66e8de41cfd2f50c6c"
+              ]
+            }
+          ],
+          "unresolved": []
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+        "mapped_jobs": [
+          {
+            "system": "query_only",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "39b9f8457f545bd96086db976aafdf84dd9dcc51a95142d47d89ca599d03555c": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "When increasing the number of experts to 8 or 16 but selecting only the top 4 per task, performance underperforms compared to using all experts directly.",
+              "evidence_ids": [
+                "ev_55f4ed66e8de41cfd2f50c6c"
+              ]
+            }
+          ],
+          "unresolved": []
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+        "mapped_jobs": [
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "f5511854a478e1278d4c7ed1089592e89bed7f26abc89e99a770ae73690c4f59": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "When increasing the number of experts to 8 or 16 but selecting only the top 4 per task, performance is worse than using all experts directly.",
+              "evidence_ids": [
+                "ev_55f4ed66e8de41cfd2f50c6c"
+              ]
+            }
+          ],
+          "unresolved": []
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+        "mapped_jobs": [
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "4aac1c21ffb04db3afc202cd4e830379acabbd6c1e8d1ece3dc5f88071a87e92": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "No supplied evidence provides the performance gap between the teacher-student recipe and GBRL on MiniGrid at equal total compute including teacher training."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "6bd328518b330c73e6c6c552b851061d1b7e915ac2bd023bcbdc287b92b4c8fa",
+        "mapped_jobs": [
+          {
+            "system": "fixed_dense",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "0194cd1f5b2d8ae9681f18586720adb11d7d8633d5cbdad8f0c6f3bfaff10699": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "The provided evidence does not contain any information about GBRL performance on MiniGrid or a comparison of its performance gap with the teacher-student recipe from Distillation Scaling Laws at equal total compute including teacher training."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+        "mapped_jobs": [
+          {
+            "system": "fixed_bm25",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "669d63c0f6f6c838ae74bc14a984e1d8701593efb2e8c96a73f9af401388103e": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "No provided evidence contains information about GBRL performance on MiniGrid or a comparison of the teacher-student recipe versus GBRL at equal total compute including teacher training."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "fdaedd1271d49b198d887f373a68480ef6d96e54573b7399fcb83ce3284c2aa5",
+        "mapped_jobs": [
+          {
+            "system": "fixed_hybrid",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "5c3b51158b86c410afc0acdf8b2ea99b6851db9941acd082079105324ce1ea44": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "The provided evidence does not contain any information about GBRL performance on MiniGrid or a comparison of performance gaps between the Distillation Scaling Laws teacher-student recipe and GBRL at equal total compute including teacher training."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+        "mapped_jobs": [
+          {
+            "system": "original_retrieval_aware",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          },
+          {
+            "system": "query_only",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          },
+          {
+            "system": "query_only_assessed",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "1120336a2a69e64f26ca4e0d936ed03445660a8dea3f645ca5529a24b04485dc": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "No provided evidence contains information about GBRL performance on MiniGrid or a comparison with the Distillation Scaling Laws teacher-student recipe."
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+        "mapped_jobs": [
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      },
+      "452619642d263b1eecaa10ed604b8a0c4690f3ae4b72c7751ed4755c6addca41": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "status": "abstained",
+          "claims": [],
+          "unresolved": [
+            "Quantitative performance gap value",
+            "Performance comparison between Distillation Scaling Laws' teacher-student recipe and GBRL on MiniGrid",
+            "Total compute including teacher training for both methods"
+          ]
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+        "mapped_jobs": [
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "provider_stage": "generation_or_policy"
+          }
+        ]
+      }
+    },
+    "assessment": {
+      "79e0d6d077c4e47ceb318dd44de22ee738e55ff00024fda87adcb4081b3a6d72": {
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+        "exact_output": {
+          "state": "sufficient",
+          "rationale": "Evidence ev_55f4ed66e8de41cfd2f50c6c explicitly states that selecting only the top 4 experts per task underperforms compared to using all experts when the number of experts is increased to 8 or 16. This directly answers the query.",
+          "missing_information": [],
+          "unresolved_requirements": [],
+          "supporting_ids": [
+            "ev_55f4ed66e8de41cfd2f50c6c"
+          ],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [
+          "ev_55f4ed66e8de41cfd2f50c6c"
+        ],
+        "context_payload_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+        "mapped_jobs": [
+          {
+            "system": "query_only_assessed",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "request_fingerprint": "669462ba66dbaa286e429f65b55b41db12934f62de964106151ea6e732062689"
+          },
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "request_fingerprint": "f6c576c4008c67e7283c45ca027f2f47c76ef541240f704ac0f8dc69f8ff22a6"
+          },
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+            "request_fingerprint": "e56d988686b5f31615593f7534d50818583d6916391bcb4096ef97e0e65b0bdf"
+          }
+        ]
+      },
+      "4f973f2bbe26681a6420a9874c55de5f9e2ca0b6019f378e2bbd0b3588d64b24": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "The query asks for the performance gap between the teacher-student recipe and GBRL on MiniGrid as reported by Distillation Scaling Laws. None of the supplied evidence excerpts mention GBRL, MiniGrid, or any quantitative comparison between the teacher-student recipe and GBRL. Therefore, the essential requirement of providing that performance gap is not supported by the evidence.",
+          "missing_information": [
+            "Quantitative performance gap between the teacher-student recipe and GBRL on MiniGrid"
+          ],
+          "unresolved_requirements": [],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+        "mapped_jobs": [
+          {
+            "system": "query_only_assessed",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "315f3175c5d954c402525b14d5c5c49e5d9b2f404c091cad56fb0506fa759dbf"
+          },
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "a57e9e39e26f033ec21d96e7d675611f2183a4bb6aa27884fd5d35b68f30fc64"
+          }
+        ]
+      },
+      "abbbe01ad90e27bd3f4e6774a181b313b056778ac537ff211bb3792f626207f6": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "The provided evidence discusses Distillation Scaling Laws, compute allocations, and general performance of distillation versus supervised learning, but it does not contain any information about GBRL, MiniGrid, or a specific performance gap between the teacher-student recipe and GBRL. Therefore, the essential requirement of the query cannot be satisfied with the supplied evidence.",
+          "missing_information": [
+            "Performance gap value between Distillation Scaling Laws teacher-student recipe and GBRL on MiniGrid",
+            "Any mention of GBRL or MiniGrid in the evidence"
+          ],
+          "unresolved_requirements": [],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+        "mapped_jobs": [
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "f1e4a31823523225015412b7344a007594df9b5ad5f8dcc15e520329f98ca8f7"
+          }
+        ]
+      },
+      "224491a660ed5f6c06dd12c4bd75c0136bfe6a9880bec2ea6a624fd7df5de8d3": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "The provided evidence only discusses Distillation Scaling Laws, its scaling law, and various distillation scenarios. None of the excerpts mention GBRL, MiniGrid, or a direct performance comparison between the teacher-student recipe and GBRL at equal total compute including teacher training. Therefore, the query's essential requirement (the performance gap on MiniGrid) is not supported by any evidence.",
+          "missing_information": [
+            "Performance metrics for the teacher-student recipe on MiniGrid at the specified compute budget",
+            "Performance metrics for GBRL on MiniGrid at the same compute budget",
+            "Explicit comparison or reported gap between the two methods"
+          ],
+          "unresolved_requirements": [
+            "Quantitative performance gap between Distillation Scaling Laws' teacher-student recipe and GBRL on MiniGrid under equal total compute"
+          ],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+        "mapped_jobs": [
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "f074b7b7c8796041d4bc15eeb7e21450ef3531be5e95444d674691f137a034e6"
+          }
+        ]
+      },
+      "2a2fc83a97775502a0eb0be4a7f007860118dd616e8308fd93fac665707eeb42": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "None of the provided evidence excerpts mention GBRL, MiniGrid, or a quantitative performance gap between the Distillation Scaling Laws teacher‑student recipe and GBRL. Therefore the query's essential requirement cannot be supported.",
+          "missing_information": [
+            "Quantitative performance gap between Distillation Scaling Laws teacher‑student recipe and GBRL on MiniGrid"
+          ],
+          "unresolved_requirements": [
+            "Comparison of Distillation Scaling Laws teacher‑student recipe to GBRL on MiniGrid"
+          ],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+        "mapped_jobs": [
+          {
+            "system": "query_only_escalation",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "a1970ac30643591649f563d81d4ba84727228deef0b0fc148d115cfcb7ae1173"
+          }
+        ]
+      },
+      "3a6d41ff93ff2ffffa9d7f3a1413769424dca15a01d947420bcbe1a9f8e144ac": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "The provided evidence only discusses Distillation Scaling Laws, its teacher-student recipes, and comparisons to supervised learning. There is no mention of GBRL (Goal-Conditioned Behavioral Reinforcement Learning) or MiniGrid performance results, nor any data that allows calculation of a performance gap between the Distillation Scaling Laws teacher-student recipe and GBRL under equal total compute. Therefore, the query's essential requirement cannot be supported by the supplied evidence.",
+          "missing_information": [
+            "Performance results for GBRL on MiniGrid",
+            "Comparison of total compute including teacher training between the two methods"
+          ],
+          "unresolved_requirements": [
+            "Calculate the performance gap between Distillation Scaling Laws teacher-student recipe and GBRL on MiniGrid at equal total compute"
+          ],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+        "mapped_jobs": [
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "73cefaa26885a11dd94b359d290c48b729032a4d7b8472b315392d3dae105577"
+          }
+        ]
+      },
+      "7b1c9d0755676e2eac9dd63445b13fa07531dd644ff0bb75b5cd54a91828d748": {
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+        "exact_output": {
+          "state": "insufficient",
+          "rationale": "The provided evidence only discusses Distillation Scaling Laws, its scaling law, and general distillation vs supervised learning performance. It does not contain any information about GBRL, MiniGrid, or a specific performance gap between the teacher-student recipe and GBRL at equal total compute including teacher training. Therefore, the query's essential requirement cannot be supported by the supplied evidence.",
+          "missing_information": [
+            "Performance comparison between Distillation Scaling Laws' teacher-student recipe and GBRL on MiniGrid",
+            "Total compute including teacher training for both methods"
+          ],
+          "unresolved_requirements": [
+            "Quantitative performance gap value"
+          ],
+          "supporting_ids": [],
+          "contradictory_ids": [],
+          "confidence": null
+        },
+        "cited_ids": [],
+        "context_payload_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+        "mapped_jobs": [
+          {
+            "system": "query_only_strict_abstention",
+            "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+            "request_fingerprint": "efb9cb575930c441dd985048b48e46564de61d66ea32daf4dbef3cccb46a4ada"
+          }
+        ]
+      }
+    }
+  },
+  "diagnostic_status": "pending_future_provider_outputs",
+  "deduplication": "Separate answer and assessment groups. Deduplicate only under identical question version, exact output including claim/decision text and status, ordered cited identifiers and relevant exact context hash. No shared inference or auto-labels.",
+  "assessment_rubric": [
+    "semantic sufficiency of supplied context",
+    "false sufficient",
+    "false insufficient",
+    "rationale support",
+    "escalation benefit across exact pre/post contexts"
+  ],
+  "answer_rubric": [
+    "correctness",
+    "claim-level citation entailment",
+    "completeness",
+    "appropriate abstention"
+  ],
+  "escalation_overhead": "Report additional retrieval operations, assessment attempts, tokens and active/wall latency from machine traces separately.",
+  "human_judgments": []
+}

@@ -1,0 +1,80 @@
+{
+  "query_only_tree": {
+    "source_id": "reciprocal_rank__cost_secondary__decision_tree",
+    "source_path": "data/experiments/phase4e/2026-12-06T072703701791+0000-b3971935c9/models/reciprocal_rank__cost_secondary__decision_tree.joblib",
+    "path": "models/query_only_tree.joblib",
+    "sha256": "441f4bc42c34f6d75a89983740a612f4e4c4f7b7983c1c08f4cdd4e321de856f",
+    "descriptor": {
+      "schema": "query-router-v1",
+      "features": "query-only-v1",
+      "kind": "classifier",
+      "family": "decision_tree",
+      "model_id": "reciprocal_rank__cost_secondary__decision_tree"
+    }
+  },
+  "query_only_rr_ridge": {
+    "source_id": "reciprocal_rank__phase4d_order__ridge_quality",
+    "source_path": "data/experiments/phase4e/2026-12-06T072703701791+0000-b3971935c9/models/reciprocal_rank__phase4d_order__ridge_quality.joblib",
+    "path": "models/query_only_rr_ridge.joblib",
+    "sha256": "3bc1818d55a748ae00361f751081fda0c5602b7a5746c7091b49e35a213db35b",
+    "descriptor": {
+      "schema": "query-router-v1",
+      "features": "query-only-v1",
+      "kind": "classifier",
+      "family": "other",
+      "model_id": "reciprocal_rank__phase4d_order__ridge_quality"
+    }
+  },
+  "query_only_cost_aware": {
+    "source_id": "quality_cost_utility__cost_secondary__gradient_boosting",
+    "source_path": "data/experiments/phase4e/2026-12-06T072703701791+0000-b3971935c9/models/quality_cost_utility__cost_secondary__gradient_boosting.joblib",
+    "path": "models/query_only_cost_aware.joblib",
+    "sha256": "dd6537a439f37a32858ca5a998783d065e696169572dfe5e0a62442e50694b66",
+    "descriptor": {
+      "schema": "query-router-v1",
+      "features": "query-only-v1",
+      "kind": "classifier",
+      "family": "other",
+      "model_id": "quality_cost_utility__cost_secondary__gradient_boosting"
+    }
+  },
+  "original_retrieval_aware": {
+    "path": "models/original_retrieval_aware.joblib",
+    "sha256": "9a7076230c6c43a46efb1a72bd72edea9c0c0b2ce933112ee3556a3a963acb34",
+    "feature_schema_version": 1,
+    "feature_names": [
+      "query_length",
+      "unique_terms",
+      "unique_ratio",
+      "question_mark",
+      "contains_what",
+      "contains_why",
+      "contains_how",
+      "contains_compare",
+      "contains_advantage",
+      "contains_definition",
+      "dense_top_score",
+      "dense_second_score",
+      "dense_score_gap",
+      "dense_score_mean",
+      "dense_score_std",
+      "bm25_top_score",
+      "bm25_second_score",
+      "bm25_score_gap",
+      "bm25_score_mean",
+      "bm25_score_std",
+      "overlap_count",
+      "overlap_ratio"
+    ],
+    "model": "DecisionTreeClassifier",
+    "max_depth": 3,
+    "random_state": 13,
+    "training_population": 138,
+    "label_counts": {
+      "bm25": 55,
+      "hybrid": 17,
+      "dense": 66
+    },
+    "training_population_fingerprint": "269a6c2bfc16c902973c155df654e6ed2f72487dc50f81344651a0d62fc8d56c"
+  }
+}

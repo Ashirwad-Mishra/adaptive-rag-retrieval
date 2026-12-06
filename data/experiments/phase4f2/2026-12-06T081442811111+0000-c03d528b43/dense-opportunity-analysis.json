@@ -1,0 +1,42 @@
+{
+  "queries": 21,
+  "dense_still_unique": 21,
+  "dense_in_a_tie": 0,
+  "preferred_set_distribution": {
+    "dense": 21
+  },
+  "paired": [
+    {
+      "comparison": "dense_minus_bm25",
+      "queries": 21,
+      "groups": 17,
+      "mean_difference": 0.5050103360544218,
+      "wins": 21,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_95_ci": [
+        0.20125426386645962,
+        0.8625078137012988
+      ],
+      "seed": 42044,
+      "resamples": 1000,
+      "minimum_groups": 10
+    },
+    {
+      "comparison": "dense_minus_hybrid",
+      "queries": 21,
+      "groups": 17,
+      "mean_difference": 0.20897099841269848,
+      "wins": 21,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_95_ci": [
+        0.09642534300207045,
+        0.36902821127651514
+      ],
+      "seed": 42044,
+      "resamples": 1000,
+      "minimum_groups": 10
+    }
+  ]
+}
