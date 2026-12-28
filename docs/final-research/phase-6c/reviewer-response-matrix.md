@@ -1,0 +1,22 @@
+# Updated reviewer-response matrix
+
+This is draft wording for author approval. “Addressed” refers to the editorial request in the revised manuscript. It does not record a reviewer or conference decision. Comment labels are from the [ICICC 2027 acceptance notice, pages 3–4](<C:/Users/ashir/Downloads/acceptance_letter.pdf>).
+
+| Comment | Status | Draft response |
+| --- | --- | --- |
+| R1.1 Distinguish adaptive routing and iterative retrieval from prior work | Addressed editorially | Related Work and the framework table compare the routing target, decision timing, follow-up and cost units of RetrievalRouter, LTRR, LiteGator, MoR, S2G-RAG and BCAS. We distinguish the RAGRouter-Bench preprint from published work and characterize the contribution as a controlled study. [Framework table](comparative-framework-table.md) |
+| R1.2 Labels, ties, score scale, tree depth and generalization | Partially addressed | The manuscript specifies the per-action RR@5 targets, tie rule, fit-only scaling and grouped training. The original tree depth is documented as an archived setting. We did not recover a historical depth-selection study or establish generalization to a source-disjoint corpus. |
+| R1.3 Benchmark size, independent questions and historical hybrid comparison | Partially addressed | The expanded corpus and matched comparison are described. The manuscript identifies AI-assisted draft annotations and the unresolved 110/45 vs 100/35 discrepancy. The historical explanation below records which denominator is supported by the archive. |
+| R1.4 Independently assess sufficiency, false escalation and answer quality | Unresolved scientifically | The frozen run measures annotated evidence coverage and backend work. Both expansion policies escalated all 44 eligible cases. The Groq pilot is operational and the offline run yielded no accepted judgments. The revised manuscript specifies the `reference_conflict.present` rationale-check mismatch without assigning it the reported first-error totals. |
+| R1.5 Reproducible settings, costs and robustness | Partially addressed | Exact settings, archived hardware observations, local timing and provider cost accounting are retained. A representative end-to-end evaluation, the exact historical CPU SKU and cross-collection robustness remain unavailable. |
+| R2.1 List the main contributions | Addressed editorially | The Introduction distinguishes the evaluated routing policy, controlled architecture and empirical comparison. [Contribution statement](contribution-and-novelty.md) |
+| R2.2 Improve figure quality | Addressed editorially | The same four vector figures are included in PDF and SVG. Final sizing still depends on the venue layout. |
+| R2.3 Compare existing models | Partially addressed | The paper compares fixed, reproduced original and query-only baselines on the same benchmark. Published models have source-supported design comparisons only. |
+| R2.4 Verify references and formatting | Partially addressed | All 28 entries are verified and cited. Author reference review and official LNNS bibliography formatting remain. [Citation audit](citation-consistency-audit.md) |
+| R2.5 Tabulate parameters and replace screenshots | Addressed editorially | The configuration and experimental tables and vector figures remain intact. The new framework table summarizes comparison boundaries. |
+
+## Proposed wording for the historical discrepancy
+
+We agree that the historical evaluation population must be clear. The retained Springer manuscript copy and the review notice describe 110 questions, with 65 used for training and 45 for testing. The archived legacy run and its per-query results support 100 questions, with 65 used for training and 35 distinct test IDs. The manuscript copy repeats the hybrid and adaptive retrieval figures in the 35-query archive. We were unable to authenticate the originally uploaded PDF or locate a separate 45-query run. The revision attributes the historical metrics to the verified 35-query archive, preserves the discrepancy explicitly, and reports the expanded frozen cohort separately. [Source and arithmetic cross-check](../phase-6a/evidence-notes.md) · [Archived legacy run](../../../data/runs/20261205T155626534119Z-c9e5bc8aeb3e4cf394d0248d42487431/summary.md) · [Results by archived query ID](../../../data/runs/20261205T155626534119Z-c9e5bc8aeb3e4cf394d0248d42487431/query_metrics.csv)
+
+The preceding wording does not assume a typographical mistake or infer the composition or outcomes of a 45-query test.

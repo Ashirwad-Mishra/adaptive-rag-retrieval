@@ -1,0 +1,8 @@
+# Outstanding requirements
+
+1. The authors and supervisor must review this editorial working draft and confirm permitted AI assistance, disclosures and the similarity check under the conference instructions. The package remains a provisional article build pending verification of the official ICICC Springer LNNS kit, camera-ready style and controlling page limit. [Phase 5 venue checklist](../phase-5/outstanding-publication-requirements.md)
+2. Verify the historical submission by retrieving the authentic uploaded PDF and any matching 45-query evaluation records. The revised paper cites the archived 35-query results and leaves the published-copy discrepancy open. [Evidence notes](evidence-notes.md)
+3. Review the comparison table and complete a targeted search for recent directly comparable work. Insert only author-verified citations and contextual comparisons. [Related-work structure](related-work-comparison.md)
+4. Keep evidence coverage and operational observations separate from claims about semantic sufficiency, entailment, question answer quality or abstention accuracy. The reference-count defect did not change frozen outputs. Any new semantic protocol or experiment requires separate authorization. The expanded provider diagnostic remains pending.
+5. Verify any additional hardware statement against an archived run-specific source. The collection recorded the CPU signature and logical threads. Its exact retail SKU and run-time RAM remain unavailable.
+6. Approve the response to reviewers and submit through the existing conference record only after checking the official layout and administrative requirements. [Response matrix](reviewer-response-matrix.md)

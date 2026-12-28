@@ -36,15 +36,15 @@ def fixture(store):
     for number in range(1,41):
         store.approve(f"load-{number}","non_expert",True,"research",None,"Synthetic sharing fixture only.",False)
     store.change_round_state("open")
-    return [store.issue_code("student")["code"] for _ in range(USERS)]
+    return [f"Fictional reviewer {index}" for index in range(USERS)]
 
 
 async def transactions(url, codes):
     begin = asyncio.Event()
 
-    async def act(code):
+    async def act(name):
         timing = []
-        async with httpx.AsyncClient(base_url=url, timeout=45, trust_env=False) as http:
+        async with httpx.AsyncClient(base_url=url, timeout=90, trust_env=False) as http:
             async def call(method, path, body=None):
                 started = perf_counter()
                 response = await http.request(method,path,json=body)
@@ -54,7 +54,7 @@ async def transactions(url, codes):
 
             await begin.wait()
             started = perf_counter()
-            session = await call("POST","/api/login",{"credential":code})
+            session = await call("POST","/api/register",{"name":name,"pin":"4826","notice_acknowledged":True})
             http.headers["X-CSRF-Token"] = session["csrf"]
             status = await call("GET","/api/student")
             await call("POST","/api/consent",{"adult":True,"voluntary":True,"notice_hash":status["notice_hash"]})

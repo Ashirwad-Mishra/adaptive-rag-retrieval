@@ -1,0 +1,57 @@
+{
+  "dispatch_authorized": false,
+  "jobs": 64,
+  "questions": 8,
+  "exact_span_records_verified": 101,
+  "contexts_verified": 96,
+  "attribution_records": 15,
+  "first_attempt_caps": {
+    "assessment": 56,
+    "generation": 64
+  },
+  "older_conservative_token_envelope": 682862,
+  "recounted_variants": 24,
+  "recounted_token_reservation_range": [
+    5924,
+    6449
+  ],
+  "frozen_phase_attempt_caps": {
+    "stage_first_attempt_caps": {
+      "assessment": 70,
+      "generation": 80
+    },
+    "max_first_attempts": 150,
+    "contingency_attempts": 15,
+    "combined_cap": 165,
+    "financial_cap_inr": 0
+  },
+  "original_job_order_preserved": true,
+  "current_project_limits_and_remaining_daily_quota": null,
+  "zero_cost_run_verified": false,
+  "published_plan_row_checked_utc_date": "2026-12-27",
+  "public_model_rate_row": {
+    "rpm": 10,
+    "rpd": 100,
+    "tpm": 8000,
+    "tpd": 200000,
+    "url": "https://console.groq.com/docs/rate-limits"
+  },
+  "quota_note": "Public table is generic; the archived account ceilings differ. Verify current project limits and free headroom before dispatch.",
+  "blocking_conditions": [
+    "Exact text and scope approval",
+    "Current free account and project limits",
+    "Current admission and daily headroom"
+  ],
+  "pilot_reference": {
+    "observed_jobs": 16,
+    "attempts": 25,
+    "input_tokens": 74399,
+    "completion_tokens": 4533,
+    "total_tokens": 78932
+  },
+  "source_files": {
+    "data/experiments/phase4f3c/2026-12-06T131951616519+0000-bff93e4346/local-clearance-and-attribution.json": "f7354f6cb27fb9f68d2b3fbd8055e85096fde1100a0e5849346f22773c401b79",
+    "data/experiments/phase4f3c/2026-12-06T131951616519+0000-bff93e4346/execution-manifest.json": "f8bfaa34d566ed793be75409ce8474b8cfb55252c62cfbcf328d23d0177d84b3",
+    "data/experiments/phase4f3c/resolve-blockers-2026-12-06T133227702554+0000-1af17b4f9a/token-admission-decisions.json": "dc1c44157e43b19e33f9ac99d871eb0b2c10c6cb103cd9ceb2c4de4d6069102e"
+  }
+}

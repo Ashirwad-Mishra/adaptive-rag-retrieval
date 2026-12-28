@@ -1,0 +1,72 @@
+[
+  {
+    "ablation": "Query-only routing vs reproduced original",
+    "n": 44,
+    "metric": "MRR@5",
+    "delta": 0.07462121212121214,
+    "backend_call_delta": -0.6818181818181819,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Query-only vs matched retrieval-aware ridge",
+    "n": 44,
+    "metric": "MRR@5",
+    "delta": 0.03825757575757577,
+    "backend_call_delta": -1.2727272727272727,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Query-only routing vs fixed BM25",
+    "n": 44,
+    "metric": "MRR@5",
+    "delta": 0.0378787878787879,
+    "backend_call_delta": 0.36363636363636354,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Lexical assessment only",
+    "n": 44,
+    "metric": "complete supplied group",
+    "delta": 0.0,
+    "backend_call_delta": 0.0,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Lexical-guided expansion",
+    "n": 44,
+    "metric": "complete supplied group",
+    "delta": 0.11363636363636365,
+    "backend_call_delta": 0.6363636363636365,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Unconditional expansion",
+    "n": 44,
+    "metric": "complete supplied group",
+    "delta": 0.11363636363636365,
+    "backend_call_delta": 2.6363636363636367,
+    "scope": "eligible held-out"
+  },
+  {
+    "ablation": "Sticky vs original context packing",
+    "n": 44,
+    "metric": "complete supplied group",
+    "delta": 0.0,
+    "backend_call_delta": 0,
+    "scope": "matched offline holdout replay"
+  },
+  {
+    "ablation": "Strict versus non-strict abstention",
+    "n": 1,
+    "metric": "Generation calls avoided on identical final context",
+    "delta": 1,
+    "scope": "archived matched two-question training pilot; only affected question"
+  },
+  {
+    "ablation": "Semantic assessment and escalation",
+    "n": 0,
+    "metric": "Human or model-assisted semantic sufficiency",
+    "delta": null,
+    "scope": "blocked: no verified offline generative judge; expanded dispatch unapproved"
+  }
+]

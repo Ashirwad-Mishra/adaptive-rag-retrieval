@@ -1,0 +1,424 @@
+{
+  "U01": {
+    "archived_unit_id": "2892946a81402ab588ae560e88f54ef0a7d59ab081ab2f6b5dbf07fd4b7e8685",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+    "mapped_jobs": [
+      {
+        "system": "query_only",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ]
+    }
+  },
+  "U02": {
+    "archived_unit_id": "39b9f8457f545bd96086db976aafdf84dd9dcc51a95142d47d89ca599d03555c",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+    "mapped_jobs": [
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ]
+    }
+  },
+  "U03": {
+    "archived_unit_id": "dee1f346016c372f7e3d40726ddb68149c189d9f3a5a8b7bb3f3d0270dbda3ff",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "3071f0e2d41bfc7d2f22390c29b8075581cedb2920ff34358f4178d9f4e18bf4",
+    "mapped_jobs": [
+      {
+        "system": "fixed_hybrid",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ],
+      "D02": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U04": {
+    "archived_unit_id": "1dfb30368a6e71ec5fdca890dd2ccb7b5673bac8e5d2a4f49f6928ce0405067f",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+    "mapped_jobs": [
+      {
+        "system": "fixed_bm25",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      },
+      {
+        "system": "query_only_assessed",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ]
+    }
+  },
+  "U05": {
+    "archived_unit_id": "0194cd1f5b2d8ae9681f18586720adb11d7d8633d5cbdad8f0c6f3bfaff10699",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+    "mapped_jobs": [
+      {
+        "system": "fixed_bm25",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U06": {
+    "archived_unit_id": "669d63c0f6f6c838ae74bc14a984e1d8701593efb2e8c96a73f9af401388103e",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "fdaedd1271d49b198d887f373a68480ef6d96e54573b7399fcb83ce3284c2aa5",
+    "mapped_jobs": [
+      {
+        "system": "fixed_hybrid",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U07": {
+    "archived_unit_id": "0658b5e7f9554b2b4a2214a3d0bcdf7046ddda593175cbf8cbee6e8f267c821e",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+    "mapped_jobs": [
+      {
+        "system": "original_retrieval_aware",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ],
+      "D02": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U08": {
+    "archived_unit_id": "5c3b51158b86c410afc0acdf8b2ea99b6851db9941acd082079105324ce1ea44",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+    "mapped_jobs": [
+      {
+        "system": "original_retrieval_aware",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      },
+      {
+        "system": "query_only",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      },
+      {
+        "system": "query_only_assessed",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U09": {
+    "archived_unit_id": "4aac1c21ffb04db3afc202cd4e830379acabbd6c1e8d1ece3dc5f88071a87e92",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "6bd328518b330c73e6c6c552b851061d1b7e915ac2bd023bcbdc287b92b4c8fa",
+    "mapped_jobs": [
+      {
+        "system": "fixed_dense",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U10": {
+    "archived_unit_id": "452619642d263b1eecaa10ed604b8a0c4690f3ae4b72c7751ed4755c6addca41",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+    "mapped_jobs": [
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U11": {
+    "archived_unit_id": "1120336a2a69e64f26ca4e0d936ed03445660a8dea3f645ca5529a24b04485dc",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+    "mapped_jobs": [
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U12": {
+    "archived_unit_id": "9412a101c04103106e60abefd7a6ecff7b00a80c637b81b34a81fa7df59ddbcd",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "34df0a51c53983e8e1573f36dfe2e8174414c5b68ec45949fe9a938c9cf79ad4",
+    "mapped_jobs": [
+      {
+        "system": "fixed_dense",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ],
+      "D02": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U13": {
+    "archived_unit_id": "f5511854a478e1278d4c7ed1089592e89bed7f26abc89e99a770ae73690c4f59",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+    "mapped_jobs": [
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "provider_stage": "generation_or_policy"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ]
+    }
+  },
+  "U14": {
+    "archived_unit_id": "79e0d6d077c4e47ceb318dd44de22ee738e55ff00024fda87adcb4081b3a6d72",
+    "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+    "question_version": "annotation-question-v1:99ff0b3a19eb39cbd3e796061594ce5e6c263ead8d3e224078cecc8a1ec735cb",
+    "context_sha256": "d076ef679824225b7ee1cd37758aff28db1d101f5c0b3f0be9c5bbae76f6956f",
+    "mapped_jobs": [
+      {
+        "system": "query_only_assessed",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "request_fingerprint": "669462ba66dbaa286e429f65b55b41db12934f62de964106151ea6e732062689"
+      },
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "request_fingerprint": "f6c576c4008c67e7283c45ca027f2f47c76ef541240f704ac0f8dc69f8ff22a6"
+      },
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:00620dbc777fc75ea74015e682dc72f51b31a9b0d6f4d9fa6473b16f83f9a580",
+        "request_fingerprint": "e56d988686b5f31615593f7534d50818583d6916391bcb4096ef97e0e65b0bdf"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:b2040a0d1f721256bec64e378896c4a7aa0ac28486df7b8ce60d20fbd095c835",
+        "ml25-chavhan25a-upcycling-text-to-image-diffusion-models-for.pdf"
+      ]
+    }
+  },
+  "U15": {
+    "archived_unit_id": "2a2fc83a97775502a0eb0be4a7f007860118dd616e8308fd93fac665707eeb42",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+    "mapped_jobs": [
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "a1970ac30643591649f563d81d4ba84727228deef0b0fc148d115cfcb7ae1173"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U16": {
+    "archived_unit_id": "7b1c9d0755676e2eac9dd63445b13fa07531dd644ff0bb75b5cd54a91828d748",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "9446d59f733c5504489d0c44d3c2ab4c1769af1872529e7a347e89ddd1ca22ea",
+    "mapped_jobs": [
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "efb9cb575930c441dd985048b48e46564de61d66ea32daf4dbef3cccb46a4ada"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U17": {
+    "archived_unit_id": "abbbe01ad90e27bd3f4e6774a181b313b056778ac537ff211bb3792f626207f6",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+    "mapped_jobs": [
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "f1e4a31823523225015412b7344a007594df9b5ad5f8dcc15e520329f98ca8f7"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U18": {
+    "archived_unit_id": "224491a660ed5f6c06dd12c4bd75c0136bfe6a9880bec2ea6a624fd7df5de8d3",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+    "mapped_jobs": [
+      {
+        "system": "query_only_escalation",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "f074b7b7c8796041d4bc15eeb7e21450ef3531be5e95444d674691f137a034e6"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U19": {
+    "archived_unit_id": "4f973f2bbe26681a6420a9874c55de5f9e2ca0b6019f378e2bbd0b3588d64b24",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "a3af8b7c9b5a7c8f188dcd935e676e006a2958bdc34af2cdec807edc0fe8d2d0",
+    "mapped_jobs": [
+      {
+        "system": "query_only_assessed",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "315f3175c5d954c402525b14d5c5c49e5d9b2f404c091cad56fb0506fa759dbf"
+      },
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "a57e9e39e26f033ec21d96e7d675611f2183a4bb6aa27884fd5d35b68f30fc64"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  },
+  "U20": {
+    "archived_unit_id": "3a6d41ff93ff2ffffa9d7f3a1413769424dca15a01d947420bcbe1a9f8e144ac",
+    "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+    "question_version": "annotation-question-v1:3c691fd6c21cc456b11fa175ac806659f070c1c12cf0412cee2246826887ec41",
+    "context_sha256": "199cc4de0e1b3744fc6bf08eb5102e0efc9f513dfac9f7630dfd108bbe035039",
+    "mapped_jobs": [
+      {
+        "system": "query_only_strict_abstention",
+        "question_id": "question-v1:f3cd821dd926ef94de4d654aad599ee028ca1800ec2210cec5df6c4fb537895a",
+        "request_fingerprint": "73cefaa26885a11dd94b359d290c48b729032a4d7b8472b315392d3dae105577"
+      }
+    ],
+    "source_aliases": {
+      "D01": [
+        "doc-v1:1b1c4fe3a4bc767a9b754bed5fda66d94290295920f49caae3e33c3c814df255",
+        "ml25-busbridge25a-distillation-scaling-laws.pdf"
+      ]
+    }
+  }
+}

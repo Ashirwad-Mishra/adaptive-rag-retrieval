@@ -6,7 +6,11 @@ param(
     [switch]$Qr,
     [int]$Port = 8080,
     [int]$AdminPort = 8081,
-    [string]$Database
+    [string]$Database,
+    [string]$Certificate,
+    [string]$PrivateKey,
+    [string]$StudentHost,
+    [string]$PublicOrigin
 )
 $ErrorActionPreference = 'Stop'
 $projectPath = $PSScriptRoot
@@ -14,6 +18,19 @@ $python = Join-Path $projectPath '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $python))
 {
     throw 'The project virtual environment Python was not found.'
+}
+if ($Demo)
+{
+    if ($Database -or $Lan)
+    {
+        throw 'Demonstration mode uses a temporary database and stays on localhost.'
+    }
+    if (-not $PSBoundParameters.ContainsKey('Port')) { $Port = 18080 }
+    if (-not $PSBoundParameters.ContainsKey('AdminPort')) { $AdminPort = 18081 }
+}
+if ([bool]$Certificate -ne [bool]$PrivateKey)
+{
+    throw 'Provide both -Certificate and -PrivateKey when enabling HTTPS.'
 }
 if (-not $Database)
 {
@@ -25,7 +42,7 @@ $prefix = @('-B', '-m', 'app.human_portal', '--db', $Database, '--project', $pro
 Push-Location -LiteralPath $projectPath
 try
 {
-    if (-not (Test-Path -LiteralPath $Database))
+    if (-not $Demo -and -not (Test-Path -LiteralPath $Database))
     {
         if (-not $Initialize)
         {
@@ -36,7 +53,15 @@ try
         & $python @prefix @initial
         if ($LASTEXITCODE -ne 0) { throw 'Portal initialization failed.' }
     }
-    $arguments = @('serve', '--port', "$Port", '--admin-port', "$AdminPort")
+    $mode = if ($Demo) { 'demo' } else { 'research' }
+    $arguments = @('serve', '--port', "$Port", '--admin-port', "$AdminPort", '--expect-mode', $mode)
+    if ($Demo) { $arguments += '--disposable-demo' }
+    if ($Certificate -and $PrivateKey)
+    {
+        $arguments += @('--certfile', $Certificate, '--keyfile', $PrivateKey)
+    }
+    if ($StudentHost) { $arguments += @('--student-host', $StudentHost) }
+    if ($PublicOrigin) { $arguments += @('--public-origin', $PublicOrigin) }
     if ($Lan)
     {
         $arguments += '--lan'

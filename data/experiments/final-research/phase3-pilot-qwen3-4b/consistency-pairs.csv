@@ -1,0 +1,6 @@
+unit_key,unit_type,primary_status,repeat_status,valid_semantic_pair,same_validation_outcome,same_first_error,byte_identical_response
+U15,assessment,invalid_judgment,invalid_judgment,False,True,True,False
+U08,answer_or_abstention,invalid_judgment,invalid_judgment,False,True,True,False
+U20,assessment,invalid_judgment,invalid_judgment,False,True,True,False
+U12,answer_or_abstention,invalid_judgment,invalid_judgment,False,True,True,False
+U05,answer_or_abstention,invalid_judgment,invalid_judgment,False,True,True,False

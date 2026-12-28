@@ -1,0 +1,39 @@
+{
+  "table_checks": {
+    "config": {
+      "rows": 12,
+      "editorial_line_reflow": true
+    },
+    "legacy": {
+      "rows": 4,
+      "numeric_values_match": true
+    },
+    "holdout": {
+      "rows": 9,
+      "numeric_values_match": true
+    },
+    "category": {
+      "rows": 7,
+      "numeric_values_match": true
+    },
+    "paired": {
+      "rows": 4,
+      "numeric_values_match": true
+    },
+    "escalation": {
+      "rows": 8,
+      "numeric_values_match": true
+    },
+    "scaling": {
+      "rows": 3,
+      "numeric_values_match": true
+    },
+    "pilot": {
+      "rows": 8,
+      "numeric_values_match": true
+    }
+  },
+  "title_and_authors_match": true,
+  "research_questions_match": true,
+  "reference_count": 28
+}

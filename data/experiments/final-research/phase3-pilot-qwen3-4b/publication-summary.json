@@ -1,0 +1,74 @@
+{
+  "provenance": "automated_model_assisted",
+  "valid_primary": 0,
+  "valid_repeats": 0,
+  "valid_repeat_pairs": 0,
+  "same_validation_outcome_repeat_pairs": 5,
+  "same_first_error_repeat_pairs": 5,
+  "byte_identical_repeat_pairs": 0,
+  "counts_by_pass_and_type": [
+    {
+      "pass": "primary",
+      "unit_type": "answer_or_abstention",
+      "planned": 13,
+      "valid_judgments": 0,
+      "json_valid": 13,
+      "schema_valid": 13,
+      "invalid_judgments": 13,
+      "invalid_receipts": 0,
+      "context_admission_unverified": 0
+    },
+    {
+      "pass": "primary",
+      "unit_type": "assessment",
+      "planned": 7,
+      "valid_judgments": 0,
+      "json_valid": 7,
+      "schema_valid": 7,
+      "invalid_judgments": 7,
+      "invalid_receipts": 0,
+      "context_admission_unverified": 0
+    },
+    {
+      "pass": "repeat",
+      "unit_type": "answer_or_abstention",
+      "planned": 3,
+      "valid_judgments": 0,
+      "json_valid": 3,
+      "schema_valid": 3,
+      "invalid_judgments": 3,
+      "invalid_receipts": 0,
+      "context_admission_unverified": 0
+    },
+    {
+      "pass": "repeat",
+      "unit_type": "assessment",
+      "planned": 2,
+      "valid_judgments": 0,
+      "json_valid": 2,
+      "schema_valid": 2,
+      "invalid_judgments": 2,
+      "invalid_receipts": 0,
+      "context_admission_unverified": 0
+    }
+  ],
+  "nonexclusive_applicability_flags": {
+    "assessment_rationale": 10,
+    "correctness": 20,
+    "completeness": 19
+  },
+  "first_validation_errors": {
+    "Judgment scored an inapplicable field": 16,
+    "Claim or fact coverage differs": 9
+  },
+  "local_prompt_tokens": 65123,
+  "local_completion_tokens": 18722,
+  "summed_local_call_seconds": 2098.533,
+  "verified_phase2_files": 26,
+  "executed_local_calls": 25,
+  "groq_calls": 0,
+  "spend_inr": 0,
+  "model_manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "model_weights_sha256": "85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+  "ollama_version": "0.40.25"
+}

@@ -7,7 +7,7 @@ from pathlib import Path
 import sqlite3
 from contextlib import closing
 
-from .db import active_round, settings, utc_stamp
+from .db import Store, active_round, event, settings, utc_stamp
 from .schema import DIMENSIONS, digest, hash_value, json_text
 
 VERSION = "human-portal-export-v1"
@@ -97,4 +97,13 @@ def backup_database(source, target):
             schema = {row[0] for row in backup.execute("SELECT name FROM sqlite_master WHERE type='table'")}
             if not {"settings", "rounds", "units", "judgments"} <= schema:
                 raise ValueError("The backup is not a portal database.")
+    return target
+
+
+def restore_database(source, target):
+    target = backup_database(source, target)
+    with Store(target).db(True) as db:
+        db.execute("DELETE FROM sessions")
+        db.execute("UPDATE rounds SET state='paused' WHERE state='open'")
+        event(db, "database_restored", "administrator")
     return target

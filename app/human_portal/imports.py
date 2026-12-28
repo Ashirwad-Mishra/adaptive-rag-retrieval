@@ -120,7 +120,7 @@ def original_review_units(project):
         if entry["question_version"] != qversion:
             raise ValueError("The review packet question version differs from the authorized release.")
         return unit(uid, kind, qid, qversion, inputs.phases[qid], question, passages, answer, metadata,
-                    facet(entry, "category"), facet(entry, "domain"), facet(entry, "difficulty"), locked)
+                    facet(entry, "category"), facet(entry, "domain"), facet(entry, "difficulty"), locked or entry["record"]["answerability"] == "multiple_documents")
 
     yield from (question_row(qid, raw) for qid, raw in entries.items())
     for sample in samples:

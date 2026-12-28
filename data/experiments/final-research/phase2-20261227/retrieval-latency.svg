@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="406" viewBox="0 0 920 406">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="22" font-family="Arial">Initial latency · median (teal), p95 (purple)</text>
+<g font-family="Arial" font-size="13" fill="#172d40">
+<text x="24" y="74">fixed dense</text>
+<rect x="255" y="62" width="73.398" height="11" fill="#176d72"/>
+<text x="337.398" y="72">11.671 ms</text>
+<rect x="255" y="77" width="86.360" height="11" fill="#8064a9"/>
+<text x="350.360" y="87">13.731 ms</text>
+<text x="24" y="113">fixed bm25</text>
+<rect x="255" y="101" width="112.968" height="11" fill="#176d72"/>
+<text x="376.968" y="111">17.962 ms</text>
+<rect x="255" y="116" width="172.156" height="11" fill="#8064a9"/>
+<text x="436.156" y="126">27.373 ms</text>
+<text x="24" y="152">fixed hybrid</text>
+<rect x="255" y="140" width="191.657" height="11" fill="#176d72"/>
+<text x="455.657" y="150">30.474 ms</text>
+<rect x="255" y="155" width="263.460" height="11" fill="#8064a9"/>
+<text x="527.460" y="165">41.891 ms</text>
+<text x="24" y="191">original retrieval aware</text>
+<rect x="255" y="179" width="198.119" height="11" fill="#176d72"/>
+<text x="462.119" y="189">31.502 ms</text>
+<rect x="255" y="194" width="300.430" height="11" fill="#8064a9"/>
+<text x="564.430" y="204">47.770 ms</text>
+<text x="24" y="230">query only tree</text>
+<rect x="255" y="218" width="113.586" height="11" fill="#176d72"/>
+<text x="377.586" y="228">18.061 ms</text>
+<rect x="255" y="233" width="191.034" height="11" fill="#8064a9"/>
+<text x="455.034" y="243">30.375 ms</text>
+<text x="24" y="269">query only rr ridge</text>
+<rect x="255" y="257" width="137.516" height="11" fill="#176d72"/>
+<text x="401.516" y="267">21.866 ms</text>
+<rect x="255" y="272" width="272.835" height="11" fill="#8064a9"/>
+<text x="536.835" y="282">43.382 ms</text>
+<text x="24" y="308">query only cost aware</text>
+<rect x="255" y="296" width="118.069" height="11" fill="#176d72"/>
+<text x="382.069" y="306">18.773 ms</text>
+<rect x="255" y="311" width="167.189" height="11" fill="#8064a9"/>
+<text x="431.189" y="321">26.584 ms</text>
+<text x="24" y="347">matched ridge retrieval</text>
+<rect x="255" y="335" width="207.620" height="11" fill="#176d72"/>
+<text x="471.620" y="345">33.012 ms</text>
+<rect x="255" y="350" width="535.000" height="11" fill="#8064a9"/>
+<text x="799.000" y="360">85.067 ms</text>
+</g>
+</svg>

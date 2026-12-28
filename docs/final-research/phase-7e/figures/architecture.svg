@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="204" viewBox="0 0 344 204" role="img">
+<title>Query routing, evidence assessment and bounded expansion</title>
+<rect x="6" y="4" width="130" height="30" rx="2" fill="#e8f1f8" stroke="#35536c" stroke-width=".75"/>
+<text x="71.0" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Query-only router</text>
+<text x="71.0" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Predict RR@5 for each action</text>
+<rect x="207" y="4" width="131" height="30" rx="2" fill="#e8f1f8" stroke="#35536c" stroke-width=".75"/>
+<text x="272.5" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Initial retrieval</text>
+<text x="272.5" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Dense, BM25 or hybrid</text>
+<rect x="207" y="48" width="131" height="30" rx="2" fill="#e8f1f8" stroke="#35536c" stroke-width=".75"/>
+<text x="272.5" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Pack evidence</text>
+<text x="272.5" y="71" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Deduplicate and apply limits</text>
+<rect x="207" y="92" width="131" height="30" rx="2" fill="#e8f1f8" stroke="#35536c" stroke-width=".75"/>
+<text x="272.5" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Assess supplied evidence</text>
+<text x="272.5" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">State, support and contradictions</text>
+<rect x="6" y="92" width="130" height="30" rx="2" fill="#eaf4e9" stroke="#35536c" stroke-width=".75"/>
+<text x="71.0" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Admit a follow-up plan</text>
+<text x="71.0" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Check progress and budgets</text>
+<rect x="6" y="158" width="130" height="30" rx="2" fill="#eaf4e9" stroke="#35536c" stroke-width=".75"/>
+<text x="71.0" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Run bounded expansion</text>
+<text x="71.0" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Complement or deepen search</text>
+<rect x="207" y="158" width="131" height="30" rx="2" fill="#fff4de" stroke="#35536c" stroke-width=".75"/>
+<text x="272.5" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#183047">Apply final response policy</text>
+<text x="272.5" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Cited answer, abstention or error</text>
+<polyline points="136,19 207,19" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="207,19 202.0,16.6 202.0,21.4" fill="#35536c"/>
+<polyline points="273,34 273,48" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="273,48 275.4,43.0 270.6,43.0" fill="#35536c"/>
+<polyline points="273,78 273,92" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="273,92 275.4,87.0 270.6,87.0" fill="#35536c"/>
+<polyline points="207,107 136,107" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="136,107 141.0,109.4 141.0,104.6" fill="#35536c"/>
+<text x="162" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Follow-up</text>
+<text x="162" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">permitted</text>
+<polyline points="71,122 71,158" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="71,158 73.4,153.0 68.6,153.0" fill="#35536c"/>
+<text x="98" y="141" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Admitted</text>
+<polyline points="136,173 190,173 190,111" fill="none" stroke="#35536c" stroke-width="1"/>
+<polyline points="190,103 190,63 207,63" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="207,63 202.0,60.6 202.0,65.4" fill="#35536c"/>
+<text x="190" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Repack</text>
+<polyline points="273,122 273,158" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="273,158 275.4,153.0 270.6,153.0" fill="#35536c"/>
+<text x="303" y="142" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">Stop state</text>
+<polyline points="136,123 144,131 144,194 273,194 273,188" fill="none" stroke="#35536c" stroke-width="1"/>
+<polygon points="273,188 270.6,193.0 275.4,193.0" fill="#35536c"/>
+<text x="212" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="normal" fill="#183047">No admissible plan</text>
+</svg>

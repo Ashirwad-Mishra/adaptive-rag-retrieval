@@ -5,6 +5,7 @@ from ipaddress import ip_address
 import json
 from pathlib import Path
 from random import Random
+import re
 from threading import Lock
 from time import monotonic
 from urllib.parse import urlsplit
@@ -12,13 +13,16 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse, Response
 
-from .db import PortalError, active_round, configure_round, event, identifier, now, settings
+from .db import PortalError, activate_ready_collection, active_round, collection_readiness, configure_round, event, identifier, now, revise_draft, settings
 from .interchange import backup_database, csv_bytes, export_payload
 from .statistics import participation
-from .workflow import adjudicate, expert_queue, next_expert, next_student, save, student_header
+from .workflow import adjudicate, expert_dimensions, expert_queue, next_expert, next_student, save, skip_assignment, student_header
 
 STATIC = Path(__file__).resolve().parent / "static"
 BODY_LIMIT = 16384
+LOOPBACK_HOSTS = {"127.0.0.1", "::1", "localhost"}
+PROXY_HEADERS = ("cf-ray", "cf-connecting-ip", "forwarded", "x-forwarded-host",
+                 "x-forwarded-proto", "x-forwarded-for")
 
 
 class Limiter:
@@ -55,6 +59,35 @@ def loopback(host):
         return False
 
 
+def https_origin(value):
+    parsed = urlsplit(value)
+    name = parsed.hostname
+    if (parsed.scheme != "https" or not name or parsed.username is not None
+            or not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+", name)
+            or parsed.path not in ("", "/") or parsed.query or parsed.fragment or parsed.port not in (None, 443)
+            or value.lower().removesuffix("/") not in (f"https://{name}", f"https://{name}:443")):
+        raise ValueError("Public origin must be one HTTPS hostname without a path, query, or credentials.")
+    return f"https://{name}"
+
+
+def cloudflare_client(request, peer):
+    if (not loopback(peer) or not request.headers.get("cf-ray")
+            or request.headers.get("x-forwarded-proto") != "https"):
+        return None
+    try:
+        return str(ip_address(request.headers.get("cf-connecting-ip", "")))
+    except ValueError:
+        return None
+
+
+def request_is_https(request):
+    return request.url.scheme == "https" or getattr(request.state, "tunnel_https", False)
+
+
+def request_client_ip(request):
+    return getattr(request.state, "client_ip", request.client.host if request.client else "")
+
+
 async def request_json(request):
     if request.headers.get("content-type", "").split(";")[0].strip().lower() != "application/json":
         raise PortalError(415, "Use JSON for this action.")
@@ -72,14 +105,23 @@ async def request_json(request):
     return result
 
 
-def application(store, surface, allowed_hosts=()):
+def application(store, surface, allowed_hosts=(), admin_port=8081, *, survey=False, public_origin=None):
     if surface not in ("review", "admin"):
         raise ValueError("Unknown portal surface.")
     administrative = surface == "admin"
-    cookie = "portal_admin" if administrative else "portal_review"
+    if public_origin and (administrative or not survey):
+        raise ValueError("A public origin is supported only by the reviewer survey.")
+    public_origin = https_origin(public_origin) if public_origin else None
+    public_host = urlsplit(public_origin).hostname if public_origin else None
+    cookie = "portal_admin" if administrative else "portal_survey" if survey else "portal_review"
+    store.migrate(activate=not survey)
+    if survey:
+        from .survey import initialize_survey
+        from .survey_web import mount_admin, mount_review
+        initialize_survey(store)
     portal = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
     limiter = Limiter()
-    valid_review_hosts = {"127.0.0.1", "::1", "localhost", *allowed_hosts}
+    valid_review_hosts = {*LOOPBACK_HOSTS, *allowed_hosts}
 
     @portal.middleware("http")
     async def security(request, call_next):
@@ -88,21 +130,27 @@ def application(store, surface, allowed_hosts=()):
             host = urlsplit("//" + request.headers.get("host", "")).hostname
         except ValueError:
             host = None
-        if administrative and (not loopback(address) or host not in {"localhost", "127.0.0.1", "::1"}):
+        proxied = any(header in request.headers for header in PROXY_HEADERS)
+        if administrative and (not loopback(address) or host not in LOOPBACK_HOSTS or proxied):
             return error(403, "Administration is available on localhost only.")
-        if not administrative and host not in valid_review_hosts:
+        tunnel_ip = cloudflare_client(request, address) if public_origin and host in (*LOOPBACK_HOSTS, public_host) else None
+        if not administrative and proxied and not tunnel_ip:
+            return error(403, "This proxy is not configured as a trusted HTTPS tunnel.")
+        if not administrative and not tunnel_ip and host not in valid_review_hosts:
             return error(403, "Use the exact local portal address shown at startup.")
+        request.state.tunnel_https = tunnel_ip is not None
+        request.state.client_ip = tunnel_ip or address
         if request.method in {"POST", "PUT", "PATCH", "DELETE"}:
             origin = request.headers.get("origin")
-            expected = f"{request.url.scheme}://{request.headers.get('host','')}"
-            if (origin and origin != expected) or request.headers.get("sec-fetch-site") == "cross-site":
+            expected = public_origin if tunnel_ip else f"{request.url.scheme}://{request.headers.get('host','')}"
+            if ((tunnel_ip or origin) and origin != expected) or request.headers.get("sec-fetch-site") == "cross-site":
                 return error(403, "Cross-site actions are blocked.")
             larger = request.headers.get("content-length", "0")
             if not larger.isdecimal() or int(larger) > BODY_LIMIT:
                 return error(413, "Request is too large.")
-            action = "login" if request.url.path == "/api/login" else "write"
+            action = "login" if request.url.path in {"/api/login", "/api/register", "/api/survey/enter"} else "write"
             maximum = (12 if administrative else 160) if action == "login" else 900
-            if not limiter.allow(action, address, maximum):
+            if not limiter.allow(action, request_client_ip(request), maximum):
                 response = error(429, "Too many requests. Wait a minute and try again.")
                 response.headers["Retry-After"] = "60"
                 return response
@@ -143,7 +191,7 @@ def application(store, surface, allowed_hosts=()):
 
     @portal.get("/")
     def index():
-        return FileResponse(STATIC / "index.html")
+        return FileResponse(STATIC / ("survey.html" if survey else "index.html"))
 
     @portal.get("/ui.css")
     def stylesheet():
@@ -151,43 +199,92 @@ def application(store, surface, allowed_hosts=()):
 
     @portal.get("/ui.js")
     def javascript():
-        return FileResponse(STATIC / "ui.js", media_type="text/javascript")
+        return FileResponse(STATIC / ("survey.js" if survey else "ui.js"), media_type="text/javascript")
 
     @portal.get("/health")
     def health():
         return {"status": "ok"}
 
     @portal.get("/api/info")
-    def info():
+    def info(request: Request):
         with store.db() as db:
-            return {"surface": surface, "demonstration": settings(db, "mode") == "demo"}
+            result = {"surface": surface, "demonstration": settings(db, "mode") == "demo"}
+        host = request.url.hostname or ""
+        if (not survey and not administrative and request.client and loopback(request.client.host)
+                and (host == "localhost" or loopback(host))):
+            result["expert_url"] = f"http://127.0.0.1:{admin_port}/expert"
+        return result
+
+    def check_private_transport(request):
+        if request_is_https(request) or (request.client and loopback(request.client.host)):
+            return
+        with store.db() as db:
+            if settings(db, "mode") != "demo":
+                raise PortalError(403, "Use the HTTPS student address to send your name and PIN.")
+
+    def signed_in(request, result, response=None, lifetime=43200):
+        token, session = result
+        if response is None:
+            response = JSONResponse(session)
+        response.set_cookie(cookie, token, httponly=True, secure=request_is_https(request),
+                            samesite="strict", max_age=lifetime, path="/")
+        return response
+
+    if survey and not administrative:
+        mount_review(portal, store, request_json, actor, signed_in,
+                     check_private_transport, limiter, cookie, request_client_ip, request_is_https)
+        return portal
 
     @portal.post("/api/login")
     async def login(request: Request):
         body = await request_json(request)
-        credential = body.get("credential")
-        admin_login = body.get("admin") is True
+        if survey and ("name" in body or body.get("admin") is not True):
+            raise PortalError(403, "This sign-in is for the local administrator.")
         from starlette.concurrency import run_in_threadpool
-        token, session = await run_in_threadpool(store.login, credential, surface, admin_login)
-        result = JSONResponse(session)
-        result.set_cookie(cookie, token, httponly=True, secure=request.url.scheme == "https",
-                          samesite="strict", max_age=43200, path="/")
-        return result
+        if "name" in body:
+            from .identities import account_name
+            check_private_transport(request)
+            _, key = account_name(body["name"])
+            source = request.client.host if request.client else ""
+            if not limiter.allow("pin_account_ip", (key, source), 8):
+                raise PortalError(429, "Too many attempts for this name. Try again in one minute.")
+            result = await run_in_threadpool(store.login_with_pin, body["name"], body.get("pin"), surface)
+        else:
+            result = await run_in_threadpool(store.login, body.get("credential"), surface, body.get("admin") is True)
+        return signed_in(request, result)
 
     @portal.get("/api/me")
     def identity(request: Request):
-        me = actor(request, ("admin", "expert") if administrative else ("student",))
+        me = actor(request, ("admin",) if survey else ("admin", "expert") if administrative else ("student",))
         return {k: me[k] for k in ("reviewer", "role", "csrf")}
 
     @portal.post("/api/logout")
     async def logout(request: Request):
         await request_json(request)
-        me = actor(request, ("admin", "expert") if administrative else ("student",), mutate=True)
+        me = actor(request, ("admin",) if survey else ("admin", "expert") if administrative else ("student",), mutate=True)
         with store.db(True) as db:
             db.execute("DELETE FROM sessions WHERE token_hash=?", (me["token_hash"],))
         response = JSONResponse({"logged_out": True})
         response.delete_cookie(cookie, path="/")
         return response
+
+    if survey:
+        mount_admin(portal, store, actor, request_json)
+        return portal
+
+    @portal.post("/api/register")
+    async def register(request: Request):
+        check_private_transport(request)
+        body = await request_json(request)
+        role = "expert" if administrative else "student"
+        if body.get("role", "student") != role:
+            raise PortalError(403, "Use the appropriate registration page for that role.")
+        if body.get("notice_acknowledged") is not True:
+            raise ValueError("Please acknowledge the account privacy notice.")
+        from starlette.concurrency import run_in_threadpool
+        result = await run_in_threadpool(store.register, body.get("name"), body.get("pin"), role,
+                                         body.get("expert_code"))
+        return signed_in(request, result)
 
     if not administrative:
         @portal.get("/api/student")
@@ -221,6 +318,14 @@ def application(store, surface, allowed_hosts=()):
             response.delete_cookie(cookie, path="/")
             return response
 
+    @portal.post("/api/task/{assignment_id}/skip")
+    async def skip(request: Request, assignment_id: str):
+        me = actor(request, ("expert",) if administrative else ("student",), mutate=True)
+        await request_json(request)
+        from starlette.concurrency import run_in_threadpool
+        await run_in_threadpool(skip_assignment, store, me["reviewer"], me["role"], assignment_id)
+        return {"skipped": True}
+
     @portal.post("/api/task/{assignment_id}/save")
     @portal.post("/api/task/{assignment_id}/submit")
     async def write_task(request: Request, assignment_id: str):
@@ -240,15 +345,36 @@ def application(store, surface, allowed_hosts=()):
 
     @portal.get("/api/expert/queue")
     def expert_list(request: Request):
-        actor(request, ("expert",))
+        me = actor(request, ("expert",))
         with store.db() as db:
-            return {"queue": expert_queue(db)}
+            study = active_round(db)
+            reviewed = db.execute("""SELECT unit FROM judgments WHERE round=? AND reviewer=?
+                AND role='expert' AND purpose='expert' ORDER BY unit""", (study["id"], me["reviewer"])).fetchall()
+            return {"queue": expert_queue(db), "reviewed": [row["unit"] for row in reviewed]}
 
     @portal.post("/api/expert/next")
     async def expert_next(request: Request):
         me = actor(request, ("expert",), mutate=True)
         body = await request_json(request)
-        return {"task": next_expert(store, me["reviewer"], body["unit"])}
+        from starlette.concurrency import run_in_threadpool
+        return {"task": await run_in_threadpool(next_expert, store, me["reviewer"], body.get("unit"))}
+
+    @portal.get("/api/admin/expert-access")
+    def expert_access_status(request: Request):
+        actor(request, ("admin",))
+        with store.db() as db:
+            return {"configured": settings(db, "expert_access") is not None}
+
+    @portal.post("/api/admin/expert-access")
+    async def update_expert_access(request: Request):
+        actor(request, ("admin",), mutate=True)
+        body = await request_json(request)
+        action = body.get("action")
+        if action not in ("set", "revoke") or (action == "set" and not isinstance(body.get("code"), str)):
+            raise ValueError("Choose set or revoke and provide a new code when setting it.")
+        from starlette.concurrency import run_in_threadpool
+        await run_in_threadpool(store.set_expert_code, body["code"] if action == "set" else None)
+        return {"configured": action == "set"}
 
     @portal.get("/api/expert/discussion/{unit_id}")
     def expert_discussion(request: Request, unit_id: str):
@@ -266,10 +392,9 @@ def application(store, surface, allowed_hosts=()):
                 JOIN reviewers r ON r.id=j.reviewer WHERE j.round=? AND j.unit=? AND r.state<>'withdrawn'
                   AND j.purpose IN ('research','expert') ORDER BY j.submitted,j.id""",
                                (study["id"], unit_id)).fetchall()
-            from .schema import dimensions
             content = json.loads(record["content"])
             return {"content":content, "prior":[dict(row) for row in prior],
-                    "dimensions":[*dimensions(content, record["kind"]), "technical","corpus_answerability","disposition"]}
+                    "dimensions":expert_dimensions(content, record["kind"])}
 
     @portal.post("/api/expert/adjudicate")
     async def expert_decision(request: Request):
@@ -290,7 +415,9 @@ def application(store, surface, allowed_hosts=()):
     def round_list(request: Request):
         actor(request, ("admin",))
         with store.db() as db:
-            return {"round": dict(active_round(db)), "all": [dict(r) for r in db.execute("SELECT * FROM rounds ORDER BY created DESC")]}
+            active = active_round(db)
+            return {"round": dict(active), "readiness": collection_readiness(db, active),
+                    "all": [dict(r) for r in db.execute("SELECT * FROM rounds ORDER BY created DESC")]}
 
     @portal.post("/api/admin/rounds")
     async def rounds(request: Request):
@@ -300,6 +427,10 @@ def application(store, surface, allowed_hosts=()):
         if operation == "create":
             with store.db(True) as db:
                 return {"id": configure_round(db, **body)}
+        if operation == "update_draft":
+            with store.db(True) as db:
+                revise_draft(db, body["id"], body["name"], body["consent"], body["ethics"])
+                return {"saved": True}
         if operation == "select":
             with store.db(True) as db:
                 if active_round(db)["state"] == "open":
@@ -307,6 +438,7 @@ def application(store, surface, allowed_hosts=()):
                 if not db.execute("SELECT 1 FROM rounds WHERE id=?", (body["id"],)).fetchone():
                     raise PortalError(404, "Session not found.")
                 db.execute("UPDATE settings SET value=? WHERE key='round'", (body["id"],))
+                activate_ready_collection(db)
                 return {"selected": True}
         store.change_round_state(operation)
         return {"state": operation}
@@ -325,6 +457,7 @@ def application(store, surface, allowed_hosts=()):
         with store.db() as db:
             args = (q, "%" + q + "%", "%" + q + "%", kind, kind, eligibility, eligibility, offset)
             sql = """SELECT u.id,u.kind,u.partition,u.domain,u.category,u.difficulty,u.restricted,u.expert_locked,
+                    CASE WHEN u.restricted=0 THEN json_extract(u.content,'$.question') END question,
                     COALESCE(a.eligibility,'pending') eligibility,COALESCE(a.share,0) share,a.purpose,
                     CASE WHEN a.key_json IS NULL THEN 0 ELSE 1 END key_set
                 FROM units u LEFT JOIN approvals a ON a.unit=u.id
@@ -347,9 +480,10 @@ def application(store, surface, allowed_hosts=()):
                 WHERE unit=? AND round=? ORDER BY submitted,id""", (unit_id, study["id"])).fetchall()
             decisions = db.execute("SELECT * FROM adjudications WHERE unit=? AND round=? ORDER BY created,rowid",
                                    (unit_id, study["id"])).fetchall()
-            from .schema import dimensions
+            from .schema import dimensions, display_dimensions
             content = json.loads(row["content"])
-            return {"id": row["id"], "content": content, "dimensions": dimensions(content, row["kind"]),
+            fields = dimensions(content, row["kind"])
+            return {"id": row["id"], "content": content, "dimensions": fields, "key_options": display_dimensions(fields),
                     "provenance": json.loads(row["provenance"]), "approval": dict(approval) if approval else None,
                     "judgments": [dict(item) for item in prior], "adjudications": [dict(item) for item in decisions]}
 
@@ -361,13 +495,38 @@ def application(store, surface, allowed_hosts=()):
                       body.get("answer_key"), body.get("notes", ""), body.get("key_reviewed"))
         return {"approved": True}
 
+    @portal.post("/api/admin/approval/bulk")
+    async def bulk_approval(request: Request):
+        actor(request, ("admin",), mutate=True)
+        body = await request_json(request)
+        units = body.get("units")
+        if (not isinstance(units, list) or not 1 <= len(units) <= 50
+                or any(not isinstance(item, str) or len(item)>240 for item in units)
+                or len(set(units)) != len(units) or body.get("reviewed_exact_content") is not True):
+            raise ValueError("Select up to 50 reviewed student tasks and confirm exact content permissions.")
+        with store.db(True) as db:
+            for unit in units:
+                if db.execute("SELECT 1 FROM approvals WHERE unit=? AND eligibility='expert'", (unit,)).fetchone():
+                    raise PortalError(409, "Expert classifications must be changed individually.")
+                store.approve(unit, "non_expert", True, "research", None, body.get("notes", ""), False, db)
+            activate_ready_collection(db)
+        return {"approved": len(units)}
+
     @portal.post("/api/admin/reviewers")
     async def reviewers(request: Request):
         actor(request, ("admin",), mutate=True)
         body = await request_json(request)
+        if body.get("reset"):
+            store.reset_pin(body["reset"], body.get("pin"))
+            return {"updated": True}
+        if body.get("reviewer") and body.get("new_role"):
+            store.change_reviewer_role(body["reviewer"], body["new_role"])
+            return {"updated": True}
         if body.get("revoke"):
             store.revoke(body["revoke"])
             return {"revoked": True}
+        if body.get("replace"):
+            return store.replace_code(body["replace"])
         return store.issue_code(body["role"])
 
     @portal.post("/api/admin/audit")

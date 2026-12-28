@@ -1,0 +1,9 @@
+population,policy,scored,initial_dense,initial_bm25,initial_hybrid,escalation_dense,escalation_bm25,escalation_hybrid,dense_participation_rounds,dense_inside_hybrid_rounds,dense_only_rounds,dense_backend_attempts,bm25_backend_attempts,new_chunk_dense_candidates,new_chunk_bm25_candidates,new_chunk_dense_exclusive,new_chunk_bm25_exclusive,new_chunk_hybrid_output,calls_in_rounds_without_novel_supplied_chunks,calls_in_rounds_without_annotated_coverage_gain,cache_reused_operations,packing_budget_exclusions
+test,fixed_bm25_k5,44,0,44,0,0,0,0,0,0,0,0,44,0,0,0,0,0,0,0,0,0
+test,fixed_dense_k5,44,44,0,0,0,0,0,44,0,44,44,0,0,0,0,0,0,0,0,0,0
+test,fixed_hybrid_k5,44,0,0,44,0,0,0,44,44,0,44,44,0,0,0,0,0,0,0,0,0
+test,offline_coverage_oracle,44,0,28,16,5,0,1,22,17,5,21,44,6,0,6,0,1,0,0,2,13
+test,ridge_lexical_assessment_only,44,0,28,16,0,0,0,16,16,0,16,44,0,0,0,0,0,0,0,0,0
+test,ridge_lexical_guided,44,0,28,16,28,0,16,60,32,28,44,44,6,0,6,0,1,0,23,32,44
+test,ridge_no_escalation,44,0,28,16,0,0,0,16,16,0,16,44,0,0,0,0,0,0,0,0,0
+test,ridge_unconditional,44,0,28,16,28,0,60,104,76,28,88,88,6,0,6,0,1,16,111,32,459

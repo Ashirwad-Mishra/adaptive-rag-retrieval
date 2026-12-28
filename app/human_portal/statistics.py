@@ -88,7 +88,9 @@ def participation(db):
     counts = Counter((r["subject"], r["kind"]) for r in db.execute(
         "SELECT subject,kind FROM events WHERE kind IN ('duplicate_submission','missing_responses')"))
     people = []
-    for reviewer in db.execute("SELECT id,role,state FROM reviewers ORDER BY created,id"):
+    for reviewer in db.execute("""SELECT r.id,r.role,r.state,a.name,
+        EXISTS(SELECT 1 FROM sessions s WHERE s.reviewer=r.id AND s.expires>strftime('%s','now')) signed_in
+        FROM reviewers r LEFT JOIN reviewer_logins a ON a.reviewer=r.id ORDER BY r.created,r.id"""):
         group = groups[reviewer["id"]]
         actual = [row for row in group if row["purpose"] == "research"]
         cal = [row["score"] for row in group if row["purpose"] == "calibration" and row["score"] is not None]
@@ -112,10 +114,23 @@ def participation(db):
                        "duplicate_attempts": counts[reviewer["id"], "duplicate_submission"],
                        "missing_attempts": counts[reviewer["id"], "missing_responses"], "flags": flags})
     complete = sum(len(by_unit[u]) >= study["replicas"] for u in eligible)
-    return {"eligible_units": len(eligible), "completed_units": complete,
+    distribution = Counter(min(3, len(by_unit[unit])) for unit in eligible)
+    expert_units = {row[0] for row in db.execute("SELECT unit FROM approvals WHERE eligibility='expert'")}
+    expert_units.update(row[0] for row in db.execute("SELECT unit FROM audit_queue WHERE round=?", (rid,)))
+    recent = sorted((row for row in rows if row["purpose"] in {"research", "expert"}),
+                    key=lambda row: (row["submitted"], row["id"]), reverse=True)[:20]
+    return {"registered_reviewers": len(people),
+            "active_reviewers": sum(p["state"]=="active" and p["signed_in"] for p in people),
+            "total_judgments": len(rows), "review_distribution": {str(k):distribution[k] for k in range(4)},
+            "review_coverage": complete/len(eligible) if eligible else None,
+            "target_reviewers_per_unit": study["replicas"], "expert_review_queue": sorted(expert_units),
+            "eligible_units": len(eligible), "completed_units": complete,
             "remaining_units": len(eligible) - complete,
             "independent_student_judgments": sum(len(group) for group in by_unit.values()),
             "expert_judgments": sum(row["role"] == "expert" for row in rows),
+            "recent_responses": [{"unit": row["unit"], "role": row["role"], "reviewer": row["reviewer"],
+                                  "submitted": row["submitted"], "answers": json.loads(row["answers"]),
+                                  "rationale": row["rationale"]} for row in recent],
             "active_assignments": db.execute("SELECT COUNT(*) FROM assignments WHERE round=? AND state='active' AND expires>strftime('%s','now')",
                                              (rid,)).fetchone()[0],
             "agreement": agreement(all_sets, study["replicas"]),

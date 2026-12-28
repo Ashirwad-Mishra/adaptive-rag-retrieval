@@ -1,0 +1,9 @@
+# Revised contributions
+
+Proposed manuscript wording follows.
+
+1. **Retrieval decision and objective.** We fit a lightweight query-only model that estimates RR@5 independently for dense, BM25 and fixed-RRF retrieval, and use those estimates to select an initial plan before invoking a search backend. We compare it against fixed retrievers and a reproduced retrieval-aware router under a frozen protocol.
+2. **Controlled architecture.** We connect initial retrieval to a separate evidence-packing and assessment stage, a budgeted complementary/deeper search policy, and a structured generation or abstention interface. We evaluate the lexical expansion variant against no expansion and an unconditional control. The semantic stage is operationally exercised in a small live pilot.
+3. **Matched empirical evaluation.** On a versioned fixed-corpus benchmark, we report paired ranking comparisons, complete annotated evidence in the supplied context, measured initial latency and executed backend calls. On the frozen eligible cohort, bounded lexical guidance and unconditional expansion attained the same observed complete coverage. The bounded policy used half as many mean backend calls. This measures expansion work and evidence recovery under the tested settings.
+
+Keep the study's four original research questions. Describe the Ridge objective as an implementation and the comparison protocol as an empirical contribution. Keep the Qwen3 finding as a documented failure of the semantic evaluation contract. Published systems supply context and prior art. No new cross-system baselines are implied. [Frozen initial results](../../../data/experiments/final-research/phase2-20261227/baseline-comparison.csv) · [Frozen expansion results](../../../data/experiments/final-research/phase2-20261227/escalation.csv)

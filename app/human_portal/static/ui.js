@@ -6,6 +6,7 @@ const header = document.getElementById("header-actions");
 let session = null;
 let surface = "review";
 let demoMode = false;
+let expertUrl = null;
 let refreshTimer = null;
 
 function node(tag, text, kind)
@@ -173,23 +174,49 @@ function installSession(me)
   return route();
 }
 
-function loginScreen()
+function loginScreen(mode = "login")
 {
   const panel = card(null, "narrow");
   const admin = surface === "admin" && location.pathname !== "/expert";
   const expert = surface === "admin" && !admin;
-  panel.append(node("h1", admin ? "Administrator sign-in" : expert ? "Expert sign-in" : "Start your review"));
-  if (demoMode) panel.append(text("Synthetic demonstration. This is not a research collection.", "notice"));
-  if (!admin && !expert)
-  {
-    panel.append(text("Read a question and its passages, then choose the option that best matches what you see."));
-    panel.append(text("Participation is voluntary and has no effect on grades or attendance.", "muted"));
-  }
+  const register = mode === "register" && !admin;
+  const legacy = mode === "legacy" && !admin;
+  panel.append(node("h1", admin ? "Administrator sign-in" : register ? (expert ? "Expert registration" : "Student registration") :
+    expert ? "Expert sign-in" : "Sign in to review"));
+  if (demoMode) panel.append(text("Synthetic demonstration. Use a fictional name and PIN.", "notice"));
   const form = node("form");
-  const credential = inputField(form, admin ? "Administrator password" : "Reviewer code",
-                                {type: "password", max: 512, required: true});
-  credential.autocomplete = admin ? "current-password" : "off";
-  const submit = node("button", "Sign in");
+  let credential;
+  let name;
+  let pin;
+  let acknowledged;
+  let accessCode;
+  if (admin || legacy)
+  {
+    credential = inputField(form, admin ? "Administrator password" : "Existing reviewer code",
+      {type:"password", max:512, required:true});
+    credential.autocomplete = admin ? "current-password" : "off";
+  }
+  else
+  {
+    name = inputField(form, "Name", {max:120, required:true});
+    name.autocomplete = "name";
+    pin = inputField(form, "PIN", {type:"password", max:12, required:true});
+    pin.inputMode = "numeric";
+    pin.pattern = "[0-9]{4,12}";
+    pin.autocomplete = register ? "new-password" : "current-password";
+    if (register)
+    {
+      panel.append(text("Choose a PIN of 4 to 12 digits. Use the same name and PIN when you return."));
+      if (expert)
+      {
+        accessCode = inputField(form, "Private expert access code", {type:"password", max:128, required:true});
+        accessCode.autocomplete = "off";
+      }
+      acknowledged = check(form, "I understand my name is stored on this computer for sign-in and seen by the administrator. The research export uses a separate reviewer ID.");
+      acknowledged.required = true;
+    }
+  }
+  const submit = node("button", register ? "Register" : "Sign in");
   submit.type = "submit";
   form.append(submit);
   form.addEventListener("submit", async (event) =>
@@ -199,7 +226,17 @@ function loginScreen()
     try
     {
       say();
-      await installSession(await api("/api/login", {credential: credential.value.trim(), admin}));
+      const body = credential ? {credential: admin ? credential.value : credential.value.trim(), admin}
+        : {name:name.value, pin:pin.value};
+      if (register)
+      {
+        body.role = expert ? "expert" : "student";
+        body.notice_acknowledged = acknowledged.checked;
+        if (expert) body.expert_code = accessCode.value;
+      }
+      const identity = await api(register ? "/api/register" : "/api/login", body);
+      if (accessCode) accessCode.value = "";
+      await installSession(identity);
     }
     catch (error)
     {
@@ -215,14 +252,33 @@ function loginScreen()
   {
     const link = node("a", "Expert sign-in");
     link.href = "/expert";
-    panel.append(text("Use the separate expert sign-in for an issued expert code.", "muted"), link);
+    panel.append(link);
+  }
+  else
+  {
+    const options = group();
+    if (mode !== "login") options.append(button("Back to sign-in", () => loginScreen(), true));
+    else
+    {
+      options.append(button(expert ? "Register as Expert" : "Register as Student", () => loginScreen("register"), true));
+      if (!expert && expertUrl)
+      {
+        const link = node("a", "Register as Expert");
+        link.href = expertUrl + "#register";
+        options.append(link);
+      }
+      options.append(button("I have an older reviewer code", () => loginScreen("legacy"), true));
+    }
+    panel.append(options);
+    if (!admin && !expert && !expertUrl && !register) panel.append(text("Expert registration is available on the study computer.", "muted"));
   }
   screen(panel);
 }
 
-function practice(panel)
+function practice(panel, expanded = false)
 {
   const practiceBox = node("details");
+  practiceBox.open = expanded;
   practiceBox.append(node("summary", "Worked practice example"));
   practiceBox.append(text("Question: Where is the red folder?\nPassage: The red folder is on shelf 3.\nThe passage gives the location directly, so choose “Yes” for direct support.", "sample"));
   practiceBox.append(text("Use only the displayed passages. Select “I'm unsure” when the evidence or wording leaves you uncertain. For citations, check the cited passage against the specific claim."));
@@ -237,7 +293,17 @@ async function studentScreen()
   if (state.demo) panel.append(text("Synthetic demonstration", "notice"));
   if (state.state !== "open")
   {
-    panel.append(text("This evaluation session is not collecting responses."));
+    const status = {
+      draft: "You’re signed in. Reviews will be available when the researcher finishes setting up the study.",
+      paused: "You’re signed in. The researcher has temporarily paused reviews.",
+      closed: "The study has stopped accepting reviews."
+    };
+    panel.append(text(status[state.state] || "Reviews are currently unavailable."));
+    if (state.state !== "closed")
+    {
+      practice(panel);
+      panel.append(button("Check again", studentScreen));
+    }
   }
   else if (state.consent_required)
   {
@@ -253,41 +319,41 @@ async function studentScreen()
   else
   {
     const progress = state.progress;
-    practice(panel);
-    panel.append(text(progress.qualified ? `${progress.completed} of ${progress.target} reviews submitted` :
+    practice(panel, progress.calibration_done === 0);
+    panel.append(text(progress.qualified ? `${progress.completed} reviews submitted` :
       `${progress.calibration_done} of ${progress.calibration_target} calibration exercises submitted`));
     const meter = node("progress");
-    meter.max = progress.qualified ? progress.target : progress.calibration_target;
-    meter.value = progress.qualified ? progress.completed : progress.calibration_done;
-    meter.setAttribute("aria-label", "Review progress");
-    panel.append(meter);
+    if (!progress.qualified)
+    {
+      meter.max = progress.calibration_target;
+      meter.value = progress.calibration_done;
+      meter.setAttribute("aria-label", "Calibration progress");
+      panel.append(meter);
+    }
     if (progress.qualification === "needs_review")
     {
       panel.append(text("Calibration needs administrator review. Please contact the study administrator."));
     }
-    else if (progress.completed >= progress.target)
-    {
-      panel.append(text("You have completed your review workload."));
-    }
     else
     {
-      panel.append(button("Continue", studentNext));
+      panel.append(button(progress.qualified ? "Continue reviewing" : "Begin calibration", () => studentNext()));
     }
     panel.append(button("Withdraw from the study", withdrawScreen, true));
   }
   screen(panel);
 }
 
-async function studentNext()
+async function studentNext(confirmation = "")
 {
   const data = await api("/api/student/next", {});
   if (data.task)
   {
     reviewScreen(data.task, data.progress, studentNext);
+    if (confirmation) say(confirmation);
     return;
   }
   await studentScreen();
-  if (data.pool_empty) say("No eligible task is available for you right now.");
+  if (data.pool_empty) say((confirmation ? confirmation + " " : "") + "No more items are available right now.");
 }
 
 function withdrawScreen()
@@ -346,7 +412,7 @@ function reviewScreen(task, progress, next)
   if (progress)
   {
     const info = task.stage === "practice_calibration" ? `${progress.calibration_done} of ${progress.calibration_target} calibration exercises submitted`
-      : `${progress.completed} of ${progress.target} reviews submitted`;
+      : `${progress.completed} reviews submitted`;
     top.append(text(info, "muted"));
   }
   const reading = card("Question and evidence");
@@ -424,9 +490,7 @@ function reviewScreen(task, progress, next)
     const response = await api(base + "/submit", latest);
     if (!response.submitted) throw new Error("Your judgment is incomplete.");
     handedOff = true;
-    const finish = card("Judgment submitted", "narrow");
-    finish.append(text("Your responses were saved."), button("Continue", next));
-    screen(finish);
+    await next("Judgment submitted.");
   });
   form.addEventListener("submit", (event) => event.preventDefault());
   form.append(group(submit, button("Save draft", async () =>
@@ -435,6 +499,21 @@ function reviewScreen(task, progress, next)
     saveDraft();
     await pending;
   }, true)), status);
+  form.append(button("Skip this item", async () =>
+  {
+    clearTimeout(timer);
+    await pending.catch(() => {});
+    await api(base + "/skip", {});
+    handedOff = true;
+    await next("Item skipped.");
+  }, true));
+  if (session.role === "expert") top.append(button("Expert queue", async () =>
+  {
+    clearTimeout(timer);
+    saveDraft();
+    await pending;
+    await expertQueueScreen();
+  }, true));
   assessment.append(form);
   const columns = node("div", undefined, "evaluation");
   columns.append(reading, assessment);
@@ -455,7 +534,7 @@ async function adminScreen()
 {
   const top = card();
   top.append(node("h1", "Administration"),
-             text("Manage approvals, local reviewers and the active evaluation session.", "muted"));
+             text("Manage study approvals, collection and reviewers.", "muted"));
   const work = node("div");
   function panel(title, fill)
   {
@@ -466,24 +545,95 @@ async function adminScreen()
       await fill(work);
     }, true);
   }
-  top.append(group(panel("Overview", overview), panel("Sessions", sessionsPanel), panel("Reviewers", reviewersPanel),
-                   panel("Task approvals", unitsPanel), panel("Export and backup", exportsPanel)));
+  const settings = node("details");
+  settings.append(node("summary", "Settings"),
+    group(panel("Collection settings", collectionPanel), panel("Reviewers", reviewersPanel),
+      panel("Task approvals", unitsPanel), panel("Preview student view", previewStudent)));
+  top.append(group(panel("Overview", overview), panel("Export and backup", exportsPanel)), settings);
   screen(top, work);
   await overview(work);
 }
 
+function setupPanel(root, data)
+{
+  const {round, readiness} = data;
+  const panel = card("Collection setup");
+  const stateLabel = {draft: "Waiting for setup", paused: "Paused", open: "Accepting reviews", closed: "Ended"};
+  panel.append(text(round.name + " · " + (stateLabel[round.state] || round.state)));
+  if (round.state === "closed")
+  {
+    panel.append(button("Collection settings", () => collectionPanel(root), true));
+    return panel;
+  }
+  if (round.state === "draft") panel.append(text("Reviews start automatically once the required approvals are recorded."));
+  const checklist = node("ol");
+  const steps = [
+    [readiness.ethics_recorded, "Record the study approval and consent notice", () => collectionPanel(root)],
+    [readiness.calibration_approved >= readiness.calibration_required,
+      `Approve calibration exercises (${readiness.calibration_approved}/${readiness.calibration_required})`,
+      () => unitsPanel(root, "calibration")],
+    [readiness.research_approved > 0, `Approve a student task (${readiness.research_approved} approved)`,
+      () => unitsPanel(root, "benchmark")],
+  ];
+  for (const [done, label, action] of steps)
+  {
+    const item = node("li");
+    if (done) item.append(node("span", "Done · " + label));
+    else item.append(button(label, action, true));
+    checklist.append(item);
+  }
+  panel.append(checklist);
+  if (round.state === "paused" && readiness.ready)
+  {
+    panel.append(button("Resume reviews", async () =>
+    {
+      await api("/api/admin/rounds", {action:"open"});
+      await overview(root);
+    }));
+  }
+  return panel;
+}
+
 async function overview(root)
 {
+  clearInterval(refreshTimer);
+  const data = await api("/api/admin/rounds");
   const panel = card("Participation and reliability");
   root.replaceChildren(panel);
+  if (data.round.state !== "open")
+  {
+    const setup = node("details");
+    const status = {draft:"Approvals needed before reviewing", paused:"Reviews are paused", closed:"Collection has ended"};
+    setup.append(node("summary", status[data.round.state]), setupPanel(root, data));
+    root.append(setup);
+  }
   async function refresh()
   {
     const data = await api("/api/admin/stats");
     if (!panel.isConnected) return;
     panel.replaceChildren(node("h2", "Participation and reliability"),
       text(`${data.completed_units}/${data.eligible_units} completed units · ${data.independent_student_judgments} independent student judgments · ${data.expert_judgments} expert judgments`),
-      text(`${data.remaining_units} eligible units remaining · ${data.active_assignments} active assignments`),
-      table(["Agreement", "Unanimous", "Majority", "Uncertainty", "Fleiss’ κ", "Nominal α"], [[pct(data.agreement.raw_agreement),
+      text(`${data.registered_reviewers} registered · ${data.active_reviewers} signed in · ${data.total_judgments} total submissions`),
+      text(`${data.remaining_units} units below target · ${data.active_assignments} active assignments · ${pct(data.review_coverage)} reached the ${data.target_reviewers_per_unit}-review target`),
+      table(["Awaiting first review", "One review", "Two reviews", "Three or more"], [[
+        data.review_distribution["0"], data.review_distribution["1"], data.review_distribution["2"], data.review_distribution["3"]]]));
+    panel.append(node("h2", "Recent responses"));
+    if (data.recent_responses.length)
+    {
+      panel.append(table(["Submitted", "Reviewer ID", "Role", "Item", "Responses"], data.recent_responses.map((row) =>
+      {
+        const response = node("details");
+        response.append(node("summary", "View response"));
+        for (const [criterion, answer] of Object.entries(row.answers))
+        {
+          response.append(text(`${criterion.replaceAll("_", " ")} — ${answer.replaceAll("_", " ")}`));
+        }
+        if (row.rationale) response.append(text(row.rationale));
+        return [new Date(row.submitted * 1000).toLocaleString(), row.reviewer, row.role, row.unit, response];
+      })));
+    }
+    else panel.append(text("No student or expert research responses yet."));
+    panel.append(table(["Agreement", "Unanimous", "Majority", "Uncertainty", "Fleiss’ κ", "Nominal α"], [[pct(data.agreement.raw_agreement),
         pct(data.agreement.unanimous_agreement), pct(data.agreement.majority_agreement), pct(data.agreement.uncertainty_rate),
         metric(data.agreement.fleiss_kappa), metric(data.agreement.krippendorff_nominal_alpha)]]),
       text(data.sampling, "muted"));
@@ -508,6 +658,10 @@ async function overview(root)
         })));
     }
     panel.append(disagreements);
+    const experts = node("details");
+    experts.append(node("summary", `Expert queue (${data.expert_review_queue.length})`));
+    data.expert_review_queue.forEach((unit) => experts.append(button(unit, () => showUnit(root, unit), true)));
+    panel.append(experts);
     const count = inputField(panel, "Consensus audit sample size", {type: "number", value: 5});
     const seed = inputField(panel, "Sampling seed", {type: "number", value: 31});
     panel.append(button("Sample unanimous units", async () =>
@@ -523,30 +677,56 @@ async function overview(root)
   }, 20000);
 }
 
-async function sessionsPanel(root)
+async function collectionPanel(root)
 {
   const data = await api("/api/admin/rounds");
-  const panel = card("Evaluation sessions");
+  const panel = card("Collection settings");
   panel.append(text(`${data.round.name} · ${data.round.state}`));
-  panel.append(group(...["open", "paused", "closed"].map((action) => button(
-    {open:"Open collection", paused:"Pause collection", closed:"Close collection"}[action], async () =>
+  const availableActions = [];
+  if (data.round.state === "open") availableActions.push("paused");
+  if (data.round.state !== "closed") availableActions.push("closed");
+  if (data.round.state === "paused" && data.readiness.ready)
+  {
+    availableActions.unshift("open");
+  }
+  panel.append(group(...availableActions.map((action) => button(
+    {open:"Resume reviews",
+      paused:"Pause reviews", closed:"End collection"}[action], async () =>
     {
-      if (action === "closed" && !window.confirm("Close this evaluation session? It cannot be reopened.")) return;
+      if (action === "closed" && !window.confirm("End collection for this study? It cannot be reopened.")) return;
       await api("/api/admin/rounds", {action});
-      await sessionsPanel(root);
+      await collectionPanel(root);
     }, action !== "open"))));
-  const selector = inputField(panel, "Select an existing session", {choices: data.all.map((r) => [r.id, `${r.name} (${r.state})`]), value: data.round.id});
-  panel.append(button("Switch current session", async () =>
+  if (data.round.state === "draft")
+  {
+    const draft = card("Edit current draft");
+    const draftName = inputField(draft, "Study name", {max:100, value:data.round.name});
+    const draftConsent = inputField(draft, "Consent notice", {multiline:true, max:6000, value:data.round.consent});
+    const draftEthics = inputField(draft, "Institutional approval decision or reference",
+      {multiline:true, max:2000, value:data.round.ethics});
+    draft.append(group(button("Save draft settings", async () =>
+    {
+      await api("/api/admin/rounds", {action:"update_draft", id:data.round.id, name:draftName.value,
+        consent:draftConsent.value, ethics:draftEthics.value});
+      await overview(root);
+      say("Draft settings saved.");
+    }), button("Back to collection setup", () => overview(root), true)));
+    panel.append(draft);
+  }
+  const otherCollections = node("details");
+  otherCollections.append(node("summary", "Manage other collections"));
+  const selector = inputField(otherCollections, "Select an existing collection", {choices: data.all.map((r) => [r.id, `${r.name} (${r.state})`]), value: data.round.id});
+  otherCollections.append(button("Switch current collection", async () =>
   {
     await api("/api/admin/rounds", {action:"select", id:selector.value});
-    await sessionsPanel(root);
+    await collectionPanel(root);
   }, true));
-  const form = card("Create a draft session");
-  const name = inputField(form, "Session name", {max:100});
+  const form = card("Create a separate collection");
+  const name = inputField(form, "Study name", {max:100});
   const notice = inputField(form, "Exact consent notice", {multiline:true, max:6000, value:data.round.consent});
   const ethics = inputField(form, "Institutional ethics decision and reference", {multiline:true,max:2000});
   const values = {};
-  const configs = [["replicas","Reviewers per unit",3],["workload","Research units per student",15],
+  const configs = [["replicas","Target reviewers per unit",3],
     ["calibration_n","Calibration exercises",3],["threshold","Minimum calibration fraction",0.8],
     ["qc_every","Research units between approved QC (0 disables)",5],["lease_seconds","Reservation duration in seconds",86400]];
   for (const [key,label,initial] of configs)
@@ -559,39 +739,105 @@ async function sessionsPanel(root)
   {
     const configured = Object.fromEntries(Object.entries(values).map(([key,value]) => [key,Number(value.value)]));
     await api("/api/admin/rounds", {action:"create",name:name.value,consent:notice.value,ethics:ethics.value,...configured});
-    await sessionsPanel(root);
+    await collectionPanel(root);
   }));
-  root.replaceChildren(panel,form);
+  otherCollections.append(form);
+  panel.append(otherCollections);
+  root.replaceChildren(panel);
+}
+
+function previewStudent(root)
+{
+  const panel = card("Student screen preview", "narrow");
+  panel.append(text("Fictional example. Preview selections are never saved.", "notice"));
+  showContent(panel, {question:"Where is the red folder?", evidence:[{id:"A",text:"The red folder is on shelf 3."}],
+    answer:{claims:[{text:"The red folder is on shelf 3.",evidence_ids:["A"]}],unresolved:[]}});
+  inputField(panel, "Does the passage support the answer?", {choices:["Select an option","Yes","No","I’m unsure"]});
+  panel.append(button("Back to collection setup", () => overview(root), true));
+  root.replaceChildren(panel);
 }
 
 async function reviewersPanel(root)
 {
-  const data = await api("/api/admin/stats");
-  const panel = card("Reviewer codes");
-  const role = inputField(panel, "Code type", {choices: [["student","Student"],["expert","Expert"]]});
-  const issued = text("", "notice");
-  panel.append(group(button("Create one code", async () =>
+  const [data, expertAccess] = await Promise.all([api("/api/admin/stats"), api("/api/admin/expert-access")]);
+  const access = card("Global expert access code");
+  access.append(text("Share the code privately with qualified expert reviewers only. The code does not verify academic expertise."));
+  access.append(text(expertAccess.configured ? "One code is active for new expert registrations." : "Expert registration is disabled until you set a code."));
+  const accessForm = node("form");
+  const code = inputField(accessForm, expertAccess.configured ? "New expert access code" : "Expert access code",
+    {type:"password", max:128, required:true});
+  code.minLength = 12;
+  code.autocomplete = "new-password";
+  accessForm.addEventListener("submit", (event) => event.preventDefault());
+  accessForm.append(button(expertAccess.configured ? "Rotate code" : "Set code", async () =>
   {
-    const value = await api("/api/admin/reviewers", {role:role.value});
-    issued.textContent = `Deliver privately. This code is shown once: ${value.code}\nReviewer ID: ${value.reviewer_id}`;
-  })), issued);
-  const progress = card("Per-reviewer progress");
-  progress.append(table(["Reviewer", "Role", "State", "Research", "Calibration", "QC", "Flags", "Manage"], data.reviewers.map((r) =>
-    [r.id,r.role,r.state,r.research,pct(r.calibration_mean),pct(r.qc_mean),r.flags.join(", "),
-      r.state === "active" ? button("Revoke", async () =>
+    if (!accessForm.reportValidity()) return;
+    await api("/api/admin/expert-access", {action:"set", code:code.value});
+    code.value = "";
+    await reviewersPanel(root);
+    say("Code saved. Existing expert accounts can still sign in.");
+  }));
+  access.append(accessForm);
+  if (expertAccess.configured) access.append(button("Revoke code", async () =>
+  {
+    if (!window.confirm("Stop new expert registrations? Existing experts can still sign in.")) return;
+    await api("/api/admin/expert-access", {action:"revoke"});
+    await reviewersPanel(root);
+    say("Expert access code revoked.");
+  }, true));
+  const panel = card("Registered reviewers");
+  const consoleArea = node("div");
+  const rows = data.reviewers.map((reviewer) =>
+  {
+    const name = reviewer.name ? reviewer.name + " · " + reviewer.id : reviewer.id;
+    const controls = group();
+    if (reviewer.state === "active")
+    {
+      if (reviewer.name)
       {
-        if (!window.confirm("Revoke this reviewer code and close its active sessions?")) return;
-        await api("/api/admin/reviewers",{revoke:r.id});
+        controls.append(button("Reset PIN", async () =>
+        {
+          const form = card("Reset PIN");
+          const pin = inputField(form, "New PIN", {type:"password",max:12});
+          pin.inputMode = "numeric";
+          form.append(button("Save PIN", async () =>
+          {
+            await api("/api/admin/reviewers", {reset:reviewer.id,pin:pin.value});
+            await reviewersPanel(root);
+            say("PIN changed. Tell the reviewer privately.");
+          }));
+          consoleArea.replaceChildren(form);
+          pin.focus();
+        }, true));
+      }
+      else
+      {
+        controls.append(button("Replace older code", async () =>
+        {
+          if (!window.confirm("Replace the existing code and sign the reviewer out?")) return;
+          const issued = await api("/api/admin/reviewers", {replace:reviewer.id});
+          consoleArea.replaceChildren(text("Share privately: " + issued.code, "notice"));
+        }, true));
+      }
+      controls.append(button("Revoke access", async () =>
+      {
+        if (!window.confirm("Revoke this reviewer’s access?")) return;
+        await api("/api/admin/reviewers",{revoke:reviewer.id});
         await reviewersPanel(root);
-      }, true) : "—"])));
-  root.replaceChildren(panel,progress);
+      }, true));
+    }
+    return [name,reviewer.role,reviewer.state,reviewer.research,pct(reviewer.calibration_mean),
+      pct(reviewer.qc_mean),reviewer.flags.join(", "),controls];
+  });
+  panel.append(consoleArea, table(["Reviewer", "Role", "State", "Reviews", "Calibration", "QC", "Flags", "Manage"], rows));
+  root.replaceChildren(access, panel);
 }
 
-async function unitsPanel(root)
+async function unitsPanel(root, initialKind = "")
 {
   const panel = card("Task approvals");
   const q = inputField(panel, "Search question or unit ID", {max:150});
-  const kind = inputField(panel, "Task type", {choices:[["","All"],"benchmark","calibration","sufficiency","dense","answer","assessment"]});
+  const kind = inputField(panel, "Task type", {choices:[["","All"],"benchmark","calibration","sufficiency","dense","answer","assessment"],value:initialKind});
   const eligibility = inputField(panel, "Eligibility", {choices:[["","All"],"pending","non_expert","expert"]});
   const results = node("div");
   let offset = 0;
@@ -599,19 +845,40 @@ async function unitsPanel(root)
   {
     offset = position;
     const response = await api("/api/admin/units?" + new URLSearchParams({q:q.value,kind:kind.value,eligibility:eligibility.value,offset}));
-    results.replaceChildren(table(["Unit", "Type", "Domain", "Eligibility", "Student sharing"], response.rows.map((r) =>
-      [r.restricted ? r.id : button(r.id, () => showUnit(root,r.id), true),r.kind,r.domain,r.restricted ? "Restricted" : r.eligibility,r.share ? "Approved" : "Off"])));
+    const approvalBox = card("Approve reviewed tasks in bulk");
+    const notes = inputField(approvalBox, "Sharing review notes", {multiline:true,max:2000});
+    const confirmed = check(approvalBox, "I reviewed the exact content for the selected tasks and approve sharing it with students.");
+    const selected = new Map();
+    const unitRows = response.rows.map((r) =>
+    {
+      const cell = node("span");
+      if (!r.restricted && !r.expert_locked && r.eligibility !== "expert" && r.kind !== "calibration" && (!r.purpose || r.purpose === "research"))
+      {
+        selected.set(r.id, check(cell, "Select for bulk approval"));
+      }
+      return [r.restricted ? "Restricted question" : button(r.question, () => showUnit(root, r.id, kind.value), true),
+              r.kind, r.domain, r.restricted ? "Restricted" : r.eligibility, r.share ? "Approved" : "Off", cell];
+    });
+    approvalBox.append(button("Approve selected tasks", async () =>
+    {
+      const units = [...selected].filter(([, choice]) => choice.checked).map(([id]) => id);
+      const result = await api("/api/admin/approval/bulk", {units,reviewed_exact_content:confirmed.checked,notes:notes.value});
+      await load(position);
+      say(`${result.approved} student tasks approved.`);
+    }));
+    results.replaceChildren(table(["Question", "Type", "Domain", "Eligibility", "Student sharing", "Bulk approval"], unitRows));
+    if (selected.size) results.append(approvalBox);
     const paging = group();
     if (offset) paging.append(button("Previous page", () => load(offset-50),true));
     if (response.more) paging.append(button("Next page", () => load(offset+50),true));
     results.append(paging);
   }
-  panel.append(button("Apply filters", () => load(0)), results);
+  panel.append(group(button("Apply filters", () => load(0)), button("Back to collection setup", () => overview(root), true)), results);
   root.replaceChildren(panel);
   await load(0);
 }
 
-async function showUnit(root, id)
+async function showUnit(root, id, previousKind = "")
 {
   clearInterval(refreshTimer);
   const data = await api("/api/admin/unit/" + encodeURIComponent(id));
@@ -623,16 +890,32 @@ async function showUnit(root, id)
   const purpose = inputField(controls,"Unit use",{choices:["research","calibration","qc"],value:prior?.purpose || (id.startsWith("calibration:") ? "calibration" : "research")});
   const share = check(controls,"The exact question and excerpts may be shared with students.",Boolean(prior?.share));
   const notes = inputField(controls,"Review and sharing provenance",{multiline:true,max:2000,value:prior?.notes || ""});
-  const key = inputField(controls,"Expert-approved calibration or QC key as JSON",{multiline:true,
-    value:prior?.key_json || "",max:1000});
-  controls.append(text("Expected dimension IDs: " + data.dimensions.join(", "), "muted"));
-  const confirmed = check(controls,"An expert independently approved this answer key.");
+  const keyPanel = node("section");
+  const savedKey = prior?.key_json ? JSON.parse(prior.key_json) : {};
+  const keyChoices = data.key_options.map((item) =>
+  {
+    const choices = [["", "Choose the approved answer"], ...item.choices
+      .filter((choice) => choice.value !== "uncertain").map((choice) => [choice.value, choice.label])];
+    const select = inputField(keyPanel, item.prompt, {choices, value:savedKey[item.id] || ""});
+    return [item.id, select];
+  });
+  const confirmed = check(keyPanel, "An expert independently approved these answers.");
+  controls.append(keyPanel);
+  function showAnswerKey()
+  {
+    keyPanel.hidden = purpose.value === "research";
+  }
+  purpose.addEventListener("change", showAnswerKey);
+  showAnswerKey();
   controls.append(group(button("Save approval",async() =>
   {
+    const entries = keyChoices.filter(([, select]) => select.value).map(([id, select]) => [id, select.value]);
+    const answerKey = purpose.value === "research" || !entries.length ? null : Object.fromEntries(entries);
     await api("/api/admin/approval",{unit:id,eligibility:eligibility.value,share:share.checked,purpose:purpose.value,
-      answer_key:key.value.trim() ? JSON.parse(key.value) : null,notes:notes.value,key_reviewed:confirmed.checked});
+      answer_key:answerKey,notes:notes.value,key_reviewed:confirmed.checked});
+    await unitsPanel(root, previousKind);
     say("Approval saved.");
-  }), button("Back to task list",() => unitsPanel(root),true)));
+  }), button("Back to task list",() => unitsPanel(root, previousKind),true)));
   const details = node("details");
   details.append(node("summary","Source and prior judgments"),node("pre",JSON.stringify({
     provenance:data.provenance,judgments:data.judgments,adjudications:data.adjudications},null,2)));
@@ -657,19 +940,28 @@ function exportsPanel(root)
   root.replaceChildren(panel);
 }
 
-async function expertScreen()
+async function expertNext(status = "")
+{
+  const {task} = await api("/api/expert/next", {});
+  if (task) reviewScreen(task, null, expertNext);
+  else await expertQueueScreen();
+  if (status || !task) say([status, task ? "" : "No eligible expert review is available right now."].filter(Boolean).join(" "));
+}
+
+async function expertQueueScreen()
 {
   const data = await api("/api/expert/queue");
+  const reviewed = new Set(data.reviewed);
   const panel = card();
-  panel.append(node("h1","Expert review"),text("Record an independent judgment first. Use adjudication to resolve disagreement or audit consensus."));
-  for (const item of data.queue)
+  panel.append(node("h1","Expert review"), button("Find or resume next review", async () =>
   {
-    panel.append(group(button(item.id,async() =>
-    {
-      const result = await api("/api/expert/next",{unit:item.id});
-      reviewScreen(result.task,null,expertScreen);
-    },true),button("Adjudicate",() => expertAdjudicate(item.id),true),node("span",item.reason,"muted")));
-  }
+    const {task} = await api("/api/expert/next", {});
+    if (task) reviewScreen(task, null, expertNext);
+    else say("No eligible item is available for you while the queue is empty or collection is paused.");
+  }));
+  const submitted = data.queue.filter((item) => reviewed.has(item.id));
+  if (submitted.length) panel.append(node("h2", "Your submitted expert reviews"));
+  for (const item of submitted) panel.append(group(node("span", item.id), button("Adjudicate", () => expertAdjudicate(item.id), true)));
   if (!data.queue.length) panel.append(text("No units are approved for expert review."));
   screen(panel);
 }
@@ -687,15 +979,22 @@ async function expertAdjudicate(unit)
   {
     await api("/api/expert/adjudicate",{unit,decisions:JSON.parse(decisions.value),rationale:rationale.value});
     say("Adjudication saved. Earlier judgments were preserved.");
-    await expertScreen();
-  }),button("Back to expert queue",expertScreen,true)));
+    await expertQueueScreen();
+  }),button("Back to expert queue",expertQueueScreen,true)));
   screen(panel);
 }
 
-function route()
+async function route()
 {
   if (session.role === "admin") return adminScreen();
-  if (session.role === "expert") return expertScreen();
+  if (session.role === "expert") return expertNext();
+  const student = await api("/api/student");
+  if (student.state === "open" && !student.consent_required
+      && student.progress.qualification !== "needs_review"
+      && (student.progress.qualified || student.progress.calibration_done > 0))
+  {
+    return studentNext();
+  }
   return studentScreen();
 }
 
@@ -706,10 +1005,24 @@ async function start()
     const info = await api("/api/info");
     surface = info.surface;
     demoMode = info.demonstration;
+    expertUrl = info.expert_url;
     document.getElementById("surface").textContent = demoMode ? "Synthetic demonstration" : "Local research portal";
     try
     {
-      await installSession(await api("/api/me"));
+      const expertPage = surface === "admin" && location.pathname === "/expert";
+      if (expertPage && location.hash === "#register")
+      {
+        history.replaceState(null, "", location.pathname);
+        loginScreen("register");
+        return;
+      }
+      const identity = await api("/api/me");
+      if (surface === "admin" && identity.role !== (expertPage ? "expert" : "admin"))
+      {
+        loginScreen();
+        return;
+      }
+      await installSession(identity);
     }
     catch (error)
     {

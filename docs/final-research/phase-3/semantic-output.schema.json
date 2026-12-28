@@ -1,0 +1,308 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "unit_key": {
+      "type": "string"
+    },
+    "correctness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "correct",
+            "partially_correct",
+            "incorrect",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "completeness": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "incomplete",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "fact_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "present",
+              "partial",
+              "missing",
+              "uncertain"
+            ]
+          }
+        },
+        "required": [
+          "fact_id",
+          "status"
+        ]
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "faithfulness": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": [
+                  "entailed",
+                  "unsupported",
+                  "contradicted",
+                  "uncertain",
+                  "not_applicable"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "maxLength": 350
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "label",
+              "rationale",
+              "evidence_ids"
+            ]
+          },
+          "citation_entailment": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": [
+                  "entailed",
+                  "unsupported",
+                  "contradicted",
+                  "uncertain",
+                  "not_applicable"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "maxLength": 350
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "label",
+              "rationale",
+              "evidence_ids"
+            ]
+          }
+        },
+        "required": [
+          "claim_id",
+          "faithfulness",
+          "citation_entailment"
+        ]
+      }
+    },
+    "sufficiency": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "sufficient",
+            "partially_sufficient",
+            "insufficient",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "assessment_rationale": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partly_supported",
+            "unsupported",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "abstention": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "justified",
+            "unjustified",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label",
+        "rationale",
+        "evidence_ids"
+      ]
+    },
+    "reference_conflict": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "present": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "present",
+        "rationale",
+        "evidence_ids"
+      ]
+    }
+  },
+  "required": [
+    "unit_key",
+    "correctness",
+    "completeness",
+    "facts",
+    "claims",
+    "sufficiency",
+    "assessment_rationale",
+    "abstention",
+    "reference_conflict"
+  ]
+}
