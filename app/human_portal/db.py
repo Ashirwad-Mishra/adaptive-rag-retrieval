@@ -1,6 +1,6 @@
 """SQLite persistence, transactional assignment and immutable evaluations."""
 
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
 import hashlib
 import hmac
@@ -10,6 +10,7 @@ import secrets
 import sqlite3
 import time
 
+from .reviewer_codes import generate_code, normalize_code
 from .schema import ELIGIBILITIES, checked_judgments, digest, json_text, plain
 
 CONSENT = (
@@ -65,6 +66,17 @@ CREATE TABLE IF NOT EXISTS events (
 """
 
 
+AUTH_SCHEMA = """
+CREATE TABLE IF NOT EXISTS reviewer_logins (
+ reviewer TEXT PRIMARY KEY REFERENCES reviewers(id), name TEXT NOT NULL,
+ name_key TEXT NOT NULL, pin_record TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS reviewer_login_name ON reviewer_logins(name_key);
+CREATE TABLE IF NOT EXISTS eligibility_attestations (
+ reviewer TEXT NOT NULL REFERENCES reviewers(id), round TEXT NOT NULL REFERENCES rounds(id),
+ notice_hash TEXT NOT NULL, checked_at INTEGER NOT NULL, PRIMARY KEY(reviewer,round,notice_hash));
+"""
+
+
 class PortalError(Exception):
     def __init__(self, status, message):
         self.status = status
@@ -88,10 +100,29 @@ def secret_hash(value):
     return hashlib.sha256(value.encode("utf-8")).hexdigest()
 
 
-def password_record(password):
+MIN_PASSWORD_LENGTH = 12
+
+
+def validate_admin_password(password):
     plain(password, 512, "administrator password")
-    if len(password) < 12:
-        raise ValueError("Use an administrator password of at least 12 characters.")
+    if len(password) < MIN_PASSWORD_LENGTH:
+        raise ValueError(f"Use an administrator password of at least {MIN_PASSWORD_LENGTH} characters.")
+
+
+def unused_code(db):
+    while True:
+        code = generate_code()
+        hashed = secret_hash(code)
+        if not db.execute("SELECT 1 FROM reviewers WHERE code_hash=?", (hashed,)).fetchone():
+            return code, hashed
+
+
+def password_record(password):
+    validate_admin_password(password)
+    return credential_record(password)
+
+
+def credential_record(password):
     salt = secrets.token_hex(24)
     rounds = 600_000
     return json_text({"salt": salt, "rounds": rounds,
@@ -114,11 +145,51 @@ def settings(db, key):
     return row[0] if row else None
 
 
+def require_reviewer(db, reviewer, role):
+    active = db.execute("SELECT 1 FROM reviewers WHERE id=? AND role=? AND state='active'",
+                        (reviewer, role)).fetchone()
+    if not active:
+        raise PortalError(403, "This reviewer code is no longer active.")
+
+
 def active_round(db):
     row = db.execute("SELECT * FROM rounds WHERE id=?", (settings(db, "round"),)).fetchone()
     if not row:
         raise PortalError(409, "No evaluation session has been created.")
     return row
+
+
+def collection_readiness(db, study):
+    counts = dict(db.execute("""SELECT a.purpose, COUNT(*) FROM approvals a JOIN units u ON u.id=a.unit
+        WHERE a.purpose IN ('calibration','research') AND a.share=1 AND a.eligibility='non_expert'
+        AND u.restricted=0 AND (a.purpose='research' OR a.key_json IS NOT NULL)
+        GROUP BY a.purpose""").fetchall())
+    ethics = bool(study["ethics"].strip())
+    calibration = counts.get("calibration", 0)
+    research = counts.get("research", 0)
+    return {"ethics_recorded": ethics, "calibration_approved": calibration,
+            "calibration_required": study["calibration_n"], "research_approved": research,
+            "ready": ethics and calibration >= study["calibration_n"] and research >= 1}
+
+
+def activate_ready_collection(db):
+    study = active_round(db)
+    if study["state"] == "draft" and collection_readiness(db, study)["ready"]:
+        db.execute("UPDATE rounds SET state='open' WHERE id=?", (study["id"],))
+        event(db, "round_open", study["id"], {"automatic": True})
+
+
+def revise_draft(db, round_id, name, notice, ethics):
+    plain(name, 100, "session name")
+    plain(notice, 6000, "consent notice")
+    plain(ethics, 2000, "institutional confirmation", optional=True)
+    study = active_round(db)
+    if study["id"] != round_id or study["state"] != "draft":
+        raise PortalError(409, "Only the current draft can be edited.")
+    db.execute("UPDATE rounds SET name=?,consent=?,ethics=? WHERE id=?", (name, notice, ethics, round_id))
+    event(db, "draft_edited", round_id)
+    activate_ready_collection(db)
+
 
 
 def configure_round(db, name, notice=CONSENT, ethics="", replicas=3, workload=15,
@@ -140,6 +211,7 @@ def configure_round(db, name, notice=CONSENT, ethics="", replicas=3, workload=15
                (rid, name, "draft", ethics, notice, threshold, calibration_n, replicas, workload, qc_every, lease_seconds, now()))
     db.execute("INSERT OR REPLACE INTO settings VALUES('round',?)", (rid,))
     event(db, "round_created", rid)
+    activate_ready_collection(db)
     return rid
 
 
@@ -173,22 +245,144 @@ class Store:
             pass
         with self.db() as db:
             db.execute("PRAGMA journal_mode=WAL")
-            db.executescript(SCHEMA)
+            db.executescript(SCHEMA + AUTH_SCHEMA)
         with self.db(True) as db:
             db.executemany("INSERT INTO settings VALUES(?,?)",
                            (("mode", "demo" if demo else "research"), ("admin", record)))
             configure_round(db, "Synthetic demonstration" if demo else "Research evaluation")
 
+    def migrate(self, activate=True):
+        if not self.path.is_file():
+            raise ValueError("The portal database has not been initialized.")
+        with self.db() as db:
+            db.executescript(AUTH_SCHEMA)
+        if activate:
+            with self.db(True) as db:
+                if settings(db, "round"):
+                    activate_ready_collection(db)
+
+    def new_session(self, db, reviewer, role, lifetime=43200):
+        token = secrets.token_urlsafe(32)
+        csrf = secrets.token_urlsafe(24)
+        db.execute("DELETE FROM sessions WHERE expires<?", (now(),))
+        db.execute("INSERT INTO sessions VALUES(?,?,?,?,?)", (secret_hash(token), reviewer, role, csrf, now() + lifetime))
+        return token, {"reviewer": reviewer, "role": role, "csrf": csrf}
+
+    def set_expert_code(self, code):
+        if code is not None:
+            plain(code, 128, "expert access code")
+            if len(code.strip()) < 12:
+                raise ValueError("Choose an expert access code of at least 12 characters.")
+        record = credential_record(code) if code is not None else None
+        with self.db(True) as db:
+            if record is None:
+                db.execute("DELETE FROM settings WHERE key='expert_access'")
+            else:
+                db.execute("INSERT OR REPLACE INTO settings VALUES('expert_access',?)", (record,))
+            event(db, "expert_access_revoked" if record is None else "expert_access_configured", "admin")
+
+    def register(self, name, pin, role="student", expert_code=None):
+        from .identities import account_name, checked_pin, matching_login
+        display, name_key = account_name(name)
+        checked_pin(pin)
+        if role not in ("student", "expert"):
+            raise ValueError("Choose Student or Expert.")
+        expert_record = None
+        if role == "expert":
+            with self.db() as db:
+                expert_record = settings(db, "expert_access")
+            if (not isinstance(expert_code, str) or not 12 <= len(expert_code) <= 128
+                    or not expert_record or not password_matches(expert_code, expert_record)):
+                raise PortalError(403, "The expert access code did not match an active code.")
+        if matching_login(self, name_key, pin):
+            raise PortalError(409, "This name and PIN are already registered. Sign in or choose a different PIN.")
+        hashed = credential_record(pin)
+        with self.db(True) as db:
+            study = active_round(db)
+            if study["state"] != "open" or not study["ethics"].strip():
+                raise PortalError(409, "Registration opens when the research team opens collection.")
+            if role == "expert" and settings(db, "expert_access") != expert_record:
+                raise PortalError(403, "The expert access code changed. Ask the administrator for the current code.")
+            rows = db.execute("SELECT reviewer,pin_record FROM reviewer_logins WHERE name_key=?", (name_key,)).fetchall()
+            if len(rows) >= 20:
+                raise PortalError(409, "Use your full name to distinguish your account, or ask the administrator.")
+            if any(password_matches(pin, row["pin_record"]) for row in rows):
+                raise PortalError(409, "This name and PIN are already registered. Sign in or choose a different PIN.")
+            reviewer = identifier()
+            db.execute("INSERT INTO reviewers(id,code_hash,role,created) VALUES(?,?,?,?)",
+                       (reviewer, secret_hash(identifier()), role, now()))
+            db.execute("INSERT INTO reviewer_logins VALUES(?,?,?,?)", (reviewer, display, name_key, hashed))
+            event(db, "reviewer_registered", reviewer)
+            return self.new_session(db, reviewer, role)
+
+    def login_with_pin(self, name, pin, surface):
+        from .identities import account_name, checked_pin, matching_login
+        _, name_key = account_name(name)
+        checked_pin(pin)
+        row = matching_login(self, name_key, pin)
+        expected = "expert" if surface == "admin" else "student"
+        if not row or row["role"] != expected or row["state"] != "active":
+            raise PortalError(401, "Name or PIN did not match an active account for this page.")
+        with self.db(True) as db:
+            verified = db.execute("""SELECT 1 FROM reviewers r JOIN reviewer_logins a ON a.reviewer=r.id
+                WHERE r.id=? AND r.role=? AND r.state='active' AND a.pin_record=?""",
+                                  (row["id"], expected, row["pin_record"])).fetchone()
+            if not verified:
+                raise PortalError(401, "Account access changed. Sign in again.")
+            return self.new_session(db, row["id"], expected)
+
+    def reset_pin(self, reviewer, pin):
+        from .identities import checked_pin
+        checked_pin(pin)
+        hashed = credential_record(pin)
+        with self.db(True) as db:
+            identity = db.execute("""SELECT a.name_key FROM reviewer_logins a JOIN reviewers r ON r.id=a.reviewer
+                WHERE a.reviewer=? AND r.state='active'""", (reviewer,)).fetchone()
+            if not identity:
+                raise PortalError(404, "Active name-and-PIN account not found.")
+            others = db.execute("SELECT pin_record FROM reviewer_logins WHERE name_key=? AND reviewer<>?",
+                                (identity["name_key"], reviewer)).fetchall()
+            if any(password_matches(pin, other["pin_record"]) for other in others):
+                raise PortalError(409, "Choose a different PIN for this account name.")
+            db.execute("UPDATE reviewer_logins SET pin_record=? WHERE reviewer=?", (hashed, reviewer))
+            db.execute("DELETE FROM sessions WHERE reviewer=?", (reviewer,))
+            event(db, "reviewer_pin_reset", reviewer)
+
+    def change_reviewer_role(self, reviewer, role):
+        if role not in ("student", "expert"):
+            raise ValueError("Select student or expert.")
+        with self.db(True) as db:
+            row = db.execute("SELECT role FROM reviewers WHERE id=? AND state='active'", (reviewer,)).fetchone()
+            if not row:
+                raise PortalError(404, "Active reviewer not found.")
+            if row["role"] == role:
+                return
+            db.execute("UPDATE reviewers SET role=? WHERE id=?", (role, reviewer))
+            db.execute("DELETE FROM sessions WHERE reviewer=?", (reviewer,))
+            db.execute("UPDATE assignments SET state='expired' WHERE reviewer=? AND state='active'", (reviewer,))
+            event(db, "reviewer_role_changed", reviewer, {"previous": row["role"], "current": role})
+
     def issue_code(self, role):
         if role not in ("student", "expert"):
             raise ValueError("Reviewer roles are student or expert.")
-        code = secrets.token_urlsafe(24)
         reviewer = identifier()
         with self.db(True) as db:
+            code, hashed = unused_code(db)
             db.execute("INSERT INTO reviewers(id,code_hash,role,created) VALUES(?,?,?,?)",
-                       (reviewer, secret_hash(code), role, now()))
+                       (reviewer, hashed, role, now()))
             event(db, "reviewer_issued", reviewer, {"role": role})
         return {"reviewer_id": reviewer, "role": role, "code": code}
+
+    def replace_code(self, reviewer):
+        with self.db(True) as db:
+            row = db.execute("SELECT role FROM reviewers WHERE id=? AND state='active'", (reviewer,)).fetchone()
+            if not row:
+                raise PortalError(404, "Active reviewer not found.")
+            code, hashed = unused_code(db)
+            db.execute("UPDATE reviewers SET code_hash=? WHERE id=?", (hashed, reviewer))
+            db.execute("DELETE FROM sessions WHERE reviewer=?", (reviewer,))
+            event(db, "reviewer_code_replaced", reviewer)
+        return {"reviewer_id": reviewer, "role": row["role"], "code": code}
 
     def login(self, credential, surface, admin=False):
         plain(credential, 512, "credential")
@@ -198,17 +392,20 @@ class Store:
                     raise PortalError(401, "Invalid credentials.")
                 reviewer, role = "administrator", "admin"
             else:
-                row = db.execute("SELECT id,role FROM reviewers WHERE code_hash=? AND state='active'",
-                                 (secret_hash(credential),)).fetchone()
+                lookup = "SELECT id,role,code_hash FROM reviewers WHERE code_hash=? AND state='active'"
+                row = db.execute(lookup, (secret_hash(credential),)).fetchone()
+                if row is None:
+                    row = db.execute(lookup, (secret_hash(normalize_code(credential)),)).fetchone()
                 expected = "expert" if surface == "admin" else "student"
                 if not row or row["role"] != expected:
                     raise PortalError(401, "Invalid reviewer code.")
                 reviewer, role = row["id"], row["role"]
-        token, csrf = secrets.token_urlsafe(32), secrets.token_urlsafe(24)
         with self.db(True) as db:
-            db.execute("DELETE FROM sessions WHERE expires<?", (now(),))
-            db.execute("INSERT INTO sessions VALUES(?,?,?,?,?)", (secret_hash(token), reviewer, role, csrf, now() + 43200))
-        return token, {"reviewer": reviewer, "role": role, "csrf": csrf}
+            if not admin and not db.execute(
+                "SELECT 1 FROM reviewers WHERE id=? AND code_hash=? AND state='active'", (reviewer, row["code_hash"])
+            ).fetchone():
+                raise PortalError(401, "Invalid reviewer code.")
+            return self.new_session(db, reviewer, role)
 
     def authentication(self, token):
         with self.db() as db:
@@ -230,14 +427,17 @@ class Store:
 
     def consent(self, reviewer, adult, voluntary, notice_hash):
         if adult is not True or voluntary is not True:
-            raise PortalError(403, "Adult eligibility and voluntary consent are required.")
+            raise PortalError(403, "Confirm adult eligibility and voluntary consent to continue.")
         with self.db(True) as db:
+            require_reviewer(db, reviewer, "student")
             study = active_round(db)
             if study["state"] != "open" or not study["ethics"]:
                 raise PortalError(409, "This evaluation session is not collecting data.")
             if notice_hash != digest(study["consent"]):
                 raise PortalError(409, "The consent notice changed. Read the current notice.")
             db.execute("INSERT OR IGNORE INTO consents VALUES(?,?,?,?)",
+                       (reviewer, study["id"], notice_hash, now()))
+            db.execute("INSERT OR IGNORE INTO eligibility_attestations VALUES(?,?,?,?)",
                        (reviewer, study["id"], notice_hash, now()))
 
     def change_round_state(self, action):
@@ -247,20 +447,18 @@ class Store:
             study = active_round(db)
             if study["state"] == "closed":
                 raise PortalError(409, "Create a new evaluation session after closure.")
+            if study["state"] == action:
+                return
             if action == "open":
-                if not study["ethics"].strip():
+                readiness = collection_readiness(db, study)
+                if not readiness["ethics_recorded"]:
                     raise PortalError(409, "Record the applicable institutional ethics decision first.")
-                available = db.execute("""SELECT COUNT(*) FROM approvals a JOIN units u ON u.id=a.unit
-                    WHERE a.purpose='calibration' AND a.share=1 AND a.eligibility='non_expert'
-                    AND a.key_json IS NOT NULL AND u.restricted=0""").fetchone()[0]
-                research = db.execute("""SELECT COUNT(*) FROM approvals a JOIN units u ON u.id=a.unit
-                    WHERE a.purpose='research' AND a.share=1 AND a.eligibility='non_expert' AND u.restricted=0""").fetchone()[0]
-                if available < study["calibration_n"] or not research:
+                if not readiness["ready"]:
                     raise PortalError(409, "Approve enough expert-keyed calibration units and at least one research unit.")
             db.execute("UPDATE rounds SET state=? WHERE id=?", (action, study["id"]))
             event(db, "round_" + action, study["id"])
 
-    def approve(self, unit, eligibility, share, purpose, answer_key, notes, key_reviewed):
+    def approve(self, unit, eligibility, share, purpose, answer_key, notes, key_reviewed, connection=None):
         from .schema import dimensions
         if eligibility not in ELIGIBILITIES or type(share) is not bool or purpose not in ("research", "calibration", "qc"):
             raise ValueError("Invalid approval values.")
@@ -269,7 +467,7 @@ class Store:
             raise ValueError("Record content and eligibility review provenance.")
         if share and eligibility != "non_expert":
             raise ValueError("Student sharing requires non-expert eligibility.")
-        with self.db(True) as db:
+        with (nullcontext(connection) if connection is not None else self.db(True)) as db:
             row = db.execute("SELECT * FROM units WHERE id=?", (unit,)).fetchone()
             if not row or row["restricted"]:
                 raise PortalError(404, "Review unit is unavailable.")
@@ -285,12 +483,11 @@ class Store:
                     raise ValueError("Calibration and QC answer keys require definite expert answers.")
             if purpose in ("calibration", "qc") and share and answer_key is None:
                 raise ValueError("Approve the expert answer key before sharing this task.")
-            if active_round(db)["state"] == "open" and share:
-                raise PortalError(409, "Pause the session before approving student content.")
             current = db.execute("SELECT key_json,purpose FROM approvals WHERE unit=?", (unit,)).fetchone()
             serialized = json_text(answer_key) if answer_key is not None else None
             if current and (current["key_json"], current["purpose"]) != (serialized, purpose):
-                used = db.execute("SELECT 1 FROM judgments WHERE unit=? LIMIT 1", (unit,)).fetchone()
+                used = db.execute("""SELECT 1 FROM assignments WHERE unit=?
+                    AND (state='submitted' OR (state='active' AND expires>?)) LIMIT 1""", (unit, now())).fetchone()
                 if used:
                     raise PortalError(409, "A used review purpose or key is immutable. Import a new version.")
             db.execute("INSERT OR REPLACE INTO approvals VALUES(?,?,?,?,?,?,?)",
@@ -298,3 +495,5 @@ class Store:
             if not share:
                 db.execute("UPDATE assignments SET state='expired' WHERE unit=? AND state='active' AND purpose<>'expert'", (unit,))
             event(db, "unit_approval", unit, {"eligibility": eligibility, "share": share, "purpose": purpose})
+            if connection is None:
+                activate_ready_collection(db)

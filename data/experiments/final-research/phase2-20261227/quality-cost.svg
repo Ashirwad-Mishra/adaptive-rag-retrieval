@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial" fill="#172d40">
+<text x="30" y="31" font-size="21">Initial retrieval quality and cost · identical eligible IDs</text>
+<path d="M68 65 V392 H692" fill="none" stroke="#172d40"/>
+<text x="280" y="432">Median initial latency (ms)</text>
+<text x="13" y="58" font-size="13">MRR@5</text>
+<text x="68" y="410" font-size="12">0.0</text>
+<text x="28" y="392" font-size="12">0.0</text>
+<text x="183" y="410" font-size="12">7.8</text>
+<text x="28" y="330" font-size="12">0.2</text>
+<text x="298" y="410" font-size="12">15.6</text>
+<text x="28" y="268" font-size="12">0.4</text>
+<text x="413" y="410" font-size="12">23.4</text>
+<text x="28" y="206" font-size="12">0.6</text>
+<text x="528" y="410" font-size="12">31.2</text>
+<text x="28" y="144" font-size="12">0.8</text>
+<text x="643" y="410" font-size="12">39.0</text>
+<text x="28" y="82" font-size="12">1.0</text>
+<circle cx="240.27" cy="302.88" r="5" fill="#176d72"><title>fixed dense</title></circle>
+<text x="711" y="78" font-size="13" fill="#176d72">fixed dense</text>
+<circle cx="333.14" cy="258.61" r="5" fill="#4a54a0"><title>fixed bm25</title></circle>
+<text x="711" y="100" font-size="13" fill="#4a54a0">fixed bm25</text>
+<circle cx="517.82" cy="271.52" r="5" fill="#a54f5a"><title>fixed hybrid</title></circle>
+<text x="711" y="122" font-size="13" fill="#a54f5a">fixed hybrid</text>
+<circle cx="532.99" cy="270.00" r="5" fill="#856f2f"><title>original retrieval aware</title></circle>
+<text x="711" y="144" font-size="13" fill="#856f2f">original retrieval aware</text>
+<circle cx="334.59" cy="252.97" r="5" fill="#2279a8"><title>query only tree</title></circle>
+<text x="711" y="166" font-size="13" fill="#2279a8">query only tree</text>
+<circle cx="390.75" cy="246.86" r="5" fill="#7e3ea8"><title>query only rr ridge</title></circle>
+<text x="711" y="188" font-size="13" fill="#7e3ea8">query only rr ridge</text>
+<circle cx="345.11" cy="257.43" r="5" fill="#317f31"><title>query only cost aware</title></circle>
+<text x="711" y="210" font-size="13" fill="#317f31">query only cost aware</text>
+<circle cx="555.29" cy="258.72" r="5" fill="#cc6523"><title>matched ridge retrieval</title></circle>
+<text x="711" y="232" font-size="13" fill="#cc6523">matched ridge retrieval</text>
+</g>
+</svg>

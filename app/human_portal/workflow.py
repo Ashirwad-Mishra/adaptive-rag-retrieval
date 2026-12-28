@@ -3,12 +3,12 @@
 from collections import Counter
 import json
 
-from .db import PortalError, active_round, event, identifier, now, settings
+from .db import PortalError, active_round, event, identifier, now, require_reviewer, settings
 from .schema import DIMENSIONS, checked_judgments, digest, dimensions, display_dimensions, json_text, plain
 
 
 def consented(db, reviewer, study):
-    return bool(db.execute("SELECT 1 FROM consents WHERE reviewer=? AND round=? AND notice_hash=?",
+    return bool(db.execute("SELECT 1 FROM eligibility_attestations WHERE reviewer=? AND round=? AND notice_hash=?",
                            (reviewer, study["id"], digest(study["consent"]))).fetchone())
 
 
@@ -26,7 +26,7 @@ def progress(db, reviewer, study):
     return {"calibration_done": len(scores), "calibration_target": study["calibration_n"],
             "qualification": ("qualified" if sum(scores) / len(scores) >= study["threshold"] else "needs_review")
             if enough else "calibration", "qualified": enough and sum(scores) / len(scores) >= study["threshold"],
-            "completed": done, "target": study["workload"]}
+            "completed": done}
 
 
 def student_header(db, reviewer):
@@ -49,12 +49,15 @@ def fetch_unit(db, unit):
         JOIN approvals a ON a.unit=u.id WHERE u.id=? AND u.restricted=0""", (unit,)).fetchone()
 
 
+def expert_dimensions(content, kind):
+    return list(dict.fromkeys([*dimensions(content, kind), "technical", "sufficiency",
+                               "corpus_answerability", "disposition"]))
+
+
 def make_assignment(db, study, reviewer, row, purpose):
     aid = identifier()
     content = json.loads(row["content"])
-    fields = dimensions(content, row["kind"])
-    if purpose == "expert":
-        fields.extend(("technical", "corpus_answerability", "disposition"))
+    fields = expert_dimensions(content, row["kind"]) if purpose == "expert" else dimensions(content, row["kind"])
     clock = now()
     db.execute("""INSERT INTO assignments(id,round,unit,reviewer,purpose,state,dims,version,created,touched,expires,key_snapshot)
         VALUES(?,?,?,?,?,'active',?,?,?,?,?,?)""",
@@ -81,15 +84,19 @@ def task(db, assignment):
 
 def candidate_rows(db, study, reviewer, purpose):
     return db.execute("""SELECT u.*,a.key_json,
+            (SELECT COUNT(*) FROM judgments j JOIN reviewers r ON r.id=j.reviewer
+             WHERE j.unit=u.id AND j.round=? AND j.purpose=? AND r.state<>'withdrawn') AS completed,
             (SELECT COUNT(*) FROM assignments x JOIN reviewers r ON r.id=x.reviewer
              WHERE x.unit=u.id AND x.round=? AND x.purpose=? AND r.state<>'withdrawn'
                  AND x.state IN ('active','submitted')) AS occupied
         FROM units u JOIN approvals a ON a.unit=u.id
         WHERE u.restricted=0 AND a.share=1 AND a.eligibility='non_expert' AND a.purpose=?
           AND NOT EXISTS (SELECT 1 FROM assignments x WHERE x.unit=u.id AND x.round=? AND x.reviewer=?)
+          AND NOT EXISTS (SELECT 1 FROM judgments j JOIN assignments origin ON origin.id=j.id
+              WHERE j.unit=u.id AND j.reviewer=? AND j.purpose IN ('research','expert') AND origin.version=u.eversion)
           AND (?<>'research' OR NOT EXISTS (SELECT 1 FROM assignments y JOIN units prior ON prior.id=y.unit
               WHERE y.round=? AND y.reviewer=? AND y.purpose='calibration' AND prior.qversion=u.qversion))
-        ORDER BY u.id""", (study, purpose, purpose, study, reviewer, purpose, study, reviewer)).fetchall()
+        ORDER BY u.id""", (study, purpose, study, purpose, purpose, study, reviewer, reviewer, purpose, study, reviewer)).fetchall()
 
 
 def balanced_pick(db, study, reviewer, choices):
@@ -98,11 +105,12 @@ def balanced_pick(db, study, reviewer, choices):
                        (study, reviewer)).fetchall()
     axes = ("category", "domain", "difficulty", "kind")
     usage = Counter((axis, row[axis]) for row in prior for axis in axes)
-    return min(choices, key=lambda row: (row["occupied"], sum(usage[axis, row[axis]] for axis in axes), row["id"]))
+    return min(choices, key=lambda row: (row["completed"], row["occupied"], sum(usage[axis, row[axis]] for axis in axes), row["id"]))
 
 
 def next_student(store, reviewer):
     with store.db(True) as db:
+        require_reviewer(db, reviewer, "student")
         study = active_round(db)
         header = student_header(db, reviewer)
         if study["state"] != "open" or not study["ethics"] or header["consent_required"]:
@@ -113,7 +121,7 @@ def next_student(store, reviewer):
         if old:
             return {**header, "task": task(db, old)}
         actor = header["progress"]
-        if actor["qualification"] == "needs_review" or actor["completed"] >= actor["target"]:
+        if actor["qualification"] == "needs_review":
             return {**header, "task": None}
         purpose = "research" if actor["qualified"] else "calibration"
         if purpose == "research" and study["qc_every"]:
@@ -132,6 +140,20 @@ def next_student(store, reviewer):
         return {**header, "task": task(db, make_assignment(db, study, reviewer, chosen, purpose))}
 
 
+def skip_assignment(store, reviewer, role, aid):
+    with store.db(True) as db:
+        require_reviewer(db, reviewer, role)
+        study = active_round(db)
+        if study["state"] != "open" or not study["ethics"] or (role == "student" and not consented(db, reviewer, study)):
+            raise PortalError(403, "Collection is paused or consent is incomplete.")
+        changed = db.execute("""UPDATE assignments SET state='skipped',draft=NULL,touched=?
+            WHERE id=? AND reviewer=? AND round=? AND state='active' AND expires>? AND (purpose='expert')=?""",
+                             (now(), aid, reviewer, study["id"], now(), role == "expert")).rowcount
+        if changed != 1:
+            raise PortalError(409, "This assignment is no longer available.")
+        event(db, "reviewer_skipped", reviewer, {"assignment": aid})
+
+
 def expert_queue(db):
     study = active_round(db)
     if not study["ethics"] or study["state"] == "draft":
@@ -143,24 +165,52 @@ def expert_queue(db):
         WHERE u.restricted=0 AND (a.eligibility='expert' OR q.unit IS NOT NULL) ORDER BY u.id""", (study["id"],))]
 
 
-def next_expert(store, reviewer, unit):
+def already_reviewed(db, unit, reviewer, version):
+    return db.execute("""SELECT 1 FROM judgments j JOIN assignments a ON j.id=a.id
+        WHERE j.unit=? AND j.reviewer=? AND a.version=? AND j.purpose IN ('research','expert') LIMIT 1""",
+                      (unit, reviewer, version)).fetchone() is not None
+
+
+def next_expert(store, reviewer, unit=None):
     with store.db(True) as db:
+        require_reviewer(db, reviewer, "expert")
         study = active_round(db)
+        if study["state"] != "open" or not study["ethics"]:
+            return None
         expire(db, study["id"])
-        if unit not in {row["id"] for row in expert_queue(db)}:
+        eligible = {row["id"] for row in expert_queue(db)}
+        if unit is not None and unit not in eligible:
             raise PortalError(404, "No expert review is assigned for this unit.")
-        old = db.execute("SELECT * FROM assignments WHERE round=? AND reviewer=? AND unit=?",
-                         (study["id"], reviewer, unit)).fetchone()
-        if old and old["state"] == "active":
-            return task(db, old)
-        if old:
-            raise PortalError(409, "This expert assignment has already been used.")
-        return task(db, make_assignment(db, study, reviewer, fetch_unit(db, unit), "expert"))
+        choices = db.execute("""SELECT u.id,a.id AS assignment_id,
+            (SELECT COUNT(*) FROM judgments j WHERE j.round=? AND j.unit=u.id AND j.purpose='expert') AS completed
+            FROM units u
+            LEFT JOIN assignments a ON a.round=? AND a.reviewer=? AND a.unit=u.id
+            WHERE u.restricted=0
+              AND (a.id IS NULL OR (a.purpose='expert' AND a.state IN ('active','expired') AND a.version=u.eversion))
+              AND NOT EXISTS (SELECT 1 FROM judgments j JOIN assignments origin ON origin.id=j.id
+                  WHERE j.unit=u.id AND j.reviewer=? AND j.purpose IN ('research','expert') AND origin.version=u.eversion)
+            ORDER BY CASE a.state WHEN 'active' THEN 0 WHEN 'expired' THEN 1 ELSE 2 END,
+                a.touched DESC, completed, u.id""", (study["id"], study["id"], reviewer, reviewer)).fetchall()
+        choice = next((row for row in choices if row["id"] in eligible and (unit is None or row["id"] == unit)), None)
+        if choice is None:
+            if unit is not None:
+                raise PortalError(409, "This expert assignment has already been used.")
+            return None
+        aid = choice["assignment_id"]
+        if aid:
+            clock = now()
+            db.execute("UPDATE assignments SET state='active',touched=?,expires=? WHERE id=?",
+                       (clock, clock + study["lease_seconds"], aid))
+            assignment = db.execute("SELECT * FROM assignments WHERE id=?", (aid,)).fetchone()
+        else:
+            assignment = make_assignment(db, study, reviewer, fetch_unit(db, choice["id"]), "expert")
+        return task(db, assignment)
 
 
 def save(store, reviewer, role, aid, version, answers, rationale, final=False):
     plain(rationale, 1200, "explanation", optional=True)
     with store.db(True) as db:
+        require_reviewer(db, reviewer, role)
         study = active_round(db)
         assignment = db.execute("SELECT * FROM assignments WHERE id=? AND reviewer=?", (aid, reviewer)).fetchone()
         if not assignment or (assignment["purpose"] == "expert") != (role == "expert"):
@@ -178,7 +228,8 @@ def save(store, reviewer, role, aid, version, answers, rationale, final=False):
             raise PortalError(409, "Review content changed.")
         if role == "student" and (not unit["share"] or unit["eligibility"] != "non_expert"):
             raise PortalError(403, "This unit was withdrawn from student review.")
-        if role == "expert" and assignment["unit"] not in {row["id"] for row in expert_queue(db)}:
+        if role == "expert" and (study["state"] != "open" or
+                                 assignment["unit"] not in {row["id"] for row in expert_queue(db)}):
             raise PortalError(403, "Expert review is no longer available for this unit.")
         fields = json.loads(assignment["dims"])
         if final and isinstance(answers, dict) and set(answers) < set(fields):
@@ -192,6 +243,10 @@ def save(store, reviewer, role, aid, version, answers, rationale, final=False):
             return {"saved": True}
         if role == "expert" and not rationale.strip():
             raise ValueError("Expert judgments require rationale.")
+        if assignment["purpose"] in {"research", "expert"} and already_reviewed(db, unit["id"], reviewer, version):
+            db.execute("UPDATE assignments SET state='duplicate',draft=NULL WHERE id=?", (aid,))
+            event(db, "duplicate_submission", reviewer, {"assignment": aid})
+            return {"submitted": True, "already_submitted": True}
         key = json.loads(assignment["key_snapshot"]) if assignment["key_snapshot"] else None
         score = sum(answers[k] == v for k, v in key.items()) / len(key) if key else None
         db.execute("INSERT INTO judgments VALUES(?,?,?,?,?,?,?,?,?,?,?)",

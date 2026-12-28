@@ -1,0 +1,18 @@
+{
+  "benchmark_audit_sha256": "daf084ee80c155fa27c309194a00be18642bc3d38803602ddcb9d4c8fef81ba1",
+  "input_sha256": {
+    "docs/final-research/phase-2/protocol-amendment.md": "a3d5690bccee04109ac3c784db472b423acf5729857cacad9e7848cd8b6d621f",
+    "app/evaluation/final_research.py": "f6773e8960a01499403600859fb7a77b17deaa008d750ec0e02d6b14a3eaa8a3",
+    "app/evaluation/final_research_audit.py": "a526aa67f702fd1261b0a8da03f48feaf54a1bc3b0243eacbab0b881b5cbf297",
+    "app/evaluation/final_research_report.py": "d3db0be3d353eb80bd197194a6bcfdf58cdacbd8ce7f26f0acc7c1ef80fa44be",
+    "app/evaluation/final_research_findings.py": "07443b1a1f49989d8094be59a15838847b51766edc2f902abb0c41665c98dc57",
+    "data/experiments/phase4f1b/2026-12-06T075938443230+0000-8b3787ff94/models/matched_ridge_retrieval.joblib": "c1cc78fcd18302844a699f1add5858b98c4b7ebe6d4392d4e3e35885d6900968"
+  },
+  "slots": 1564,
+  "warmup_ids": [
+    "question-v1:d320136fbb6e2f862043844398b7b414dbcf7b6d4075a8301596db44d05b38e7",
+    "question-v1:ff42ea16b76a497316691c23ab3a2c1af8ad573a3af60802728e02663a5fe1ae",
+    "question-v1:240199e3ea575134f4d3a7aa6738318cf55bca29f8448c8bc626da7471d3f492"
+  ],
+  "sealed_utc": "2026-12-27T17:19:53.520247+00:00"
+}

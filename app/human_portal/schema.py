@@ -13,6 +13,8 @@ DIMENSIONS = {
     "contradiction": ("Do the passages disagree about something needed for the question?", ("yes", "no")),
     "entailment": ("Do the cited passages support the statements they are cited for?", ("all", "some", "none")),
     "completeness": ("Does the answer address all parts supported by the passages?", ("complete", "partial", "incomplete")),
+    "answer_clarity": ("Is the answer clear and understandable?", ("clear", "partly", "unclear")),
+    "unsupported_claims": ("Does the answer contain unsupported or contradictory information?", ("yes", "no")),
     "abstention": ("Given the passages, was it appropriate to decline an answer?", ("appropriate", "inappropriate", "not_applicable")),
     "technical": ("Is the answer technically correct?", ("correct", "partly_correct", "incorrect", "not_applicable")),
     "corpus_answerability": ("What answerability status can you verify across the corpus?", ("answerable", "unanswerable", "unverified")),

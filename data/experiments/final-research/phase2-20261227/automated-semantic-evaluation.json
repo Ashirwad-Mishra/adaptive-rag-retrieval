@@ -1,0 +1,40 @@
+{
+  "state": "blocked_no_verified_offline_generative_judge",
+  "logical_cpus": 16,
+  "memory": {
+    "physical_bytes": 16866881536,
+    "available_bytes_at_inventory": 3060486144
+  },
+  "nvidia_gpu_and_vram": "NVIDIA GeForce GTX 1650 with Max-Q Design, 4096 MiB",
+  "torch_cuda_available": false,
+  "inspected_model_cache_locations": [
+    "C:\\Users\\ashir\\.cache\\huggingface\\hub",
+    "C:\\Users\\ashir\\.lmstudio\\models",
+    "C:\\Users\\ashir\\.cache\\lm-studio\\models",
+    "C:\\Users\\ashir\\.cache\\llama.cpp",
+    "C:\\Users\\ashir\\.cache\\modelscope\\hub"
+  ],
+  "large_candidate_weight_paths": [],
+  "huggingface_cache_model_names": [
+    "models--sentence-transformers--all-MiniLM-L6-v2"
+  ],
+  "ollama_manifests": [
+    "registry.ollama.ai/library/deepseek-v4.1-flash/cloud"
+  ],
+  "ollama_blob_count": 2,
+  "ollama_blob_bytes": 600,
+  "judge_attempts": 0,
+  "semantic_judgments": 0,
+  "pilot_source_sha256": "8e3c4f7580dc764dc216c3d384c08e3b1b1163f0d1156aa12630b1b36dab9210",
+  "pilot_jobs": 16,
+  "pilot_status_counts": {
+    "abstained": 10,
+    "answered": 6
+  },
+  "pilot_assessment_outputs": 10,
+  "pilot_assessment_errors": 0,
+  "valid_citation_ids": 6,
+  "total_citation_ids": 6,
+  "pilot_deduplicated_answer_units": 13,
+  "pilot_deduplicated_assessment_units": 7
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="406" viewBox="0 0 920 406">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="22" font-family="Arial">Canonical MRR@5 · eligible holdout</text>
+<g font-family="Arial" font-size="13" fill="#172d40">
+<text x="24" y="74">fixed dense</text>
+<rect x="255" y="62" width="153.812" height="11" fill="#176d72"/>
+<text x="417.812" y="72">0.287</text>
+<text x="24" y="113">fixed bm25</text>
+<rect x="255" y="101" width="230.212" height="11" fill="#176d72"/>
+<text x="494.212" y="111">0.430</text>
+<text x="24" y="152">fixed hybrid</text>
+<rect x="255" y="140" width="207.920" height="11" fill="#176d72"/>
+<text x="471.920" y="150">0.389</text>
+<text x="24" y="191">original retrieval aware</text>
+<rect x="255" y="179" width="210.555" height="11" fill="#176d72"/>
+<text x="474.555" y="189">0.394</text>
+<text x="24" y="230">query only tree</text>
+<rect x="255" y="218" width="239.939" height="11" fill="#176d72"/>
+<text x="503.939" y="228">0.448</text>
+<text x="24" y="269">query only rr ridge</text>
+<rect x="255" y="257" width="250.477" height="11" fill="#176d72"/>
+<text x="514.477" y="267">0.468</text>
+<text x="24" y="308">query only cost aware</text>
+<rect x="255" y="296" width="232.239" height="11" fill="#176d72"/>
+<text x="496.239" y="306">0.434</text>
+<text x="24" y="347">matched ridge retrieval</text>
+<rect x="255" y="335" width="230.009" height="11" fill="#176d72"/>
+<text x="494.009" y="345">0.430</text>
+</g>
+</svg>

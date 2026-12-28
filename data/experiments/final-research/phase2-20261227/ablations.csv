@@ -1,0 +1,10 @@
+ablation,n,metric,delta,backend_call_delta,scope
+Query-only routing vs reproduced original,44,MRR@5,0.07462121212121214,-0.6818181818181819,eligible held-out
+Query-only vs matched retrieval-aware ridge,44,MRR@5,0.03825757575757577,-1.2727272727272727,eligible held-out
+Query-only routing vs fixed BM25,44,MRR@5,0.0378787878787879,0.36363636363636354,eligible held-out
+Lexical assessment only,44,complete supplied group,0.0,0.0,eligible held-out
+Lexical-guided expansion,44,complete supplied group,0.11363636363636365,0.6363636363636365,eligible held-out
+Unconditional expansion,44,complete supplied group,0.11363636363636365,2.6363636363636367,eligible held-out
+Sticky vs original context packing,44,complete supplied group,0.0,0,matched offline holdout replay
+Strict versus non-strict abstention,1,Generation calls avoided on identical final context,1,,archived matched two-question training pilot; only affected question
+Semantic assessment and escalation,0,Human or model-assisted semantic sufficiency,,,blocked: no verified offline generative judge; expanded dispatch unapproved

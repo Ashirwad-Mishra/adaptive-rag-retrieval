@@ -1,0 +1,390 @@
+# Adaptive Retrieval-Augmented Generation with Query-Aware Retrieval Selection and Evidence-Guided Escalation
+
+**Ashirwad Mishra and Shipra Gautam**  
+Department of Computer Science and Engineering, ABES Engineering College, Ghaziabad, India  
+ashirwad.23b0101167@abes.ac.in · shipra.gautam@abes.ac.in
+
+## Abstract
+
+Retrieval-augmented generation over academic papers faces two decisions: which retrieval method to use for a query and whether to search further once evidence is available. We study a pipeline that routes queries among dense, BM25 and hybrid retrieval, then uses a separate assessment to guide bounded evidence expansion, grounded generation or abstention. The expanded benchmark contains 250 AI-assisted question drafts over 50 papers. On 44 eligible frozen held-out questions, the query-only reciprocal-rank ridge achieved MRR@5 of 0.4682, compared with 0.3936 for reproduced retrieval-aware routing, 0.4303 for BM25 and 0.3886 for hybrid. None of these three paired contrasts was significant after Holm adjustment. The ridge used 1.3636 backend calls on average and had a median initial latency of 21.87 ms, versus 2.0455 calls and 31.50 ms for reproduced retrieval-aware routing. Fixed hybrid had higher initial complete evidence coverage than the ridge. In a local policy comparison, lexical-guided expansion increased observed complete coverage from 0.5909 to 0.7045, with a prespecified sign-flip p-value of 0.0619. A separate two-question Groq pilot exercised the pipeline operationally. A frozen offline semantic evaluation produced no accepted judgments. The results characterize retrieval quality and local cost on this benchmark and leave answer quality, semantic sufficiency and abstention accuracy unresolved.
+
+## Keywords
+
+Retrieval-augmented generation · Adaptive retrieval · Query routing · Evidence sufficiency · Grounded generation
+
+## Introduction
+Academic questions range from exact definitions to comparisons and multi-step synthesis. Retrieval errors can leave a generator with incomplete or contradictory evidence. Running every available retriever for every query also incurs cost before an answer is attempted. We separate initial retrieval selection from the decision to collect further evidence, so each stage can be inspected and compared under explicit budgets.
+
+The study makes three contributions.
+
+- A query-only policy that predicts ranking utility for dense, lexical and fused retrieval, with a reproduced retrieval-aware comparator and logged backend costs.
+- A bounded post-retrieval pipeline for evidence assessment, complementary retrieval, context packing, citation-constrained generation and abstention.
+- A documented comparison on a versioned academic corpus and frozen exploratory holdout, with paired analysis, policy ablations and separate operational diagnostics.
+
+### Research questions
+1. How do dense, BM25, and hybrid retrieval perform on different types of questions in the evaluation corpus?
+2. Can query-level and retrieval-level features be used to dynamically select a retrieval strategy?
+3. Can an evidence sufficiency check identify cases where the initial retrieval does not provide enough information and trigger an additional retrieval step?
+4. Does the current adaptive retrieval approach outperform the fixed retrieval baselines on the held-out evaluation set?
+
+## Related Work and Research Gap
+RAG combines a generator with retrieved non-parametric evidence [\[1\]](#ref-lewis). Dense passage retrieval learns representation-based matching [\[2\]](#ref-dpr), sentence embeddings support efficient semantic search [\[3\]](#ref-sbert), and BM25 provides lexical weighting [\[4\]](#ref-bm25). Reciprocal rank fusion (RRF) aggregates rank positions and avoids comparing backend score scales directly [\[5\]](#ref-rrf). Multi-passage reader work shows why retrieving several pieces of evidence is useful [\[6\]](#ref-fid), while studies of long contexts motivate measuring what is actually supplied and how it is ordered [\[7\]](#ref-lost).
+
+Jeong et al. route among retrieval depths or workflows based on question complexity [\[8\]](#ref-adaptive). RetrievalQA studies when open-domain retrieval is needed [\[9\]](#ref-retrievalqa). RAGRouter-Bench studies routing among RAG systems [\[10\]](#ref-ragrouter). In this study, the routing actions are dense, BM25 and rank-fused search over one shared corpus, and the evidence gate is evaluated separately. IRCoT interleaves retrieval with reasoning [\[11\]](#ref-ircot), FLARE uses generation-time signals to retrieve further evidence [\[12\]](#ref-flare), and Self-RAG uses learned reflection signals for retrieval and generation [\[13\]](#ref-selfrag). Our evaluated gate operates on the supplied passages before final generation, and its lexical instantiation is measured independently of the provider. These works are conceptual comparators. The executed baselines use our own matched corpus and retrieval implementations.
+
+Citation entailment and answer support require evaluation beyond matching cited IDs to supplied passages [\[14\]](#ref-alce). Work on unanswerable questions motivates measuring the ability to abstain when evidence is absent [\[15\]](#ref-squad). Automated frameworks such as RAGAs distinguish context and answer properties [\[16\]](#ref-ragas). The gap addressed here is a controlled account of the quality and cost of changing the back end initially and of expanding evidence after observing it, with separate endpoints for retrieval coverage and generation. We make no claim of priority for combining routing and iterative retrieval.
+
+## Problem Formulation and Adaptive RAG Architecture
+Given query $q$, a fixed indexed corpus and actions $A=\{D,B,H\}$, the policy selects initial retrieval action $a_0$, observes an ordered ranking and packs a verifiable evidence set. An assessment can trigger additional search under a bounded plan. The final output is a cited answer, abstention or a recorded error. [Figure 1](#fig-architecture) shows the route to these outcomes. The retrieval study isolates initial choice, the policy study measures local evidence expansion, and the provider pilot exercises the full pipeline.
+
+<a id="fig-architecture"></a>
+
+![Query-only retrieval selection and a separate after-retrieval evidence gate. A new bounded plan returns to search and packing. Generation or abstention uses the final supplied evidence.](figures/architecture.svg)
+
+**Figure 1.** Query-only retrieval selection and a separate after-retrieval evidence gate. A new bounded plan returns to search and packing. Generation or abstention uses the final supplied evidence. [Vector PDF](figures/architecture.pdf)
+
+### Retrieval and reciprocal-rank prediction
+The dense backend orders passages by squared L2 distance in the archived MiniLM index. BM25 scores tokenized text with the archived Okapi implementation. Hybrid fuses one-based dense and BM25 ranks according to [(1)](#eq-rrf) [\[5\]](#ref-rrf). The initial result cutoff is five, with ten initial candidates per backend for hybrid. The cost definition in [(2)](#eq-cost) counts actual dense and BM25 calls, including any calls for routing features, while excluding cache hits as new calls. Latency is separately measured wall time.
+
+
+<a id="eq-rrf"></a>
+
+$$
+\operatorname{RRF}(d)=\sum_{\substack{a\in\{D,B\}\\d\in L_a}}\frac{1}{60+\operatorname{rank}_{L_a}(d)}. \tag{1}
+$$
+
+
+<a id="eq-cost"></a>
+
+$$
+C(q)=\sum_{j=1}^{J(q)}\mathbf{1}\{\mathrm{backend}_j\in\{D,B\},\ \mathrm{executed}_j\},\quad
+t(q)=t_{\mathrm{end}}-t_{\mathrm{start}}. \tag{2}
+$$
+
+
+For each training query, the target vector contains independently observed RR@5 values for the three actions, with zeros for misses. [(3)](#eq-rr) defines the reciprocal rank of the first annotated relevant chunk. The primary router uses normalized query text to compute lexical, length, diversity, punctuation, casing, interrogative, numeric and compositional features. The training-only scaler generates $z_i$ and multi-output Ridge estimates action-specific reciprocal ranks using [(4)](#eq-ridge). The routing objective and predicted choice in [(5)](#eq-route) maximize expected reciprocal rank without pre-running retrieval. The nominal cost-aware development comparator instead trades off RR, complete coverage, partial coverage, wall time and backend calls as in [(6)](#eq-utility). Its coefficients are fixed development choices.
+
+
+<a id="eq-rr"></a>
+
+$$
+y_{ia}=\operatorname{RR@5}(L_{ia})=
+\begin{cases}1/\min\{r\leq 5 : L_{ia}[r]\in R_i\},&\text{if a relevant chunk is found},\\0,&\text{otherwise}.\end{cases} \tag{3}
+$$
+
+
+<a id="eq-ridge"></a>
+
+$$
+\widehat{\boldsymbol y}_i=W^\top z_i+\beta,\qquad
+(\widehat W,\widehat\beta)=\arg\min_{W,\beta}\left[\sum_i\|\boldsymbol y_i-(W^\top z_i+\beta)\|_2^2+10\|W\|_{\mathrm F}^2\right]. \tag{4}
+$$
+
+
+<a id="eq-route"></a>
+
+$$
+a^*(q)\in\arg\max_{a\in A}\mathbb{E}[y_a\mid \phi(q)],\qquad
+\widehat a(q)=\operatorname{first}_{D,B,H}\{a:\max_b\widehat y_b-\widehat y_a\leq 10^{-9}\}. \tag{5}
+$$
+
+
+<a id="eq-utility"></a>
+
+$$
+U_{ia}=y_{ia}+G_{ia}+0.5 S_{ia}-0.10\,\frac{t_{ia}}{100\,\mathrm{ms}}-0.05 C_{ia}. \tag{6}
+$$
+
+
+The reproduced original Decision Tree uses query cues, dense and BM25 score summaries and chunk-overlap features. A shared implementation negates dense distance once, keeps the BM25 score orientation and supplies features in the same order during training and inference. Backends are run to obtain those features, with deeper calls charged where actually executed. The historical implementation used a single preferred label and admitted all-miss credit in its tie-aware score. The frozen protocol retains informative ties as a set for tie-aware evaluation and excludes all-miss queries from routing accuracy and regret. The executable ridge breaks numerical prediction ties in dense, BM25, hybrid order using tolerance $10^{-9}$. Its chosen family and settings were frozen before evaluating held-out outcomes.
+
+### Evidence sufficiency and bounded escalation
+Let $E_t$ be supplied evidence at step $t$. An assessment returns sufficient, partial, insufficient, uncertain or an explicit error, with reported supporting or contradictory identifiers and unresolved requirements when available. Supporting annotations define alternative groups of spans. Complete coverage requires supplying every span in at least one group. Partial coverage is the largest group mean of covered span-offset fractions, taking the union of overlapping offsets on the same document and page, as formalized in [(7)](#eq-coverage). Annotated groups are used for evaluation and by the offline coverage oracle.
+
+<a id="eq-coverage"></a>
+
+$$
+\begin{aligned}
+m(s,E)&=\frac{|\text{offsets of }s\text{ covered by }E|}{|s|},\\
+G(q,E)&=\max_{g\in\mathcal{G}_q}\mathbf 1\{\forall s\in g:m(s,E)=1\},\\
+S(q,E)&=\max_{g\in\mathcal{G}_q}|g|^{-1}\sum_{s\in g}m(s,E).
+\end{aligned} \tag{7}
+$$
+
+Here $h$ marks the assessor states for which the chosen policy allows another plan, and the budget predicate checks resources for that plan. The policy in [(8)](#eq-escalate) permits a further retrieval plan when assessment and budget conditions allow. The evaluated study starts at depth five, expands using a complementary or hybrid plan at depth ten, and can deepen hybrid retrieval to twenty candidates per backend. The local lexical assessment uses case-folded unique query-token overlap with supplied evidence. Empty evidence or overlap below 0.20 is insufficient, otherwise uncertain. It never certifies semantic sufficiency. The measured lexical ladder stops after uncertainty on an expanded path. Sufficient evidence, assessment failure, repeated contexts and exhausted options can terminate expansion. The prepared provider runner caps escalation rounds, assessments and actual backend calls (Table [1](#tab-config)).
+
+<a id="eq-escalate"></a>
+
+$$
+\begin{aligned}
+\mathrm{expand}_t&=\mathbf{1}\{h(s_t,t)=1,\ \mathrm{budget}(t,a_{t+1})=1,\\[-2pt]
+ &\hspace{4.8em}a_{t+1}\text{ exists},\ E_t\text{ has not repeated}\},\\
+E_{t+1}&=\operatorname{Pack}\bigl(\text{rankings through }t+1\bigr)
+       \quad \text{if }\mathrm{expand}_t=1.
+\end{aligned} \tag{8}
+$$
+
+### Context packing, grounded generation and abstention
+The original packer interleaves candidate lists by rank and round and removes duplicate evidence. Sticky diversity reserves up to four prior supplied items when available, penalizes repeated sources by $\min(3,n_s)$ for $n_s$ retained items from the source, and filters redundant contained spans. Each evidence item carries a stable identifier linked to source and offsets. The provider packer limits the item count and serialized characters, so some retrieved spans may be absent from the text supplied to the generator. The strict policy requires a sufficient final assessment without reported contradictory evidence. The structured output parser enforces format and checks citation IDs against supplied evidence. It cannot infer whether the cited passage entails a claim.
+
+## Corpus and Benchmark Construction
+The expanded English-language academic corpus spans natural language processing and RAG, machine learning, cybersecurity and privacy, distributed systems and cloud, and networks and IoT. PyMuPDF extracted 1,079 pages from 50 PDFs without OCR. The 6,999 chunks preserve document, page, text offsets and text hashes. Nested corpus conditions use 10, 25 and 50 papers, with 1,236, 3,179 and 6,999 chunks. The archive records source versions and licenses. Permission for provider sharing was checked separately for the pilot passages.
+
+The catalog contains 250 AI-assisted drafts, with 50 per domain. It includes factual (50), conceptual (45), multi-hop (37), causal (31), comparative (30), definition (29) and procedural (28) questions. Each record includes a proposed reference, answerability and canonical evidence identifiers and spans as applicable. The grouped exploratory split assigns 151 training, 50 validation and 49 test IDs while keeping known linked question and evidence components together. Source documents can still occur across splits. Benchmark annotations were not independently human validated. Provisional negative labels do not establish corpus-wide absence.
+
+## Experimental Methodology
+The historical benchmark contains 65 training and 35 test questions. Its reported latency times only the selected search, so we separate historical quality from expanded initial wall time. Expanded development covers independent fixed rankings, nested corpus scaling, grouped router selection, matched reruns of the original route and lexical escalation. Phase 4E fit the primary family with 95 informative training examples after grouped development work. The eligible development comparison used 45 quality rows, with 32 informative for routing. The ridge live timing follow-up was motivated by validation outcomes.
+
+The final study uses the frozen Phase 4E model and independently executed fixed rankings. The holdout includes 49 IDs. Retrieval quality uses the 44 archived fully answerable, eligible IDs, including nine all-strategy misses. The remaining IDs are outside the primary quality denominator. The primary metric is mean reciprocal rank at five. Secondary metrics include Hit@1, Hit@5, precision and recall at five, nDCG@5, and complete annotated group coverage. Recall is the retrieved fraction of each query's canonical relevant chunks, averaged over eligible queries. Routing uses preferred-set accuracy and mean regret against the best observed RR@5. The oracle selects using observed fixed rankings and is a diagnostic reference without measured implementation latency. Error and unscored cases retain their original status. Resource totals and separate all-cohort rows are archived.
+
+<a id="tab-config"></a>
+
+**Table 1.** Archived experiment and provider configuration.
+
+| Component | Setting |
+| --- | --- |
+| Corpus and chunking | English PDF text, 800 characters, 150-character overlap |
+| Dense | all-MiniLM-L6-v2, Chroma squared L2, top 5 |
+| Sparse | Okapi BM25, k1 = 1.5, b = 0.75, epsilon = 0.25, top 5 |
+| Hybrid | RRF constant 60, 10 per backend initially, top 5 output |
+| Primary router | 23 query features, fitted scaler, Ridge alpha = 10 |
+| Original comparator | 22 shared features, Decision Tree depth 3, seed 13 |
+| Escalation | Study depths 5/10/20. Provider cap 2 rounds, 3 assessments, 6 backend attempts |
+| Packer | Sticky diversity, 12 items, 16,000 serialized characters |
+| Provider pilot | Groq openai/gpt-oss-120b, temperature 0, seed 13, low reasoning effort |
+| Provider completion caps | 384 assessment / 768 generation tokens, strict JSON |
+| Frozen local runtime | Windows CPU, Python 3.12.10, Torch 2.13.0, Chroma 1.5.9, scikit-learn 1.9.0, rank-bm25 0.2.2 |
+| Frozen timing and statistics | 3 warmups, 3 randomized repeats, 2 Torch threads. 1,000 component bootstrap resamples |
+
+The frozen configuration binds the model, index and prompts to their SHA-256 hashes. The Groq pilot used evidence-assessment-prompt-v2 and grounded-generation-prompt-v2. The audit accompanying this manuscript lists the archived manifests, result rows and statistical settings.
+
+### Statistical analysis
+The primary estimand is the mean paired MRR@5 difference on matched query IDs. The analysis resamples linked components for nominal bootstrap intervals and uses a two-sided component sign-flip test. The frozen MRR family compares ridge with reproduced original, BM25 and hybrid under Holm correction. The separately prespecified lexical coverage comparison uses its unadjusted sign-flip test. Secondary and category contrasts are descriptive. Initial retrieval wall time includes query preprocessing, feature extraction, model inference and backend search as applicable, after warmup and within the matched repeats. Index loading, escalation, provider calls and quota pacing fall outside that boundary.
+
+## Results and Comparative Analysis
+### Historical and development results
+In the historical archive, hybrid led on Recall@5 and MRR@5, and adaptive routed below hybrid on both metrics (Table [2](#tab-legacy)). In the corrected historical replay, legacy tie-aware route accuracy was 0.7429, dropping to 0.6786 among cases with any hit and to 0.3333 among unique-best cases. The historical score-orientation issue, shared evidence sources and selected-search timing limit comparison with the frozen experiment.
+
+<a id="tab-legacy"></a>
+
+**Table 2.** Historical test on 35 queries. Latency is selected-search time.
+
+| Method | Recall@1 | Recall@5 | MRR@5 | Reported ms |
+| --- | --- | --- | --- | --- |
+| Dense | 0.3714 | 0.6286 | 0.4819 | 48.26 |
+| BM25 | 0.5143 | 0.7143 | 0.5838 | 35.33 |
+| Hybrid | 0.5143 | 0.7714 | 0.6262 | 85.44 |
+| Adaptive | 0.5143 | 0.6857 | 0.5819 | 46.94 |
+
+At 50 papers, the independent development ranking comparison scored 183 queries. BM25 had MRR@5 0.381, dense 0.188 and hybrid 0.331. On the Phase 4E eligible validation subset, ridge scored 0.3867, BM25 0.3689 and hybrid 0.3144. The matched follow-up live panel was a different subset. The matched-feature development study showed that a retrieval-aware ridge could score 0.3944 on the validation set while using 2.622 backend calls on average, against archived query-only ridge 0.3867 and 1.222 calls. These exploratory results motivated retaining multiple comparators and did not alter the frozen held-out model.
+
+### Frozen held-out retrieval
+Table [3](#tab-holdout) and [Figure 2](#fig-heldout) compare matched quality and initial wall time. Ridge leads the executable arms by observed MRR@5. Hybrid has higher complete evidence coverage than ridge, and BM25 uses fewer calls and has lower median latency. Ridge chose BM25 28 times and hybrid 16 times and never chose dense, but dense contributes to hybrid. Its preferred-set accuracy is 0.7143 and RR regret 0.1633 among 35 routing-informative queries. These measurements show how a change in routing can improve first relevant rank without maximizing multi-span coverage or reducing cost below a single sparse call.
+
+
+<a id="tab-holdout"></a>
+
+**Table 3.** Matched frozen initial retrieval on 44 eligible queries. Timing uses 132 repeats per executable arm. Complete is annotated group coverage. Calls are means.
+
+| Method | Hit@1 | Hit@5 | P@5 | R@5 | MRR@5 | nDCG@5 | Complete | Calls | Median ms | p95 ms |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dense | 0.1818 | 0.4318 | 0.0909 | 0.4091 | 0.2875 | 0.3077 | 0.3864 | 1.0000 | 11.67 | 13.73 |
+| BM25 | 0.3182 | 0.6136 | 0.1227 | 0.5682 | 0.4303 | 0.4497 | 0.5455 | 1.0000 | 17.96 | 27.37 |
+| Hybrid | 0.2500 | 0.6591 | 0.1364 | 0.6136 | 0.3886 | 0.4305 | 0.6136 | 2.0000 | 30.47 | 41.89 |
+| Original adaptive | 0.2727 | 0.5682 | 0.1182 | 0.5341 | 0.3936 | 0.4170 | 0.5227 | 2.0455 | 31.50 | 47.77 |
+| Query-only tree | 0.3409 | 0.6136 | 0.1227 | 0.5568 | 0.4485 | 0.4548 | 0.5227 | 1.0682 | 18.06 | 30.38 |
+| Query-only ridge | 0.3409 | 0.6818 | 0.1409 | 0.6250 | 0.4682 | 0.4870 | 0.5909 | 1.3636 | 21.87 | 43.38 |
+| Cost-aware query-only | 0.3182 | 0.6136 | 0.1273 | 0.5795 | 0.4341 | 0.4585 | 0.5682 | 1.0000 | 18.77 | 26.58 |
+| Retrieval-aware ridge | 0.3182 | 0.6364 | 0.1318 | 0.6023 | 0.4299 | 0.4563 | 0.6136 | 2.6364 | 33.01 | 85.07 |
+| RR oracle | 0.5000 | 0.7500 | 0.1545 | 0.6932 | 0.5981 | 0.5932 | 0.6591 | — | — | — |
+
+
+<a id="fig-heldout"></a>
+
+![Frozen matched held-out quality and initial retrieval latency. Bars show means for MRR@5 and medians for time. The observed-quality oracle has no executable time.](figures/heldout-quality-latency.svg)
+
+**Figure 2.** Frozen matched held-out quality and initial retrieval latency. Bars show means for MRR@5 and medians for time. The observed-quality oracle has no executable time. [Vector PDF](figures/heldout-quality-latency.pdf)
+
+
+The small category cells in Table [4](#tab-category) show different leaders. BM25 leads comparative and definition questions, while hybrid leads conceptual and multi-hop questions. Dense outperforms BM25 on multi-hop, but trails hybrid in that cell. The pattern is descriptive within the indexed corpus.
+
+<a id="tab-category"></a>
+
+**Table 4.** Fixed-strategy held-out MRR@5 by category. Small cells are descriptive.
+
+| Question type | Eligible | Dense | BM25 | Hybrid |
+| --- | --- | --- | --- | --- |
+| causal | 5 | 0.2000 | 0.3000 | 0.1833 |
+| comparative | 6 | 0.2500 | 0.8333 | 0.4306 |
+| conceptual | 9 | 0.4167 | 0.5000 | 0.5593 |
+| definition | 6 | 0.2000 | 0.4833 | 0.3528 |
+| factual | 6 | 0.2000 | 0.2778 | 0.2917 |
+| multi hop | 6 | 0.4167 | 0.2778 | 0.4500 |
+| procedural | 6 | 0.2500 | 0.2833 | 0.3333 |
+
+### Paired performance
+Table [5](#tab-paired) reports paired effects on 44 queries across 33 dependency components. The observed MRR advantages over reproduced original, BM25 and hybrid are positive and all three confidence intervals cross zero. None is significant at the prespecified $\alpha=0.05$ level. These results do not establish equivalence either. The lexical coverage contrast has a positive nominal percentile interval but misses the significance threshold on the prespecified sign-flip test. The analyses summarize different sampling or null procedures and both results are retained.
+
+<a id="tab-paired"></a>
+
+**Table 5.** Frozen paired contrasts. The nominal component-bootstrap intervals are unadjusted. Holm applies to the MRR family.
+
+| Contrast | Endpoint | Mean difference | 95% interval | Sign-flip p | Holm p |
+| --- | --- | --- | --- | --- | --- |
+| Ridge − original adaptive | MRR@5 | 0.0746 | [-0.0180, 0.1797] | 0.1533 | 0.4600 |
+| Ridge − BM25 | MRR@5 | 0.0379 | [-0.0346, 0.1087] | 0.3678 | 0.4769 |
+| Ridge − hybrid | MRR@5 | 0.0795 | [-0.0429, 0.1965] | 0.2385 | 0.4769 |
+| Lexical-guided − no escalation | Complete coverage | 0.1136 | [0.0256, 0.1962] | 0.0619 | — |
+
+## Ablation Studies
+Removing retrieval-score features by comparing the frozen query-only router with the matched retrieval-aware ridge is associated with +0.0383 observed held-out MRR@5 and 1.2727 fewer backend calls per query. The broader comparison with the original tree combines feature and estimator changes. The matched ridge contrast helps separate representation cost but does not isolate every training decision.
+
+Assessment without retrieval adds no evidence coverage. On the held-out queries the lexical and unconditional policies both recovered five of the eighteen initially incomplete groups, but lexical-guided expansion incurred fewer calls and lower local wall time (Table [6](#tab-escalation), [Figure 3](#fig-policy)). The lexical policy expanded all 44 scored cases, so its observed advantage over unconditional expansion reflects bounded follow-up work rather than selective avoidance of first escalation. On the 45 eligible development cases, lexical expansion covered 0.6000 and unconditional covered 0.7111, compared with 0.5111 without escalation. Equal coverage in the holdout is specific to those rows. There are no measured semantic sufficiency precision, recall, F1 or false-escalation rates.
+
+
+<a id="tab-escalation"></a>
+
+**Table 6.** Frozen local policy study on 44 eligible queries. Recovered counts initial incomplete to final complete cases. Wall time includes local policy work.
+
+| Policy | Complete | Recovered | Escalated | Mean calls | Median ms |
+| --- | --- | --- | --- | --- | --- |
+| BM25 | 0.5455 | 0 | 0 | 1.0000 | 18.11 |
+| Dense | 0.3864 | 0 | 0 | 1.0000 | 11.74 |
+| Hybrid | 0.6136 | 0 | 0 | 2.0000 | 30.90 |
+| Coverage oracle | 0.7045 | 5 | 6 | 1.4773 | — |
+| Assessment only | 0.5909 | 0 | 0 | 1.3636 | 23.19 |
+| Lexical-guided | 0.7045 | 5 | 44 | 2.0000 | 32.45 |
+| No escalation | 0.5909 | 0 | 0 | 1.3636 | 24.03 |
+| Unconditional | 0.7045 | 5 | 44 | 4.0000 | 62.28 |
+
+
+<a id="fig-policy"></a>
+
+![Frozen held-out local policy replay. Complete group coverage and mean actual calls use the same 44 eligible queries.](figures/heldout-escalation.svg)
+
+**Figure 3.** Frozen held-out local policy replay. Complete group coverage and mean actual calls use the same 44 eligible queries. [Vector PDF](figures/heldout-escalation.pdf)
+
+
+The offline packing replay returned 31 of 44 complete groups and mean span fraction 0.7663 for either packer. Median final packing time was 0.8044 ms for the original and 1.0642 ms for sticky diversity. This controls the recorded retrieval inputs, not downstream answer quality. The strict-abstention comparison is restricted to one affected pilot case with matched final context.
+
+## Computational Efficiency and Scalability
+The ridge needs fewer backend calls than the original retrieval-aware tree or fixed hybrid on the frozen quality cohort. Its p95 initial latency exceeds the fixed hybrid p95 in that timing run, despite its lower median. The cost-aware query router approaches a single-backend operating point and chose BM25 for 43 of 44 eligible cases. No single executable policy dominates all ranking, coverage and latency dimensions.
+
+On the matched 87-query scaling subset, BM25 led MRR@5 at all corpus sizes, while its median latency rose from 3.312 ms to 20.239 ms. Dense median latency changed from 11.651 to 12.050 ms, and hybrid rose from 15.078 to 32.398 ms. Each timing cell contains 261 observations. Table [7](#tab-scaling) and [Figure 4](#fig-scaling) report the nested conditions. This CPU study describes those corpora and runtime, without extrapolating to another corpus, hardware configuration or workload.
+
+
+<a id="tab-scaling"></a>
+
+**Table 7.** Exploratory nested-corpus study. Each cell shows MRR@5 / median retrieval ms. Quality and timing match 87 queries.
+
+| Papers | Dense | BM25 | Hybrid |
+| --- | --- | --- | --- |
+| 10 | 0.238 / 11.651 | 0.471 / 3.312 | 0.403 / 15.078 |
+| 25 | 0.232 / 12.050 | 0.459 / 8.956 | 0.397 / 21.177 |
+| 50 | 0.230 / 12.050 | 0.444 / 20.239 | 0.407 / 32.398 |
+
+
+<a id="fig-scaling"></a>
+
+![Exploratory matched corpus scaling. Median initial wall time by nested paper count for three retrieval methods.](figures/corpus-scaling.svg)
+
+**Figure 4.** Exploratory matched corpus scaling. Median initial wall time by nested paper count for three retrieval methods. [Vector PDF](figures/corpus-scaling.pdf)
+
+
+## End-to-End Operational Evaluation
+The archived Groq pilot used the frozen structured prompt versions and two training questions across eight systems, including a provisionally unanswerable case. The 16 jobs completed with six answers and ten abstentions. There were ten assessment requests and 25 provider attempts, reporting 74,399 input and 4,533 completion tokens, of which 1,433 were reasoning tokens. All six answered jobs passed structural citation-ID checks. Seventeen distinct backend fingerprints appeared across the 25 attempts under the same requested model identity, limiting exact backend reproducibility. Table [8](#tab-pilot) gives measured wall times, which include provider pacing where applicable. The strict policy avoided one generation call on an identical final context, with 5,075 reported tokens on the omitted call. This is an operational case observation. No independent judgment establishes that the abstention was correct or that the citations entailed the claims. The prepared expanded provider run has no experimental outcomes in this manuscript.
+
+<a id="tab-pilot"></a>
+
+**Table 8.** Training-only Groq pilot, two jobs per system. End-to-end times include provider pacing and are descriptive.
+
+| System | Answer | Abstain | Expand | Calls | Requests | Input | Completion | Median s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dense | 0 | 2 | 0 | 2 | 2 | 5095 | 259 | 1.55 |
+| BM25 | 1 | 1 | 0 | 2 | 2 | 4826 | 316 | 20.67 |
+| Hybrid | 1 | 1 | 0 | 4 | 2 | 4965 | 259 | 22.55 |
+| Original adaptive | 0 | 2 | 0 | 4 | 2 | 5021 | 273 | 20.09 |
+| Query-only | 1 | 1 | 0 | 2 | 2 | 4826 | 306 | 21.61 |
+| Query-only + assess | 1 | 1 | 0 | 2 | 4 | 9750 | 764 | 40.04 |
+| Query-only + escalate | 1 | 1 | 1 | 5 | 6 | 22445 | 1234 | 91.67 |
+| Query-only + strict | 1 | 1 | 1 | 5 | 5 | 17471 | 1122 | 74.11 |
+
+## Semantic Evaluation Limitations
+The offline Qwen3-4B-Instruct-2507 attempt used the frozen blinded rubric for correctness, completeness, faithfulness, citation entailment, sufficiency and justified abstention. All 25 outputs (20 primary and five repeats) were JSON- and schema-valid. Zero passed semantic validation. First reported failures were 16 applicability violations and nine claim/reference coverage violations. These buckets describe rejection order and can mask other violations. All five repeat pairs received the same first rejection category. There were no admissible pairs for score consistency. The failure is of this judge protocol in this run, and does not score the systems themselves. We report no semantic or human-judgment aggregates.
+
+## Discussion and Threats to Validity
+**RQ1:** The fixed systems show descriptive category differences on the frozen corpus. Small strata and uncertain draft annotations limit generalization. **RQ2:** Both feature regimes can route among the alternatives. The ridge improves observed MRR and reduces mean calls versus the reproduced original on the matched held-out cohort, with wide paired uncertainty about its quality advantage. **RQ3:** The assessment interface triggered bounded search and the local expansion recovered annotated groups. Whether semantic insufficiency can be identified reliably or whether the added evidence improves answers remains unresolved. **RQ4:** The ridge has the strongest executable observed MRR in this run, but misses prespecified significance against the planned baselines and trades complete coverage and cost against fixed alternatives. An overall superiority claim is unsupported.
+
+The benchmark uses AI-assisted writing and proposed references, with continued scope for ambiguous questions, incomplete evidence sets and linked source content. Grouping controls known question and evidence relationships without guaranteeing source-disjoint tests. A fixed known corpus and small category strata limit external validity. Canonical chunk matches and span coverage are proxies for retrieval utility, and unannotated but valid support may be missed. Model selection was exploratory on the development set. The primary test family was frozen and the holdout scored once under the archived protocol. Timing is specific to a warmed single CPU environment, chosen depths and cache instrumentation. The small live pilot uses selected training questions and sparse observations. Backend variation and pacing confound per-system latency comparisons. Neither syntactic checks nor offline judge rejections establish correctness, entailment or corpus-wide unanswerability.
+
+### Data and code availability
+The study archive includes the corpus provenance manifest, versioned draft benchmark, split identifiers, frozen model descriptors, code, run manifests, result tables and integrity inventories. External redistribution of source full text depends on the individual source license. The companion audit identifies the originating artifacts without redistributing passages or provider payloads.
+
+## Conclusion and Future Work
+Separating query-aware selection from post-retrieval evidence expansion makes the quality and cost of each decision observable. The primary router improved observed MRR and median time relative to the reproduced retrieval-aware route, while BM25 was cheaper and hybrid provided more complete initial evidence. Bounded lexical expansion recovered annotated evidence at lower cost than unconditional depth on this held-out evaluation. Paired uncertainty and the absence of validated semantic judgments constrain these conclusions. Future work should use independently checked, source-disjoint and larger benchmarks, evaluate sufficiency and abstention against explicit judgments, and validate any semantic judge before using it for system comparison. The expanded provider diagnostic remains a separate, pending execution.
+
+## References
+
+<a id="ref-lewis"></a>
+
+1. Lewis, Patrick; Perez, Ethan; Piktus, Aleksandra; Petroni, Fabio; Karpukhin, Vladimir; Goyal, Naman; Küttler, Heinrich; Lewis, Mike; Yih, Wen-tau; Rocktäschel, Tim; Riedel, Sebastian; Kiela, Douwe. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. *Advances in Neural Information Processing Systems*, 33, 2020. [Source record](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html)
+
+<a id="ref-dpr"></a>
+
+2. Karpukhin, Vladimir; Oguz, Barlas; Min, Sewon; Lewis, Patrick; Wu, Ledell; Edunov, Sergey; Chen, Danqi; Yih, Wen-tau. Dense Passage Retrieval for Open-Domain Question Answering. *Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing*, 6769–6781, Online, 2020. [10.18653/v1/2020.emnlp-main.550](https://aclanthology.org/2020.emnlp-main.550/)
+
+<a id="ref-sbert"></a>
+
+3. Reimers, Nils; Gurevych, Iryna. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. *Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing*, 3982–3992, Hong Kong, China, 2019. [10.18653/v1/D19-1410](https://aclanthology.org/D19-1410/)
+
+<a id="ref-bm25"></a>
+
+4. Robertson, Stephen; Zaragoza, Hugo. The Probabilistic Relevance Framework: BM25 and Beyond. *Foundations and Trends in Information Retrieval*, 2009. [10.1561/1500000019](https://doi.org/10.1561/1500000019)
+
+<a id="ref-rrf"></a>
+
+5. Cormack, Gordon V.; Clarke, Charles L. A.; Buettcher, Stefan. Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. *Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval*, 758–759, 2009. [10.1145/1571941.1572114](https://dl.acm.org/doi/10.1145/1571941.1572114)
+
+<a id="ref-fid"></a>
+
+6. Izacard, Gautier; Grave, Edouard. Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering. *Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume*, 874–880, Online, 2021. [10.18653/v1/2021.eacl-main.74](https://aclanthology.org/2021.eacl-main.74/)
+
+<a id="ref-lost"></a>
+
+7. Liu, Nelson F.; Lin, Kevin; Hewitt, John; Paranjape, Ashwin; Bevilacqua, Michele; Petroni, Fabio; Liang, Percy. Lost in the Middle: How Language Models Use Long Contexts. *Transactions of the Association for Computational Linguistics*, 12, 157–173, Cambridge, MA, 2024. [10.1162/tacl_a_00638](https://aclanthology.org/2024.tacl-1.9/)
+
+<a id="ref-adaptive"></a>
+
+8. Jeong, Soyeong; Baek, Jinheon; Cho, Sukmin; Hwang, Sung Ju; Park, Jong. Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity. *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 7036–7050, Mexico City, Mexico, 2024. [10.18653/v1/2024.naacl-long.389](https://aclanthology.org/2024.naacl-long.389/)
+
+<a id="ref-retrievalqa"></a>
+
+9. Zhang, Zihan; Fang, Meng; Chen, Ling. RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering. *Findings of the Association for Computational Linguistics: ACL 2024*, 6963–6975, Bangkok, Thailand, 2024. [10.18653/v1/2024.findings-acl.415](https://aclanthology.org/2024.findings-acl.415/)
+
+<a id="ref-ragrouter"></a>
+
+10. Wang, Ziqi; Zhu, Xi; Lin, Shuhang; Xue, Haochen; Guo, Minghao; Zhang, Yongfeng. RAGRouter-Bench: A Dataset and Benchmark for Adaptive RAG Routing. *arXiv preprint 2602.00296*, 2026. [Source record](https://arxiv.org/abs/2602.00296)
+
+<a id="ref-ircot"></a>
+
+11. Trivedi, Harsh; Balasubramanian, Niranjan; Khot, Tushar; Sabharwal, Ashish. Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions. *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*, 10014–10037, Toronto, Canada, 2023. [10.18653/v1/2023.acl-long.557](https://aclanthology.org/2023.acl-long.557/)
+
+<a id="ref-flare"></a>
+
+12. Jiang, Zhengbao; Xu, Frank; Gao, Luyu; Sun, Zhiqing; Liu, Qian; Dwivedi-Yu, Jane; Yang, Yiming; Callan, Jamie; Neubig, Graham. Active Retrieval Augmented Generation. *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*, 7969–7992, Singapore, 2023. [10.18653/v1/2023.emnlp-main.495](https://aclanthology.org/2023.emnlp-main.495/)
+
+<a id="ref-selfrag"></a>
+
+13. Asai, Akari; Wu, Zeqiu; Wang, Yizhong; Sil, Avirup; Hajishirzi, Hannaneh. Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection. *International Conference on Learning Representations*, 2024. [Source record](https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html)
+
+<a id="ref-alce"></a>
+
+14. Gao, Tianyu; Yen, Howard; Yu, Jiatong; Chen, Danqi. Enabling Large Language Models to Generate Text with Citations. *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*, 6465–6488, Singapore, 2023. [10.18653/v1/2023.emnlp-main.398](https://aclanthology.org/2023.emnlp-main.398/)
+
+<a id="ref-squad"></a>
+
+15. Rajpurkar, Pranav; Jia, Robin; Liang, Percy. Know What You Don't Know: Unanswerable Questions for SQuAD. *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)*, 784–789, Melbourne, Australia, 2018. [10.18653/v1/P18-2124](https://aclanthology.org/P18-2124/)
+
+<a id="ref-ragas"></a>
+
+16. Es, Shahul; James, Jithin; Espinosa Anke, Luis; Schockaert, Steven. RAGAs: Automated Evaluation of Retrieval Augmented Generation. *Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations*, 150–158, St. Julians, Malta, 2024. [10.18653/v1/2024.eacl-demo.16](https://aclanthology.org/2024.eacl-demo.16/)

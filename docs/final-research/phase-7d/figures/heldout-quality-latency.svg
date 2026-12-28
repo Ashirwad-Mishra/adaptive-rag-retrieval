@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 244" role="img">
+<rect x="0" y="0" width="650" height="244" fill="#ffffff" stroke="none"/>
+<text x="156" y="20" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700">MRR@5</text>
+<line x1="156.0" y1="31" x2="156.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="156.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.0</text>
+<line x1="211.69230769230768" y1="31" x2="211.69230769230768" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="211.69230769230768" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.2</text>
+<line x1="267.38461538461536" y1="31" x2="267.38461538461536" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="267.38461538461536" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.4</text>
+<line x1="323.0769230769231" y1="31" x2="323.0769230769231" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="323.0769230769231" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.6</text>
+<text x="146" y="47" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Dense</text>
+<rect x="156" y="37" width="80.05769230769229" height="12" fill="#2773a4" stroke="none"/>
+<text x="241.0576923076923" y="47" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.2875</text>
+<text x="146" y="67" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">BM25</text>
+<rect x="156" y="57" width="119.82284382284382" height="12" fill="#2773a4" stroke="none"/>
+<text x="280.8228438228438" y="67" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.4303</text>
+<text x="146" y="87" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Hybrid</text>
+<rect x="156" y="77" width="108.22027972027972" height="12" fill="#2773a4" stroke="none"/>
+<text x="269.22027972027973" y="87" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.3886</text>
+<text x="146" y="107" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Original adaptive</text>
+<rect x="156" y="97" width="109.59149184149184" height="12" fill="#668199" stroke="none"/>
+<text x="270.59149184149186" y="107" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.3936</text>
+<text x="146" y="127" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Query-only tree</text>
+<rect x="156" y="117" width="124.88578088578087" height="12" fill="#668199" stroke="none"/>
+<text x="285.8857808857809" y="127" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.4485</text>
+<text x="146" y="147" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">Query-only ridge</text>
+<rect x="156" y="137" width="130.3706293706294" height="12" fill="#087b6c" stroke="none"/>
+<text x="291.3706293706294" y="147" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="700">0.4682</text>
+<text x="146" y="167" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Cost-aware query-only</text>
+<rect x="156" y="157" width="120.87762237762236" height="12" fill="#668199" stroke="none"/>
+<text x="281.87762237762234" y="167" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.4341</text>
+<text x="146" y="187" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">Retrieval-aware ridge</text>
+<rect x="156" y="177" width="119.71736596736596" height="12" fill="#668199" stroke="none"/>
+<text x="280.71736596736594" y="187" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.4299</text>
+<text x="146" y="207" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="400">RR oracle</text>
+<rect x="156" y="197" width="166.5495337995338" height="12" fill="#ae5724" stroke="none"/>
+<text x="327.54953379953383" y="207" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0.5981</text>
+<text x="405" y="20" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700">Median initial retrieval (ms)</text>
+<line x1="405.0" y1="31" x2="405.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="405.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">0</text>
+<line x1="451.0" y1="31" x2="451.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="451.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">10</text>
+<line x1="497.0" y1="31" x2="497.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="497.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">20</text>
+<line x1="543.0" y1="31" x2="543.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="543.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">30</text>
+<line x1="589.0" y1="31" x2="589.0" y2="215" stroke="#d9e2eb" stroke-width="0.8"/>
+<text x="589.0" y="232" fill="#475b6e" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">40</text>
+<rect x="405" y="37" width="53.68430000000001" height="12" fill="#2773a4" stroke="none"/>
+<text x="463.6843" y="47" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">11.67</text>
+<rect x="405" y="57" width="82.62657999999999" height="12" fill="#2773a4" stroke="none"/>
+<text x="492.62658" y="67" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">17.96</text>
+<rect x="405" y="77" width="140.18132" height="12" fill="#2773a4" stroke="none"/>
+<text x="550.18132" y="87" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">30.47</text>
+<rect x="405" y="97" width="144.90735999999998" height="12" fill="#668199" stroke="none"/>
+<text x="554.9073599999999" y="107" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">31.50</text>
+<rect x="405" y="117" width="83.07853" height="12" fill="#668199" stroke="none"/>
+<text x="493.07853" y="127" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">18.06</text>
+<rect x="405" y="137" width="100.58153" height="12" fill="#087b6c" stroke="none"/>
+<text x="510.58153" y="147" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="700">21.87</text>
+<rect x="405" y="157" width="86.35787" height="12" fill="#668199" stroke="none"/>
+<text x="496.35787" y="167" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">18.77</text>
+<rect x="405" y="177" width="151.85634999999996" height="12" fill="#668199" stroke="none"/>
+<text x="561.85635" y="187" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="400">33.01</text>
+<text x="411" y="207" fill="#475b6e" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">Unavailable</text>
+</svg>

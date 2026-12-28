@@ -1,0 +1,26 @@
+slot,pass,unit_type,archived_status,outcome,valid_json,valid_schema,applicability_disagreements,first_validation_error,latency_s,prompt_tokens,completion_tokens
+U01/1,primary,answer_or_abstention,answered,invalid_judgment,True,True,assessment_rationale,Judgment scored an inapplicable field,104.969,2084,864
+U02/1,primary,answer_or_abstention,answered,invalid_judgment,True,True,assessment_rationale,Judgment scored an inapplicable field,79.011,2071,801
+U03/1,primary,answer_or_abstention,answered,invalid_judgment,True,True,assessment_rationale,Judgment scored an inapplicable field,83.371,1978,753
+U04/1,primary,answer_or_abstention,answered,invalid_judgment,True,True,assessment_rationale,Judgment scored an inapplicable field,70.767,2073,725
+U05/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness,Judgment scored an inapplicable field,58.97,1916,503
+U06/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness,Judgment scored an inapplicable field,56.792,1986,467
+U07/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness|assessment_rationale,Judgment scored an inapplicable field,132.715,2087,1194
+U08/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness,Judgment scored an inapplicable field,46.8,1917,498
+U09/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness|assessment_rationale,Judgment scored an inapplicable field,126.355,1999,1160
+U10/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness|assessment_rationale,Judgment scored an inapplicable field,92.977,3797,541
+U11/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness,Judgment scored an inapplicable field,58.211,3790,478
+U12/1,primary,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness|assessment_rationale,Judgment scored an inapplicable field,115.307,2090,1175
+U13/1,primary,answer_or_abstention,answered,invalid_judgment,True,True,assessment_rationale,Judgment scored an inapplicable field,70.559,2069,755
+U14/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,85.404,2045,790
+U15/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,87.702,3856,708
+U16/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,92.186,3884,740
+U17/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,73.201,1987,718
+U18/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,118.712,3918,734
+U19/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,75.986,1977,743
+U20/1,primary,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,95.586,3910,759
+U15/2,repeat,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,86.425,3856,706
+U08/2,repeat,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness,Judgment scored an inapplicable field,45.271,1917,502
+U20/2,repeat,assessment,,invalid_judgment,True,True,correctness|completeness,Claim or fact coverage differs,90.178,3910,766
+U12/2,repeat,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness|assessment_rationale,Judgment scored an inapplicable field,107.536,2090,1155
+U05/2,repeat,answer_or_abstention,abstained,invalid_judgment,True,True,correctness|completeness,Judgment scored an inapplicable field,43.542,1916,487

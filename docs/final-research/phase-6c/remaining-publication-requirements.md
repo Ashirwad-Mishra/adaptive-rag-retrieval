@@ -1,0 +1,7 @@
+# Remaining publication requirements
+
+1. The authors and supervisor must review the integrated prose, literature comparisons and reference entries and confirm conference AI-assistance and disclosure requirements. Complete any required licensed similarity check. The PDF is a provisional article proof.
+2. Verify the ICICC Springer LNNS author kit, the final bibliography style and the controlling camera-ready page limit. The public guidelines and submission instructions previously gave different lengths. Recompile with the verified kit and check pagination, the framework table, and figure legibility. [ICICC author guidelines](https://www.icicc-conf.com/author-guidelines) · [ICICC submission instructions](https://www.icicc-conf.com/paper_submission)
+3. Confirm the wording on the historical cohort against the authentic submitted PDF, if recoverable, and locate any separate 45-query records. If unavailable, report the provenance gap to reviewers. [Draft response](reviewer-response-matrix.md)
+4. Keep scope clear when accepting the manuscript. The pilot does not establish answer quality or semantic sufficiency. Any separate expanded evaluation, human annotations or validator changes require separate approval. The current Qwen3 scores and verdicts are preserved.
+5. Authorize any public archive, confirm source-by-source redistribution terms, and complete the conference's declarations, licence and submission steps through the existing record. No submission or payment has been made.

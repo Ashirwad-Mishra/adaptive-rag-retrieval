@@ -1,0 +1,49 @@
+{
+  "pages": 12,
+  "references_begin_on_page": 10,
+  "citation_keys_once_each": 25,
+  "outside_sections_one_and_two": 0,
+  "removed_records": [
+    "bigdeli2025qsd",
+    "retrievalqa",
+    "squad"
+  ],
+  "bibliography_order": [
+    "arabzadeh2021strategy",
+    "asai2026openscholar",
+    "selfrag",
+    "rrf",
+    "darmanto2025litegator",
+    "ragas",
+    "alce",
+    "fid",
+    "adaptive",
+    "flare",
+    "joren2025suffcontext",
+    "kalra2025mor",
+    "dpr",
+    "kim2026ltrr",
+    "kuru2026retrievalrouter",
+    "lewis",
+    "li2026s2grag",
+    "lost",
+    "mccleary2026bcas",
+    "sbert",
+    "bm25",
+    "tan2025judgebench",
+    "ircot",
+    "ragrouter",
+    "yan2026crag"
+  ],
+  "heldout_results_values_match": true,
+  "other_tables_verbatim": 7,
+  "equations_verbatim": 8,
+  "research_questions_verbatim": 4,
+  "prior_packages": {
+    "phase-7": 31,
+    "phase-7b": 25,
+    "phase-7c": 24
+  },
+  "research_inventories": 48,
+  "research_entries": 625
+}

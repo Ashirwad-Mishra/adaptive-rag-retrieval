@@ -1,0 +1,16 @@
+{
+  "tests": {
+    "suite": "test_diagnostic_approval test_diagnostic_resume test_diagnostic_protocol test_phase4f3a test_phase4f3b test_groq_receipt_guard",
+    "passed": 24,
+    "provider_dispatches": 0
+  },
+  "guard_sha256": "c64ef30ef0ef1d0b1fd03545e815a9e2a59dab6d7603136572cf42600973b42c",
+  "fixture_sha256": "def0036a0a41d0d6079674dad44135f9175deab40c6c27bb38905ca1b731e7e0",
+  "phase2_files_verified": 26,
+  "archived_run_inventories_verified": 15,
+  "archived_run_entries_verified": 302,
+  "new_retrieval_experiments": 0,
+  "new_model_downloads": 0,
+  "new_provider_inference": 0,
+  "new_semantic_judgments": 0
+}

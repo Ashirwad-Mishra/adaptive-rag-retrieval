@@ -1,0 +1,167 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{lewis}
+Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N.,
+  Küttler, H., Lewis, M., Yih, W.t., Rocktäschel, T., Riedel, S., Kiela, D.:
+  Retrieval-augmented generation for knowledge-intensive {NLP} tasks. In:
+  Advances in Neural Information Processing Systems. vol.~33 (2020),
+  \url{https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html}
+
+\bibitem{bm25}
+Robertson, S., Zaragoza, H.: The probabilistic relevance framework: {BM25} and
+  beyond. Foundations and Trends in Information Retrieval  (2009).
+  \doi{10.1561/1500000019}
+
+\bibitem{dpr}
+Karpukhin, V., Oguz, B., Min, S., Lewis, P., Wu, L., Edunov, S., Chen, D., Yih,
+  W.t.: Dense passage retrieval for open-domain question answering. In:
+  Proceedings of the 2020 Conference on Empirical Methods in Natural Language
+  Processing. pp. 6769--6781. Online (2020).
+  \doi{10.18653/v1/2020.emnlp-main.550}
+
+\bibitem{sbert}
+Reimers, N., Gurevych, I.: {Sentence-BERT}: Sentence embeddings using siamese
+  {BERT}-networks. In: Proceedings of the 2019 Conference on Empirical Methods
+  in Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing. pp. 3982--3992. Hong Kong, China (2019).
+  \doi{10.18653/v1/D19-1410}
+
+\bibitem{rrf}
+Cormack, G.V., Clarke, C.L.A., Buettcher, S.: Reciprocal rank fusion
+  outperforms condorcet and individual rank learning methods. In: Proceedings
+  of the 32nd International ACM SIGIR Conference on Research and Development in
+  Information Retrieval. pp. 758--759 (2009). \doi{10.1145/1571941.1572114}
+
+\bibitem{adaptive}
+Jeong, S., Baek, J., Cho, S., Hwang, S.J., Park, J.: {Adaptive-RAG}: Learning
+  to adapt retrieval-augmented large language models through question
+  complexity. In: Proceedings of the 2024 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies (Volume 1: Long Papers). pp. 7036--7050. Mexico City, Mexico
+  (2024). \doi{10.18653/v1/2024.naacl-long.389}
+
+\bibitem{ragrouter}
+Wang, Z., Zhu, X., Lin, S., Xue, H., Guo, M., Zhang, Y.: {RAGRouter-Bench: A
+  Dataset and Benchmark for Adaptive RAG Routing}. arXiv preprint 2602.00296
+  (2026). \doi{10.48550/arXiv.2602.00296}, version 2 consulted
+
+\bibitem{arabzadeh2021strategy}
+Arabzadeh, N., Yan, X., Clarke, C.L.A.: {Predicting Efficiency/Effectiveness
+  Trade-offs for Dense vs. Sparse Retrieval Strategy Selection}. In:
+  Proceedings of the 30th ACM International Conference on Information and
+  Knowledge Management. pp. 2862--2866 (2021). \doi{10.1145/3459637.3482159}
+
+\bibitem{darmanto2025litegator}
+Darmanto, A.R.M., Atimi, R.L.: {LiteGator: A Lightweight and Budget-Aware
+  Retriever Routing Framework for Low-Resource Question Answering}. In:
+  Proceedings of the International Conference on Applied Science and Technology
+  on Engineering Science 2025 (iCAST-ES 2025). pp. 687--695 (2025).
+  \doi{10.2991/978-94-6463-926-1_77}
+
+\bibitem{kalra2025mor}
+Kalra, J.S., Zhao, X., Kim, T.E., Cai, F., Diaz, F., Wu, T.: {MoR: Better
+  Handling Diverse Queries with a Mixture of Sparse, Dense, and Human
+  Retrievers}. In: Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing. pp. 11971--11990 (2025).
+  \doi{10.18653/v1/2025.emnlp-main.601}
+
+\bibitem{kuru2026retrievalrouter}
+Kuru, E., Keskin, M.O., Farahbakhsh, R., Crespi, N.: {RetrievalRouter: Joint
+  Modality and Architecture Selection for Document Retrieval}. In: Proceedings
+  of the 2026 Conference on Empirical Methods in Natural Language Processing.
+  pp. 35968--35982 (2026). \doi{10.18653/2026.emnlp-main.1580}
+
+\bibitem{kim2026ltrr}
+Kim, T.E., Diaz, F.: {LTRR: Learning To Rank Retrievers for LLMs}. In:
+  Proceedings of the 49th International ACM SIGIR Conference on Research and
+  Development in Information Retrieval. pp. 3872--3877 (2026).
+  \doi{10.1145/3805712.3809954}
+
+\bibitem{ircot}
+Trivedi, H., Balasubramanian, N., Khot, T., Sabharwal, A.: Interleaving
+  retrieval with chain-of-thought reasoning for knowledge-intensive multi-step
+  questions. In: Proceedings of the 61st Annual Meeting of the Association for
+  Computational Linguistics (Volume 1: Long Papers). pp. 10014--10037. Toronto,
+  Canada (2023). \doi{10.18653/v1/2023.acl-long.557}
+
+\bibitem{flare}
+Jiang, Z., Xu, F., Gao, L., Sun, Z., Liu, Q., Dwivedi-Yu, J., Yang, Y., Callan,
+  J., Neubig, G.: Active retrieval augmented generation. In: Proceedings of the
+  2023 Conference on Empirical Methods in Natural Language Processing. pp.
+  7969--7992. Singapore (2023). \doi{10.18653/v1/2023.emnlp-main.495}
+
+\bibitem{selfrag}
+Asai, A., Wu, Z., Wang, Y., Sil, A., Hajishirzi, H.: {Self-RAG}: Learning to
+  retrieve, generate, and critique through self-reflection. In: International
+  Conference on Learning Representations (2024),
+  \url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html}
+
+\bibitem{yan2026crag}
+Yan, S.Q., Gu, J.C., Zhu, Y., Ling, Z.H.: {Corrective Retrieval Augmented
+  Generation}. In: Findings of the Association for Computational Linguistics:
+  IJCNLP-AACL 2026. pp. 2991--3003 (2026).
+  \doi{10.18653/2026.findings-aacl.151}
+
+\bibitem{li2026s2grag}
+Li, M., Zou, J., Lv, X., Zhang, C., Zhou, G.: {S2G-RAG: Structured Sufficiency
+  and Gap Judging for Iterative Retrieval-Augmented QA}. In: Proceedings of the
+  64th Annual Meeting of the Association for Computational Linguistics (Volume
+  1: Long Papers). pp. 25846--25862 (2026).
+  \doi{10.18653/v1/2026.acl-long.1185}
+
+\bibitem{mccleary2026bcas}
+McCleary, K.A., Ghawaly, J.M.: {Quantifying the Accuracy and Cost Impact of
+  Design Decisions in Budget-Constrained Agentic LLM Search}. In: Proceedings
+  of the Fifteenth Language Resources and Evaluation Conference. pp.
+  10291--10300 (2026). \doi{10.63317/3wfsiry9yjog}
+
+\bibitem{fid}
+Izacard, G., Grave, E.: Leveraging passage retrieval with generative models for
+  open domain question answering. In: Proceedings of the 16th Conference of the
+  European Chapter of the Association for Computational Linguistics: Main
+  Volume. pp. 874--880. Online (2021). \doi{10.18653/v1/2021.eacl-main.74}
+
+\bibitem{lost}
+Liu, N.F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F.,
+  Liang, P.: Lost in the middle: How language models use long contexts.
+  Transactions of the Association for Computational Linguistics  \textbf{12},
+  157--173 (2024). \doi{10.1162/tacl_a_00638}
+
+\bibitem{alce}
+Gao, T., Yen, H., Yu, J., Chen, D.: Enabling large language models to generate
+  text with citations. In: Proceedings of the 2023 Conference on Empirical
+  Methods in Natural Language Processing. pp. 6465--6488. Singapore (2023).
+  \doi{10.18653/v1/2023.emnlp-main.398}
+
+\bibitem{ragas}
+Es, S., James, J., Espinosa~Anke, L., Schockaert, S.: {RAGAs}: Automated
+  evaluation of retrieval augmented generation. In: Proceedings of the 18th
+  Conference of the European Chapter of the Association for Computational
+  Linguistics: System Demonstrations. pp. 150--158. St. Julians, Malta (2024).
+  \doi{10.18653/v1/2024.eacl-demo.16}
+
+\bibitem{joren2025suffcontext}
+Joren, H., Zhang, J., Ferng, C.S., Juan, D.C., Taly, A., Rashtchian, C.:
+  {Sufficient Context: A New Lens on Retrieval Augmented Generation Systems}.
+  In: International Conference on Learning Representations (2025),
+  \url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/33dffa2e3d2ab74a783d1a8c292f66d9-Abstract-Conference.html}
+
+\bibitem{asai2026openscholar}
+Asai, A., He, J., Shao, R., Shi, W., Singh, A., Chang, J.C., Lo, K., Soldaini,
+  L., Feldman, S., D'Arcy, M., Wadden, D., Latzke, M., Sparks, J., Hwang, J.D.,
+  Kishore, V., Tian, M., Ji, P., Liu, S., Tong, H., Wu, B., Xiong, Y.,
+  Zettlemoyer, L., Neubig, G., Weld, D.S., Downey, D., Yih, W.t., Koh, P.W.,
+  Hajishirzi, H.: {Synthesizing scientific literature with retrieval-augmented
+  language models}. Nature  \textbf{650}(8103),  857--863 (2026).
+  \doi{10.1038/s41586-025-10072-4}
+
+\bibitem{tan2025judgebench}
+Tan, S., Zhuang, S., Montgomery, K., Tang, W., Cuadron, A., Wang, C., Popa, R.,
+  Stoica, I.: {JudgeBench: A Benchmark for Evaluating LLM-Based Judges}. In:
+  International Conference on Learning Representations (2025),
+  \url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/9e720fce64f91114c49cfd640d821da3-Abstract-Conference.html}
+
+\end{thebibliography}

@@ -1,0 +1,5 @@
+pass,unit_type,planned,valid_judgments,json_valid,schema_valid,invalid_judgments,invalid_receipts,context_admission_unverified
+primary,answer_or_abstention,13,0,13,13,13,0,0
+primary,assessment,7,0,7,7,7,0,0
+repeat,answer_or_abstention,3,0,3,3,3,0,0
+repeat,assessment,2,0,2,2,2,0,0

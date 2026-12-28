@@ -1,0 +1,48 @@
+{
+  "prior_package_entries_checked": {
+    "phase-7b": 25,
+    "phase-7": 31
+  },
+  "research_inventories_checked": 48,
+  "research_entries_checked": 625,
+  "rqs_verbatim": 4,
+  "equations_verbatim": 8,
+  "tables_verbatim_reordered": 7,
+  "pilot_table_values_match": true,
+  "cited_reference_records": 28,
+  "redundant_doi_backed_url_fields_removed": [
+    "dpr",
+    "sbert",
+    "rrf",
+    "fid",
+    "lost",
+    "adaptive",
+    "retrievalqa",
+    "ircot",
+    "flare",
+    "alce",
+    "squad",
+    "ragas",
+    "kuru2026retrievalrouter",
+    "darmanto2025litegator",
+    "kalra2025mor",
+    "ragrouter",
+    "li2026s2grag",
+    "yan2026crag",
+    "mccleary2026bcas",
+    "asai2026openscholar"
+  ],
+  "abstract_whitespace_words": 159,
+  "page_count": 12,
+  "references_start_page": 10,
+  "table_pages": {
+    "1": 6,
+    "2": 7,
+    "3": 7,
+    "4": 7,
+    "5": 8,
+    "6": 8,
+    "7": 9,
+    "8": 9
+  }
+}

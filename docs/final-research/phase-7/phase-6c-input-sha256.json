@@ -1,0 +1,22 @@
+{
+  "citation-consistency-audit.md": "9631d3d55beb759c948b7412282b001f7f07dba5e678f42572d34c8c14d794f0",
+  "comparative-framework-table.md": "1b0cef5dc726e93e26cc494aea1e12953707410ec7fd78bc394b938aa5392f8d",
+  "compilation-report.md": "d1d0ed8b7cb30a63b884b3422c24dedfecdb00b3adf8a75bbdf27e03657ad1c4",
+  "contribution-and-novelty.md": "77db3f02be3cd45f6955a9d221b36580685b712ef38def5e3d4974e9436429b6",
+  "manuscript-change-log.md": "282526affcdfebe81e6dda44158c7adfece3858d5ab138c0394ed9ebf5898747",
+  "manuscript.md": "58d7a2ebd68fc1a9e5c6a73f95f76db21789db14d5c1598387d75649df715d17",
+  "manuscript.pdf": "5ba67f54535bde0470003ce04ac82245fcdce1503eec2c60e2700c12b4589519",
+  "manuscript.tex": "ca369a63f6852c70aeb51e415b4c024bc883f70bc245ec0c8b21fdb09f798325",
+  "quantitative-claim-audit.md": "5e7f3c7abd9d736c6147addf17c97461fd86e8d33904426275027900232a08c1",
+  "references.bib": "53d4040e59cc3a675164e541f0cd52a12fba2c27cbbb278caa2541daa2b3956d",
+  "remaining-publication-requirements.md": "357704a0df53714f0c05350a3c4a4c872a65acc3861de9f638544bd1d5426813",
+  "reviewer-response-matrix.md": "747a658e6e7b5b1bad58ae07e33e6466bc9c7f4d2252c666219ef3b144ada7a3",
+  "figures/architecture.pdf": "587496addb1ee3bd490c4cc72f037ee3e4b06cee632d3ea4ce7deb0dfe1d293d",
+  "figures/architecture.svg": "d9b790c483cfd18cfc5c74a5782481a9ee431b12e0b751dd5ee81a0a2941f264",
+  "figures/corpus-scaling.pdf": "287aedffbaa07d06fde17cb522a48fdc0896c45f0eb6452fde95803efc5809cd",
+  "figures/corpus-scaling.svg": "570de3ae7fc5d7f38a803c4f575c7d52b4c42393629aa16feaab486d340d75cd",
+  "figures/heldout-escalation.pdf": "566a0eb50faf6680e124fe52d0445acf615e630d623d7704ffd37b79405259e9",
+  "figures/heldout-escalation.svg": "fa51ad7d7b77cbf6bfb48cbdf39fc048e71cb2322bfac1d85f4bdbc85d64133c",
+  "figures/heldout-quality-latency.pdf": "8d94c2a6d0ced62a7e69d683f23e883ddad6c6bc2cda807f28706559a00f5e43",
+  "figures/heldout-quality-latency.svg": "10f485d2b3e4255aadb720696196ca9e36f788355910e461a306fd5da071987b"
+}

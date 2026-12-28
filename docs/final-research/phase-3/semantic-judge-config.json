@@ -1,0 +1,38 @@
+{
+  "schema": "final-semantic-judge-freeze-v1",
+  "rubric_sha256": "74944fd453b5b15b218c724368312642b96666e211a1588208bba25436971104",
+  "output_schema_sha256": "e70aabd02929128ea2d6b28f8a4e591c1c72a52fec2efdea442b785b0844b71d",
+  "download_approved": false,
+  "judge_execution_approved": false,
+  "tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "published_manifest_digest_prefix": "0edcdef34593",
+  "published_weight_digest_prefix": "85e4a5b7b8ef",
+  "full_weight_and_runtime_hashes": "bind after authorized acquisition, before scoring",
+  "runtime": {
+    "host": "127.0.0.1",
+    "cloud": false,
+    "stream": false,
+    "tools": false,
+    "parallel": 1,
+    "maximum_loaded_models": 1,
+    "options": {
+      "temperature": 0,
+      "seed": 42044,
+      "num_ctx": 16384,
+      "num_predict": 1536,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1
+    },
+    "additional_thinking": false
+  },
+  "order_seed": 42044,
+  "repeat_subset_seed": 42045,
+  "repeat_fraction": 0.2,
+  "headroom_floor_bytes": 6442450944,
+  "current_local_memory_sample": {
+    "physical_bytes": 16866881536,
+    "available_bytes_at_inventory": 3351277568
+  },
+  "provenance_label": "automated_model_assisted"
+}

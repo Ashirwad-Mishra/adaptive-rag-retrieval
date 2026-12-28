@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 212" role="img">
+<rect x="0" y="0" width="650" height="212" fill="#ffffff" stroke="none"/>
+<line x1="72" y1="164" x2="625" y2="164" stroke="#d9e2eb" stroke-width="1"/>
+<text x="66" y="168" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">0</text>
+<line x1="72" y1="134" x2="625" y2="134" stroke="#d9e2eb" stroke-width="1"/>
+<text x="66" y="138" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">10</text>
+<line x1="72" y1="104" x2="625" y2="104" stroke="#d9e2eb" stroke-width="1"/>
+<text x="66" y="108" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">20</text>
+<line x1="72" y1="74" x2="625" y2="74" stroke="#d9e2eb" stroke-width="1"/>
+<text x="66" y="78" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">30</text>
+<line x1="72" y1="44" x2="625" y2="44" stroke="#d9e2eb" stroke-width="1"/>
+<text x="66" y="48" fill="#172c43" text-anchor="end" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">40</text>
+<text x="72" y="19" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700">Median initial retrieval (ms)</text>
+<line x1="72" y1="44" x2="72" y2="164" stroke="#475b6e" stroke-width="1"/>
+<line x1="72" y1="164" x2="625" y2="164" stroke="#475b6e" stroke-width="1"/>
+<text x="95" y="183" fill="#172c43" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">10</text>
+<text x="299" y="183" fill="#172c43" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">25</text>
+<text x="608" y="183" fill="#172c43" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">50</text>
+<text x="350" y="204" fill="#172c43" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400">Papers in nested corpus</text>
+<line x1="95" y1="129.047" x2="299" y2="127.85" stroke="#2773a4" stroke-width="1.7"/>
+<line x1="299" y1="127.85" x2="608" y2="127.85" stroke="#2773a4" stroke-width="1.7"/>
+<circle cx="95" cy="129.047" r="3" fill="#2773a4"/>
+<circle cx="299" cy="127.85" r="3" fill="#2773a4"/>
+<circle cx="608" cy="127.85" r="3" fill="#2773a4"/>
+<line x1="365" y1="17" x2="383" y2="17" stroke="#2773a4" stroke-width="1.7"/>
+<circle cx="374" cy="17" r="3" fill="#2773a4"/>
+<text x="388" y="21" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">Dense</text>
+<line x1="95" y1="154.064" x2="299" y2="137.132" stroke="#087b6c" stroke-width="1.7" stroke-dasharray="3 3"/>
+<line x1="299" y1="137.132" x2="608" y2="103.283" stroke="#087b6c" stroke-width="1.7" stroke-dasharray="3 3"/>
+<circle cx="95" cy="154.064" r="3" fill="#087b6c"/>
+<circle cx="299" cy="137.132" r="3" fill="#087b6c"/>
+<circle cx="608" cy="103.283" r="3" fill="#087b6c"/>
+<line x1="448" y1="17" x2="466" y2="17" stroke="#087b6c" stroke-width="1.7" stroke-dasharray="3 3"/>
+<circle cx="457" cy="17" r="3" fill="#087b6c"/>
+<text x="471" y="21" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">BM25</text>
+<line x1="95" y1="118.766" x2="299" y2="100.469" stroke="#ae5724" stroke-width="1.7"/>
+<line x1="299" y1="100.469" x2="608" y2="66.80599999999998" stroke="#ae5724" stroke-width="1.7"/>
+<rect x="92" y="115.766" width="6" height="6" fill="#ae5724" stroke="none"/>
+<rect x="296" y="97.469" width="6" height="6" fill="#ae5724" stroke="none"/>
+<rect x="605" y="63.80599999999998" width="6" height="6" fill="#ae5724" stroke="none"/>
+<line x1="531" y1="17" x2="549" y2="17" stroke="#ae5724" stroke-width="1.7"/>
+<rect x="537" y="14" width="6" height="6" fill="#ae5724" stroke="none"/>
+<text x="554" y="21" fill="#172c43" text-anchor="start" font-family="Arial, sans-serif" font-size="11.5" font-weight="400">Hybrid</text>
+</svg>

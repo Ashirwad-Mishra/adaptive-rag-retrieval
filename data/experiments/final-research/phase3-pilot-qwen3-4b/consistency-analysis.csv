@@ -1,0 +1,9 @@
+dimension,eligible_pairs,agreements,disagreements,agreement_fraction
+correctness,0,0,0,
+completeness,0,0,0,
+sufficiency,0,0,0,
+assessment_rationale,0,0,0,
+abstention,0,0,0,
+faithfulness,0,0,0,
+citation_entailment,0,0,0,
+reference_fact_status,0,0,0,

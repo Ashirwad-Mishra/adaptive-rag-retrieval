@@ -1,0 +1,36 @@
+{
+  "server": {
+    "version": "0.40.25"
+  },
+  "tokenizer_metadata_sha256": "27b1fe636a04016514d2aa83b89792da06437beef1fcb9cfda669ddfd94b784d",
+  "effective_template_sha256": "05991410a4bad1a587959aa5c8901f699afc639540f931afd8ba2b359e4368a9",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "decoding": {
+    "host": "127.0.0.1",
+    "cloud": false,
+    "stream": false,
+    "tools": false,
+    "parallel": 1,
+    "maximum_loaded_models": 1,
+    "options": {
+      "temperature": 0,
+      "seed": 42044,
+      "num_ctx": 16384,
+      "num_predict": 1536,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1
+    },
+    "additional_thinking": false
+  },
+  "cpu_only": true
+}

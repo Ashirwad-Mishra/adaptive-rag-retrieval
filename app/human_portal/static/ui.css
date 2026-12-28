@@ -120,6 +120,14 @@ h3
   margin: 0;
   font-weight: 650;
 }
+.survey dd, .survey dt, .survey button, .survey summary, .survey .passage
+{
+  overflow-wrap: anywhere;
+}
+.survey h2:not(:first-child)
+{
+  margin-top: 1.25rem;
+}
 button, input, textarea, select
 {
   font: inherit;
