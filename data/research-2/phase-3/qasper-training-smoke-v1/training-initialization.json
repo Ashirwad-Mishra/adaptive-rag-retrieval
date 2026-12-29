@@ -1,0 +1,1709 @@
+{
+  "shared": {
+    "means": [
+      0.0,
+      50.75,
+      8.0,
+      7.25,
+      0.9305555555555558,
+      5.401388888888888,
+      0.75,
+      0.5,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.25,
+      0.0,
+      0.5944444444444444,
+      0.17499999999999996,
+      2.7765556355541086,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      0.0,
+      2.042889983779655,
+      0.710611960050474,
+      1.81655579761729,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scales": [
+      1.0,
+      18.45772196128222,
+      2.7386127875258306,
+      1.920286436967152,
+      0.07216878364870322,
+      0.8879367730660572,
+      0.4330127018922193,
+      0.5,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      0.09077852576871218,
+      0.11873172373979173,
+      0.3529802882179807,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.260691101282295,
+      0.32355396590055335,
+      0.3389198949299762,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "weights": {
+      "S": [
+        0.42857142857142855,
+        -0.015156176498604393,
+        -0.025289382115803387,
+        -0.030517261058387337,
+        0.017789819721399345,
+        0.02031634924037956,
+        -0.004151767855864703,
+        0.04607703565707022,
+        0.0,
+        0.0,
+        -0.05735694573600362,
+        0.0,
+        0.0,
+        0.0,
+        -0.03291238136589571,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0041517678558646975,
+        0.0,
+        0.007501725404174648,
+        -0.0043891772197204035,
+        -0.039037946450278686,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.028952020175990776,
+        0.047449185536439974,
+        -0.037459645872037935,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "E": [
+        0.42857142857142855,
+        -0.015156176498604393,
+        -0.025289382115803387,
+        -0.030517261058387337,
+        0.017789819721399345,
+        0.02031634924037956,
+        -0.004151767855864703,
+        0.04607703565707022,
+        0.0,
+        0.0,
+        -0.05735694573600362,
+        0.0,
+        0.0,
+        0.0,
+        -0.03291238136589571,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0041517678558646975,
+        0.0,
+        0.007501725404174648,
+        -0.0043891772197204035,
+        -0.039037946450278686,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.028952020175990776,
+        0.047449185536439974,
+        -0.037459645872037935,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "C": [
+        0.42857142857142855,
+        -0.015156176498604393,
+        -0.025289382115803387,
+        -0.030517261058387337,
+        0.017789819721399345,
+        0.02031634924037956,
+        -0.004151767855864703,
+        0.04607703565707022,
+        0.0,
+        0.0,
+        -0.05735694573600362,
+        0.0,
+        0.0,
+        0.0,
+        -0.03291238136589571,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0041517678558646975,
+        0.0,
+        0.007501725404174648,
+        -0.0043891772197204035,
+        -0.039037946450278686,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.028952020175990776,
+        0.047449185536439974,
+        -0.037459645872037935,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "H": [
+        0.5,
+        0.027387257835908257,
+        0.007134075856889784,
+        -2.2257944481236792e-06,
+        -0.01265665465497467,
+        0.03926951612724676,
+        -0.05228949238059426,
+        0.026690964011092704,
+        0.0,
+        0.0,
+        -0.08310956289406429,
+        0.0,
+        0.0,
+        0.0,
+        -0.05944925658842936,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05228949238059427,
+        0.0,
+        0.03431049734440504,
+        -0.0034077667412118332,
+        -0.01281803541608101,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.01709482541277746,
+        0.0212140480952769,
+        -0.02293789943354228,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "direct": {
+    "means": [
+      0.0,
+      50.75,
+      8.0,
+      7.25,
+      0.9305555555555558,
+      5.401388888888889,
+      0.75,
+      0.5,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.25,
+      0.0,
+      0.5944444444444446,
+      0.17500000000000002,
+      2.7765556355541077,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scales": [
+      1.0,
+      18.45772196128222,
+      2.7386127875258306,
+      1.920286436967152,
+      0.07216878364870322,
+      0.8879367730660573,
+      0.4330127018922193,
+      0.5,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.4330127018922193,
+      1.0,
+      0.09077852576871218,
+      0.11873172373979174,
+      0.3529802882179808,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "weights": {
+      "D": [
+        0.1071428571428571,
+        0.03984148165047823,
+        0.043453983739482276,
+        0.042867399763698355,
+        -0.04362011920563028,
+        -0.012535800326514081,
+        -0.03858478347616903,
+        -0.011350482986685315,
+        0.0,
+        0.0,
+        -0.025478374660578982,
+        0.0,
+        0.0,
+        0.0,
+        0.007553003594191341,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.03858478347616903,
+        0.0,
+        -0.001436487790559797,
+        -0.022588969816247324,
+        0.04158270880015807,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "B": [
+        0.09523809523809525,
+        -0.02104003465692267,
+        -0.02063640004718377,
+        -0.020162213721276228,
+        0.020276609700340724,
+        0.001224033565258852,
+        0.021375073580776026,
+        0.007669863496728288,
+        0.0,
+        0.0,
+        0.01251867807180847,
+        0.0,
+        0.0,
+        0.0,
+        0.0016476958206524243,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.021375073580776015,
+        0.0,
+        -0.0040389159929520154,
+        0.007484050225017214,
+        -0.01907386328062579,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "F": [
+        0.13095238095238096,
+        0.03392007279863216,
+        0.01778758560709236,
+        0.01681740005077407,
+        -0.012492581387705062,
+        0.03507881096602728,
+        -0.038358757207362246,
+        -0.03251326176200593,
+        0.0,
+        0.0,
+        -0.0008156763463084589,
+        0.0,
+        0.0,
+        0.0,
+        -0.03879926372948641,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.03835875720736223,
+        0.0,
+        0.04072767194583134,
+        0.023240298810421736,
+        0.013700194890417584,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "receipts": [
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "S",
+      "target": 0.0,
+      "receipt": {
+        "action": "S",
+        "ranked_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_tokens": 466,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 206600,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 4468900,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "E",
+      "target": 0.0,
+      "receipt": {
+        "action": "E",
+        "ranked_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s6:p1",
+          "qasper:1909.09491:s5:p3",
+          "qasper:1909.09491:s5:p1",
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:s1:p3",
+          "qasper:1909.09491:s1:p9",
+          "qasper:1909.09491:s2:p4",
+          "qasper:1909.09491:s1:p2",
+          "qasper:1909.09491:s1:p6",
+          "qasper:1909.09491:s0:p2"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_tokens": 466,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 181700,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 15,
+            "rows": 15,
+            "elapsed_ns": 99300,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 10854200,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "C",
+      "target": 0.0,
+      "receipt": {
+        "action": "C",
+        "ranked_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s6:p1",
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p3",
+          "qasper:1909.09491:s0:p3",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:s2:p1",
+          "qasper:1909.09491:s0:p1",
+          "qasper:1909.09491:s6:p2",
+          "qasper:1909.09491:s1:p10",
+          "qasper:1909.09491:s3:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_tokens": 466,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 103900,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 11482500,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 21849900,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "H",
+      "target": 0.0,
+      "receipt": {
+        "action": "H",
+        "ranked_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p3",
+          "qasper:1909.09491:s0:p3",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s2:p1",
+          "qasper:1909.09491:s6:p1",
+          "qasper:1909.09491:s0:p1",
+          "qasper:1909.09491:s5:p3",
+          "qasper:1909.09491:s5:p1",
+          "qasper:1909.09491:s6:p2",
+          "qasper:1909.09491:s1:p10",
+          "qasper:1909.09491:s1:p3",
+          "qasper:1909.09491:s3:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:abstract"
+        ],
+        "packed_tokens": 510,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 148300,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 91800,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 8692800,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 21599300,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "D",
+      "target": 0.0,
+      "receipt": {
+        "action": "D",
+        "ranked_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p3",
+          "qasper:1909.09491:s0:p3",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:s2:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p3",
+          "qasper:1909.09491:s0:p3",
+          "qasper:1909.09491:s2:p1"
+        ],
+        "packed_tokens": 463,
+        "calls": [
+          {
+            "backend": "dense",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 8597900,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 11104300,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "B",
+      "target": 0.5,
+      "receipt": {
+        "action": "B",
+        "ranked_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s6:p1"
+        ],
+        "packed_tokens": 466,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 140000,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 2818800,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:d28260b5565d9246831e8dbe594d4f6211b60237",
+      "action": "F",
+      "target": 0.5,
+      "receipt": {
+        "action": "F",
+        "ranked_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:abstract",
+          "qasper:1909.09491:s3:p3",
+          "qasper:1909.09491:s0:p3",
+          "qasper:1909.09491:s1:p7",
+          "qasper:1909.09491:s1:p8",
+          "qasper:1909.09491:s2:p1",
+          "qasper:1909.09491:s6:p1",
+          "qasper:1909.09491:s0:p1",
+          "qasper:1909.09491:s5:p3",
+          "qasper:1909.09491:s5:p1",
+          "qasper:1909.09491:s6:p2",
+          "qasper:1909.09491:s1:p10",
+          "qasper:1909.09491:s1:p3",
+          "qasper:1909.09491:s3:p1"
+        ],
+        "packed_ids": [
+          "qasper:1909.09491:s6:p3",
+          "qasper:1909.09491:s3:p0",
+          "qasper:1909.09491:s5:p2",
+          "qasper:1909.09491:abstract"
+        ],
+        "packed_tokens": 510,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 122900,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 8429700,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 22879300,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "S",
+      "target": 1.0,
+      "receipt": {
+        "action": "S",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s4:p2"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 166400,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 5268200,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "E",
+      "target": 1.0,
+      "receipt": {
+        "action": "E",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s4:p2",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:abstract",
+          "qasper:1912.03234:s1:p1",
+          "qasper:1912.03234:s3:p2",
+          "qasper:1912.03234:s2:p0",
+          "qasper:1912.03234:s0:p0",
+          "qasper:1912.03234:s3:p0",
+          "qasper:1912.03234:s8:p0",
+          "qasper:1912.03234:s0:p1",
+          "qasper:1912.03234:s1:p0"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 138100,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 15,
+            "rows": 15,
+            "elapsed_ns": 111100,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 19531400,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "C",
+      "target": 1.0,
+      "receipt": {
+        "action": "C",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s4:p2",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:s7:p1",
+          "qasper:1912.03234:s4:p4",
+          "qasper:1912.03234:s8:p0",
+          "qasper:1912.03234:s4:p5",
+          "qasper:1912.03234:s4:p3"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 155300,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 10721300,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 21072600,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "H",
+      "target": 1.0,
+      "receipt": {
+        "action": "H",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s7:p1",
+          "qasper:1912.03234:s4:p2",
+          "qasper:1912.03234:s4:p4",
+          "qasper:1912.03234:abstract",
+          "qasper:1912.03234:s1:p1",
+          "qasper:1912.03234:s8:p0",
+          "qasper:1912.03234:s3:p2",
+          "qasper:1912.03234:s4:p5",
+          "qasper:1912.03234:s2:p0",
+          "qasper:1912.03234:s4:p3"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p0"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 186500,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 71700,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 9082500,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 22890700,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "D",
+      "target": 0.0,
+      "receipt": {
+        "action": "D",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:s7:p1",
+          "qasper:1912.03234:s6:p0"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:s6:p0"
+        ],
+        "packed_tokens": 500,
+        "calls": [
+          {
+            "backend": "dense",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 9022600,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 11970900,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "B",
+      "target": 0.5,
+      "receipt": {
+        "action": "B",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s4:p2"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s0:p2"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 127700,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 3688100,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:57e783f00f594e08e43a31939aedb235c9d5a102",
+      "action": "F",
+      "target": 0.3333333333333333,
+      "receipt": {
+        "action": "F",
+        "ranked_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p0",
+          "qasper:1912.03234:s5:p1",
+          "qasper:1912.03234:s6:p0",
+          "qasper:1912.03234:s7:p1",
+          "qasper:1912.03234:s4:p2",
+          "qasper:1912.03234:s4:p4",
+          "qasper:1912.03234:abstract",
+          "qasper:1912.03234:s1:p1",
+          "qasper:1912.03234:s8:p0",
+          "qasper:1912.03234:s3:p2",
+          "qasper:1912.03234:s4:p5",
+          "qasper:1912.03234:s2:p0",
+          "qasper:1912.03234:s4:p3"
+        ],
+        "packed_ids": [
+          "qasper:1912.03234:s7:p0",
+          "qasper:1912.03234:s0:p2",
+          "qasper:1912.03234:s5:p0"
+        ],
+        "packed_tokens": 492,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 98800,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 8413900,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 21522800,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "S",
+      "target": 0.0,
+      "receipt": {
+        "action": "S",
+        "ranked_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1"
+        ],
+        "packed_tokens": 464,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 182200,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 3201100,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "E",
+      "target": 0.0,
+      "receipt": {
+        "action": "E",
+        "ranked_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12",
+          "qasper:1909.00124:s2:p0",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s0:p0",
+          "qasper:1909.00124:s2:p13",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p8",
+          "qasper:1909.00124:s3:p0",
+          "qasper:1909.00124:s2:p18",
+          "qasper:1909.00124:s0:p4",
+          "qasper:1909.00124:abstract"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1"
+        ],
+        "packed_tokens": 464,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 165400,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 15,
+            "rows": 15,
+            "elapsed_ns": 128500,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 11580200,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "C",
+      "target": 0.0,
+      "receipt": {
+        "action": "C",
+        "ranked_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s3:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p6",
+          "qasper:1909.00124:s2:p13",
+          "qasper:1909.00124:s3:p4",
+          "qasper:1909.00124:s3:p0",
+          "qasper:1909.00124:s3:p9"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1"
+        ],
+        "packed_tokens": 464,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 138200,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 9969900,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 19430900,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "H",
+      "target": 0.0,
+      "receipt": {
+        "action": "H",
+        "ranked_ids": [
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p13",
+          "qasper:1909.00124:s3:p3",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s2:p6",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12",
+          "qasper:1909.00124:s2:p0",
+          "qasper:1909.00124:s3:p4",
+          "qasper:1909.00124:s0:p0",
+          "qasper:1909.00124:s3:p0",
+          "qasper:1909.00124:s3:p9"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p6"
+        ],
+        "packed_tokens": 500,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 181200,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 119500,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 9304000,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 19986900,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "D",
+      "target": 0.5,
+      "receipt": {
+        "action": "D",
+        "ranked_ids": [
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s3:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p6",
+          "qasper:1909.00124:s3:p6"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s3:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p6",
+          "qasper:1909.00124:s3:p6"
+        ],
+        "packed_tokens": 507,
+        "calls": [
+          {
+            "backend": "dense",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 9255000,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 12018500,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "B",
+      "target": 0.3333333333333333,
+      "receipt": {
+        "action": "B",
+        "ranked_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p1"
+        ],
+        "packed_tokens": 464,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 180800,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 3304100,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:c20b012ad31da46642c553ce462bc0aad56912db",
+      "action": "F",
+      "target": 0.0,
+      "receipt": {
+        "action": "F",
+        "ranked_ids": [
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p13",
+          "qasper:1909.00124:s3:p3",
+          "qasper:1909.00124:s3:p1",
+          "qasper:1909.00124:s2:p6",
+          "qasper:1909.00124:s4:p0",
+          "qasper:1909.00124:s2:p12",
+          "qasper:1909.00124:s2:p0",
+          "qasper:1909.00124:s3:p4",
+          "qasper:1909.00124:s0:p0",
+          "qasper:1909.00124:s3:p0",
+          "qasper:1909.00124:s3:p9"
+        ],
+        "packed_ids": [
+          "qasper:1909.00124:s3:p6",
+          "qasper:1909.00124:s3:p2",
+          "qasper:1909.00124:s0:p3",
+          "qasper:1909.00124:s2:p15",
+          "qasper:1909.00124:s2:p6"
+        ],
+        "packed_tokens": 500,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 258900,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 8774300,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 19314100,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "S",
+      "target": 0.0,
+      "receipt": {
+        "action": "S",
+        "ranked_ids": [
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s0:p5"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s0:p2"
+        ],
+        "packed_tokens": 452,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 261600,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 5446200,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "E",
+      "target": 0.0,
+      "receipt": {
+        "action": "E",
+        "ranked_ids": [
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s0:p5",
+          "qasper:1911.09886:s14:p0",
+          "qasper:1911.09886:s15:p0",
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s14:p1",
+          "qasper:1911.09886:s11:p6",
+          "qasper:1911.09886:s5:p0",
+          "qasper:1911.09886:s2:p0",
+          "qasper:1911.09886:s10:p0",
+          "qasper:1911.09886:s0:p1",
+          "qasper:1911.09886:s0:p3"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s0:p2"
+        ],
+        "packed_tokens": 452,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 216400,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 15,
+            "rows": 15,
+            "elapsed_ns": 168600,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 16790500,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "C",
+      "target": 0.0,
+      "receipt": {
+        "action": "C",
+        "ranked_ids": [
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s0:p5",
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s17:p0",
+          "qasper:1911.09886:s0:p0",
+          "qasper:1911.09886:s16:p0",
+          "qasper:1911.09886:s2:p0",
+          "qasper:1911.09886:s0:p3",
+          "qasper:1911.09886:s1:p0",
+          "qasper:1911.09886:s15:p0"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s0:p2"
+        ],
+        "packed_tokens": 452,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 194300,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 11253900,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 1,
+        "elapsed_ns": 25215100,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "H",
+      "target": 1.0,
+      "receipt": {
+        "action": "H",
+        "ranked_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s15:p0",
+          "qasper:1911.09886:s17:p0",
+          "qasper:1911.09886:s0:p0",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s16:p0",
+          "qasper:1911.09886:s0:p5",
+          "qasper:1911.09886:s2:p0",
+          "qasper:1911.09886:s0:p3",
+          "qasper:1911.09886:s14:p0",
+          "qasper:1911.09886:s1:p0",
+          "qasper:1911.09886:s14:p1",
+          "qasper:1911.09886:s11:p6"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:abstract"
+        ],
+        "packed_tokens": 495,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 249800,
+            "ok": true
+          },
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 169400,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 10577800,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 28320700,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "D",
+      "target": 1.0,
+      "receipt": {
+        "action": "D",
+        "ranked_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s17:p0",
+          "qasper:1911.09886:s0:p0",
+          "qasper:1911.09886:s16:p0",
+          "qasper:1911.09886:s2:p0"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s17:p0",
+          "qasper:1911.09886:s0:p0"
+        ],
+        "packed_tokens": 507,
+        "calls": [
+          {
+            "backend": "dense",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 10852200,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 15059300,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "B",
+      "target": 0.0,
+      "receipt": {
+        "action": "B",
+        "ranked_ids": [
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s0:p5"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s0:p2"
+        ],
+        "packed_tokens": 452,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 5,
+            "rows": 5,
+            "elapsed_ns": 247200,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 5603600,
+        "errors": [],
+        "violations": []
+      }
+    },
+    {
+      "item": "qasper:735f58e28d84ee92024a36bc348cfac2ee114409",
+      "action": "F",
+      "target": 1.0,
+      "receipt": {
+        "action": "F",
+        "ranked_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:s0:p2",
+          "qasper:1911.09886:abstract",
+          "qasper:1911.09886:s15:p0",
+          "qasper:1911.09886:s17:p0",
+          "qasper:1911.09886:s0:p0",
+          "qasper:1911.09886:s12:p0",
+          "qasper:1911.09886:s13:p0",
+          "qasper:1911.09886:s16:p0",
+          "qasper:1911.09886:s0:p5",
+          "qasper:1911.09886:s2:p0",
+          "qasper:1911.09886:s0:p3",
+          "qasper:1911.09886:s14:p0",
+          "qasper:1911.09886:s1:p0",
+          "qasper:1911.09886:s14:p1",
+          "qasper:1911.09886:s11:p6"
+        ],
+        "packed_ids": [
+          "qasper:1911.09886:s9:p0",
+          "qasper:1911.09886:abstract"
+        ],
+        "packed_tokens": 495,
+        "calls": [
+          {
+            "backend": "bm25",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 308600,
+            "ok": true
+          },
+          {
+            "backend": "dense",
+            "depth": 10,
+            "rows": 10,
+            "elapsed_ns": 10769800,
+            "ok": true
+          }
+        ],
+        "probe_reuses": 0,
+        "elapsed_ns": 28424800,
+        "errors": [],
+        "violations": []
+      }
+    }
+  ]
+}

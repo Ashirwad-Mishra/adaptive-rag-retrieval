@@ -1,0 +1,15 @@
+{
+  "seconds": 47.911147600010736,
+  "peak_working_set_bytes": 214466560,
+  "rows": 144,
+  "plan": {
+    "partition": "train",
+    "freeze": null,
+    "source": "3d093707b5466c727f9a8ebe9d6da865c0f699fec17283fafebc98ab0c972944",
+    "design": "54dc7d073c9583c02719a88404dc46e13c1667bb4eb4d81155bf29f259d379ac",
+    "cap": 640,
+    "tokenizer": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "packing": "ba1935c68764577beb0b32fe4e08e296ad83b5cc5ff654531c426efbadd25ddf",
+    "collector": "62b4f718a8e4d1b572d99e8157e2a0af65cf4c711e5aea4d1bf68707deac1a4c"
+  }
+}

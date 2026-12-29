@@ -1,0 +1,1389 @@
+[
+  {
+    "action": "S",
+    "action_probability": 0.9400000000000001,
+    "delivered": [],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      -1.4492579342191874,
+      -1.4605934866804429,
+      -1.6924558427507104,
+      0.9622504486493729,
+      -0.4520467009186776,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -3.794338380445048,
+      0.6316761657092371,
+      -2.199997171158044,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.1521223675316012,
+      -1.6517259604664225,
+      -0.4266701058594976,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "feedback_due": 4,
+    "feedback_status": "scheduled",
+    "item": "qasper:d32b6ac003cfe6277f8c2eebc7540605a60a3904",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.3333333333333333
+    },
+    "optional_remaining": 6,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 169000,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 5985600,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1611.01400:s9:p3",
+        "qasper:1611.01400:s8:p0",
+        "qasper:1611.01400:s6:p2"
+      ],
+      "packed_tokens": 379,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1611.01400:s9:p3",
+        "qasper:1611.01400:s8:p0",
+        "qasper:1611.01400:s5:p0",
+        "qasper:1611.01400:s6:p2",
+        "qasper:1611.01400:s1:p5"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 1
+  },
+  {
+    "action": "H",
+    "action_probability": 0.9400000000000001,
+    "delivered": [],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      -0.3657006002235333,
+      -0.7302967433402214,
+      -0.6509445549041194,
+      0.9622504486493729,
+      1.0495617173579026,
+      -1.7320508075688774,
+      -1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -1.0403831043155778,
+      1.3335385720528334,
+      -0.5427870655333461,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.1452689923027104,
+      -2.051973318208942,
+      -0.3113280670677194,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "feedback_due": 5,
+    "feedback_status": "scheduled",
+    "item": "qasper:0cd0755ac458c3bafbc70e4268c1e37b87b9721b",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.25
+    },
+    "optional_remaining": 4,
+    "retrieval": {
+      "action": "H",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 322500,
+          "ok": true,
+          "rows": 5
+        },
+        {
+          "backend": "bm25",
+          "depth": 10,
+          "elapsed_ns": 204200,
+          "ok": true,
+          "rows": 10
+        },
+        {
+          "backend": "dense",
+          "depth": 10,
+          "elapsed_ns": 9188800,
+          "ok": true,
+          "rows": 10
+        }
+      ],
+      "elapsed_ns": 26483900,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1807.03367:s17:p0",
+        "qasper:1807.03367:s5:p0",
+        "qasper:1807.03367:s9:p5"
+      ],
+      "packed_tokens": 502,
+      "probe_reuses": 0,
+      "ranked_ids": [
+        "qasper:1807.03367:s17:p0",
+        "qasper:1807.03367:s5:p0",
+        "qasper:1807.03367:s10:p11",
+        "qasper:1807.03367:s4:p0",
+        "qasper:1807.03367:s1:p3",
+        "qasper:1807.03367:s9:p5",
+        "qasper:1807.03367:s25:p4",
+        "qasper:1807.03367:s1:p1",
+        "qasper:1807.03367:s9:p7",
+        "qasper:1807.03367:s19:p0",
+        "qasper:1807.03367:s10:p5",
+        "qasper:1807.03367:s21:p2",
+        "qasper:1807.03367:s18:p0",
+        "qasper:1807.03367:s9:p6",
+        "qasper:1807.03367:s16:p1",
+        "qasper:1807.03367:s10:p3",
+        "qasper:1807.03367:s7:p6",
+        "qasper:1807.03367:s7:p4"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "dense",
+        "units": 1.0
+      }
+    ],
+    "time": 2
+  },
+  {
+    "action": "S",
+    "action_probability": 0.9400000000000001,
+    "delivered": [],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      -0.961657133921143,
+      -1.0954451150103321,
+      -1.171700198827415,
+      0.9622504486493729,
+      0.22367708730578328,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      1.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.06119900613621024,
+      0.21055872190307934,
+      -1.2879686368945171,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.6264472602865804,
+      0.6314471085627655,
+      -0.985186771197173,
+      0.0,
+      -0.33333333333333337,
+      0.0
+    ],
+    "feedback_due": 5,
+    "feedback_status": "scheduled",
+    "item": "qasper:6e2ad9ad88cceabb6977222f5e090ece36aa84ea",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.0
+    },
+    "optional_remaining": 4,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 180800,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 3993900,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1907.05664:s11:p3",
+        "qasper:1907.05664:s10:p2",
+        "qasper:1907.05664:s7:p1"
+      ],
+      "packed_tokens": 365,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1907.05664:s11:p3",
+        "qasper:1907.05664:s10:p2",
+        "qasper:1907.05664:s7:p1",
+        "qasper:1907.05664:s10:p1",
+        "qasper:1907.05664:s0:p2"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 3
+  },
+  {
+    "action": "H",
+    "action_probability": 0.9400000000000001,
+    "delivered": [
+      {
+        "applied": true,
+        "due": 4,
+        "origin": 1
+      }
+    ],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      0.013544466674945677,
+      -0.3651483716701107,
+      -0.13018891098082389,
+      0.9622504486493729,
+      0.9959328452765964,
+      0.5773502691896258,
+      -1.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -0.25353873970715796,
+      0.9324743398564925,
+      0.08725497579194924,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.13778411139979663,
+      -1.141032936463315,
+      0.17178724755245367,
+      0.0,
+      -0.33333333333333337,
+      0.0
+    ],
+    "feedback_due": 5,
+    "feedback_status": "scheduled-noisy",
+    "item": "qasper:e574f0f733fb98ecef3c64044004aa7a320439be",
+    "metrics": {
+      "complete": 1,
+      "incremental_complete_offline": 1,
+      "new_evidence": 1.0,
+      "partial": 1.0,
+      "reward": 1.0,
+      "rr5": 0.2
+    },
+    "optional_remaining": 2,
+    "retrieval": {
+      "action": "H",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 268500,
+          "ok": true,
+          "rows": 5
+        },
+        {
+          "backend": "bm25",
+          "depth": 10,
+          "elapsed_ns": 146700,
+          "ok": true,
+          "rows": 10
+        },
+        {
+          "backend": "dense",
+          "depth": 10,
+          "elapsed_ns": 9171200,
+          "ok": true,
+          "rows": 10
+        }
+      ],
+      "elapsed_ns": 22991600,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1909.00430:s2:p0",
+        "qasper:1909.00430:s4:p7",
+        "qasper:1909.00430:s0:p3",
+        "qasper:1909.00430:s2:p7",
+        "qasper:1909.00430:s2:p3"
+      ],
+      "packed_tokens": 484,
+      "probe_reuses": 0,
+      "ranked_ids": [
+        "qasper:1909.00430:s2:p0",
+        "qasper:1909.00430:s4:p7",
+        "qasper:1909.00430:s0:p3",
+        "qasper:1909.00430:s0:p0",
+        "qasper:1909.00430:s2:p7",
+        "qasper:1909.00430:s12:p0",
+        "qasper:1909.00430:s2:p3",
+        "qasper:1909.00430:abstract",
+        "qasper:1909.00430:s5:p1",
+        "qasper:1909.00430:s4:p0",
+        "qasper:1909.00430:s8:p1",
+        "qasper:1909.00430:s10:p1",
+        "qasper:1909.00430:s10:p2",
+        "qasper:1909.00430:s5:p2",
+        "qasper:1909.00430:s10:p4",
+        "qasper:1909.00430:s2:p2",
+        "qasper:1909.00430:s0:p4"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "dense",
+        "units": 1.0
+      }
+    ],
+    "time": 4
+  },
+  {
+    "action": "S",
+    "action_probability": 0.9400000000000001,
+    "delivered": [
+      {
+        "applied": true,
+        "due": 5,
+        "origin": 2
+      },
+      {
+        "applied": true,
+        "due": 5,
+        "origin": 3
+      },
+      {
+        "applied": true,
+        "due": 5,
+        "origin": 4
+      }
+    ],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      0.4469674002732073,
+      0.3651483716701107,
+      0.9113223768657671,
+      0.9622504486493729,
+      0.17362347336323078,
+      -1.7320508075688774,
+      -1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.7955870797707355,
+      0.39772203026137154,
+      1.1144230400913517,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0758391559364264,
+      -1.963300180869345,
+      -0.5914534424405469,
+      0.0,
+      -0.6666666666666667,
+      0.0
+    ],
+    "feedback_due": 9,
+    "feedback_status": "scheduled",
+    "item": "qasper:f8281eb49be3e8ea0af735ad3bec955a5dedf5b3",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.25
+    },
+    "optional_remaining": 2,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 176000,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 4308400,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1909.12140:s9:p0",
+        "qasper:1909.12140:abstract",
+        "qasper:1909.12140:s0:p1"
+      ],
+      "packed_tokens": 461,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1909.12140:s9:p0",
+        "qasper:1909.12140:abstract",
+        "qasper:1909.12140:s0:p1",
+        "qasper:1909.12140:s8:p0",
+        "qasper:1909.12140:s1:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 5
+  },
+  {
+    "action": "E",
+    "action_probability": 0.9400000000000001,
+    "delivered": [],
+    "feasible": [
+      "S",
+      "E",
+      "C",
+      "H"
+    ],
+    "features": [
+      1.0,
+      -0.5282342003228814,
+      -0.3651483716701107,
+      -0.6509445549041194,
+      -1.0172361885722019,
+      -0.6129333171625974,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -3.4009161981408385,
+      -0.2707183567325298,
+      -0.7221791349815242,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0201626918286373,
+      -1.4516779111970068,
+      -0.4645850588351793,
+      0.0,
+      -0.6666666666666667,
+      0.0
+    ],
+    "feedback_due": null,
+    "feedback_status": "missing",
+    "item": "qasper:680dc3e56d1dc4af46512284b9996a1056f89ded",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.3333333333333333,
+      "partial": 0.3333333333333333,
+      "reward": 0.0,
+      "rr5": 0.0
+    },
+    "optional_remaining": 1,
+    "retrieval": {
+      "action": "E",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 181600,
+          "ok": true,
+          "rows": 5
+        },
+        {
+          "backend": "bm25",
+          "depth": 15,
+          "elapsed_ns": 106200,
+          "ok": true,
+          "rows": 15
+        }
+      ],
+      "elapsed_ns": 12857000,
+      "errors": [],
+      "packed_ids": [
+        "qasper:2002.06644:abstract",
+        "qasper:2002.06644:s0:p2",
+        "qasper:2002.06644:s1:p0",
+        "qasper:2002.06644:s2:p2"
+      ],
+      "packed_tokens": 506,
+      "probe_reuses": 0,
+      "ranked_ids": [
+        "qasper:2002.06644:abstract",
+        "qasper:2002.06644:s0:p2",
+        "qasper:2002.06644:s1:p0",
+        "qasper:2002.06644:s4:p1",
+        "qasper:2002.06644:s6:p0",
+        "qasper:2002.06644:s2:p2",
+        "qasper:2002.06644:s2:p1",
+        "qasper:2002.06644:s4:p0",
+        "qasper:2002.06644:s0:p0",
+        "qasper:2002.06644:s5:p0",
+        "qasper:2002.06644:s5:p1",
+        "qasper:2002.06644:s0:p1",
+        "qasper:2002.06644:s0:p3",
+        "qasper:2002.06644:s2:p0",
+        "qasper:2002.06644:s3:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 6
+  },
+  {
+    "action": "S",
+    "action_probability": 0.9466666666666667,
+    "delivered": [],
+    "feasible": [
+      "S",
+      "E",
+      "C"
+    ],
+    "features": [
+      1.0,
+      0.3927895335734246,
+      1.0954451150103321,
+      1.4320780207890627,
+      -0.29742286594617473,
+      -1.2711058381604492,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -1.5411022454300272,
+      -1.4739110533215523,
+      1.4195064653456855,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.5999668697858742,
+      1.5660854545024658,
+      1.2510593437542745,
+      0.0,
+      -0.8333333333333334,
+      0.0
+    ],
+    "feedback_due": 8,
+    "feedback_status": "scheduled",
+    "item": "qasper:642c4704a71fd01b922a0ef003f234dcc7b223cd",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.5,
+      "reward": 0.0,
+      "rr5": 1.0
+    },
+    "optional_remaining": 1,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 276000,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 4436600,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1810.06743:s11:p0",
+        "qasper:1810.06743:s11:p1"
+      ],
+      "packed_tokens": 383,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1810.06743:s11:p0",
+        "qasper:1810.06743:s11:p1",
+        "qasper:1810.06743:s7:p3",
+        "qasper:1810.06743:abstract",
+        "qasper:1810.06743:s9:p1"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 7
+  },
+  {
+    "action": "E",
+    "action_probability": 0.9466666666666667,
+    "delivered": [
+      {
+        "applied": true,
+        "due": 8,
+        "origin": 7
+      }
+    ],
+    "feasible": [
+      "S",
+      "E",
+      "C"
+    ],
+    "features": [
+      1.0,
+      -0.20316700012418515,
+      -0.3651483716701107,
+      -0.13018891098082389,
+      0.9622504486493729,
+      0.3523863803009193,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -1.8272274689239982,
+      0.9324743398564925,
+      0.08725497579194924,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.03983142124735992,
+      -0.8611914133496157,
+      0.27525093549252266,
+      0.0,
+      -0.8333333333333334,
+      0.0
+    ],
+    "feedback_due": null,
+    "feedback_status": "missing",
+    "item": "qasper:a883bb41449794e0a63b716d9766faea034eb359",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.3333333333333333
+    },
+    "optional_remaining": 0,
+    "retrieval": {
+      "action": "E",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 192700,
+          "ok": true,
+          "rows": 5
+        },
+        {
+          "backend": "bm25",
+          "depth": 15,
+          "elapsed_ns": 138400,
+          "ok": true,
+          "rows": 15
+        }
+      ],
+      "elapsed_ns": 14697100,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1909.08859:abstract",
+        "qasper:1909.08859:s9:p0",
+        "qasper:1909.08859:s1:p1"
+      ],
+      "packed_tokens": 468,
+      "probe_reuses": 0,
+      "ranked_ids": [
+        "qasper:1909.08859:abstract",
+        "qasper:1909.08859:s9:p0",
+        "qasper:1909.08859:s0:p2",
+        "qasper:1909.08859:s14:p0",
+        "qasper:1909.08859:s13:p2",
+        "qasper:1909.08859:s3:p3",
+        "qasper:1909.08859:s1:p1",
+        "qasper:1909.08859:s2:p6",
+        "qasper:1909.08859:s0:p0",
+        "qasper:1909.08859:s5:p4",
+        "qasper:1909.08859:s5:p3",
+        "qasper:1909.08859:s4:p3",
+        "qasper:1909.08859:s12:p0",
+        "qasper:1909.08859:s1:p2",
+        "qasper:1909.08859:s5:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      },
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 8
+  },
+  {
+    "action": "S",
+    "action_probability": 1.0,
+    "delivered": [
+      {
+        "applied": true,
+        "due": 9,
+        "origin": 5
+      }
+    ],
+    "feasible": [
+      "S"
+    ],
+    "features": [
+      1.0,
+      0.2302559334740765,
+      0.0,
+      0.39056673294247163,
+      0.9622504486493729,
+      0.5333838235753284,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -1.0403831043155778,
+      0.6316761657092371,
+      0.6330222165491145,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.35247823745198287,
+      0.9719925170247027,
+      -0.5150997619620508,
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "feedback_due": 12,
+    "feedback_status": "scheduled",
+    "item": "qasper:2fea3c955ff78220b2c31a8ad1322bc77f6706f8",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.2
+    },
+    "optional_remaining": 0,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 185900,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 4071600,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1903.03467:s5:p0",
+        "qasper:1903.03467:s0:p3",
+        "qasper:1903.03467:s7:p0"
+      ],
+      "packed_tokens": 455,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1903.03467:s5:p0",
+        "qasper:1903.03467:s0:p3",
+        "qasper:1903.03467:abstract",
+        "qasper:1903.03467:s7:p0",
+        "qasper:1903.03467:s9:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 9
+  },
+  {
+    "action": "S",
+    "action_probability": 1.0,
+    "delivered": [],
+    "feasible": [
+      "S"
+    ],
+    "features": [
+      1.0,
+      -0.31152273352375054,
+      0.0,
+      -0.13018891098082389,
+      -0.7698003589195045,
+      -0.8743740685589659,
+      0.5773502691896258,
+      -1.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      4.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -2.417360742380313,
+      0.6316761657092371,
+      -0.07523263037767507,
+      0.125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5969376823935251,
+      -0.31433267225381134,
+      0.7962331667484983,
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "feedback_due": 14,
+    "feedback_status": "scheduled-noisy",
+    "item": "qasper:bdd8368debcb1bdad14c454aaf96695ac5186b09",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.2,
+      "reward": 0.0,
+      "rr5": 0.5
+    },
+    "optional_remaining": 0,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 205200,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 5517700,
+      "errors": [],
+      "packed_ids": [
+        "qasper:2003.07433:s0:p4",
+        "qasper:2003.07433:s3:p0"
+      ],
+      "packed_tokens": 458,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:2003.07433:s0:p4",
+        "qasper:2003.07433:s13:p0",
+        "qasper:2003.07433:s3:p0",
+        "qasper:2003.07433:abstract",
+        "qasper:2003.07433:s5:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 10
+  },
+  {
+    "action": "S",
+    "action_probability": 1.0,
+    "delivered": [],
+    "feasible": [
+      "S"
+    ],
+    "features": [
+      1.0,
+      2.1264812679664713,
+      1.8257418583505538,
+      2.4735893086356535,
+      -0.10362697139301247,
+      0.5875283578881862,
+      0.5773502691896258,
+      -1.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      1.0780440311686301,
+      -0.17816507237952792,
+      2.1815323813926355,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.457351042652399,
+      2.1961690584421136,
+      1.6025705211210879,
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "feedback_due": 15,
+    "feedback_status": "scheduled",
+    "item": "qasper:a3d83c2a1b98060d609e7ff63e00112d36ce2607",
+    "metrics": {
+      "complete": 1,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 1.0,
+      "reward": 1.0,
+      "rr5": 0.5
+    },
+    "optional_remaining": 0,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 445200,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 4296900,
+      "errors": [],
+      "packed_ids": [
+        "qasper:1912.01673:s7:p2",
+        "qasper:1912.01673:s7:p0",
+        "qasper:1912.01673:abstract",
+        "qasper:1912.01673:s7:p1"
+      ],
+      "packed_tokens": 508,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:1912.01673:s7:p2",
+        "qasper:1912.01673:s7:p0",
+        "qasper:1912.01673:abstract",
+        "qasper:1912.01673:s7:p1",
+        "qasper:1912.01673:s1:p0"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 11
+  },
+  {
+    "action": "S",
+    "action_probability": 1.0,
+    "delivered": [
+      {
+        "applied": true,
+        "due": 12,
+        "origin": 9
+      }
+    ],
+    "feasible": [
+      "S"
+    ],
+    "features": [
+      1.0,
+      -0.6365899337224468,
+      0.0,
+      -0.13018891098082389,
+      -0.7698003589195045,
+      -1.7190288038395425,
+      0.5773502691896258,
+      1.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      0.0,
+      0.0,
+      1.7320508075688774,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.5773502691896258,
+      0.0,
+      -2.417360742380313,
+      -1.4739110533215523,
+      -0.07523263037767507,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.8727042336713122,
+      0.5959238028828115,
+      1.304451896050621,
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "feedback_due": 13,
+    "feedback_status": "scheduled",
+    "item": "qasper:bf25a202ac713a34e09bf599b3601058d9cace46",
+    "metrics": {
+      "complete": 0,
+      "incremental_complete_offline": 0,
+      "new_evidence": 0.0,
+      "partial": 0.0,
+      "reward": 0.0,
+      "rr5": 0.0
+    },
+    "optional_remaining": 0,
+    "retrieval": {
+      "action": "S",
+      "calls": [
+        {
+          "backend": "bm25",
+          "depth": 5,
+          "elapsed_ns": 228200,
+          "ok": true,
+          "rows": 5
+        }
+      ],
+      "elapsed_ns": 4488400,
+      "errors": [],
+      "packed_ids": [
+        "qasper:2001.09899:abstract",
+        "qasper:2001.09899:s9:p2",
+        "qasper:2001.09899:s7:p0"
+      ],
+      "packed_tokens": 458,
+      "probe_reuses": 1,
+      "ranked_ids": [
+        "qasper:2001.09899:abstract",
+        "qasper:2001.09899:s9:p2",
+        "qasper:2001.09899:s1:p0",
+        "qasper:2001.09899:s7:p0",
+        "qasper:2001.09899:s2:p5"
+      ],
+      "violations": []
+    },
+    "scope_index_reused": true,
+    "simulated_service": [
+      {
+        "backend": "bm25",
+        "units": 0.3
+      }
+    ],
+    "time": 12
+  }
+]

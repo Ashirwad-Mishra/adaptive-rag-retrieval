@@ -1,0 +1,9 @@
+# Confidential · P6-A conclusion
+
+1. **Private retrieval.** Exact one-parameter public stability admits an interval certificate. Claude's two harder constructions can be justified for a restricted one-way *public competitor* question, after specifying uniform neighborhoods, count rounding and fillers. The demonstrated Ω(n) is in encoded rivals, with Θ(n³) total public rows in these constructions. It is not a whole-union Ω(N) result. The tiny finite witness did not have an originally winning designated row.
+2. **Safe repair.** B1 preserves the optimum value at ε=0, or bounds the total loss by ε when fixes all retain one incumbent and have sufficient absolute exclusion bounds. The independent 288-case check covered 38 multiple-freeze cases. N1 remains a paper-only scoped mechanism.
+3. **Compressed execution.** P5-B3's immutable read receipts cannot establish CRUD. Append-only temporary copies, an unmaintained reverse map, stale base/exception values and overflow are material. P5-B2's timed replacement loop reads the wrong old-state source. Its SMT first expected SAT conflicts with the spacing of the actual encoded products, and the subsequent calls inherit the assertions. No installed solver was available.
+4. **Automatic certificates.** A1's fixed-query claim and carefully scoped fresh-on-rejection bit-only result survive. A3 needs independent rare flips, and path agreement does not by itself preserve outputs.
+5. **Stop boundary.** P3 remains unverified and the P4 seal remains intact. No production changes, held-out execution, large benchmarks, external inference, installation, filing or publication. No expenditure.
+
+[Mathematical verification](MATHEMATICAL_VERIFICATION.md) · [Compressed correctness](COMPRESSED_EXECUTION_CORRECTNESS.md) · [Decisions](CONSOLIDATED_CANDIDATE_DECISIONS.md) · [Integrity](integrity.json)

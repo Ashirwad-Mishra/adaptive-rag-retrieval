@@ -1,0 +1,81 @@
+{
+  "dev_records": 2417,
+  "evidence_only_dev": {
+    "components": 278,
+    "largest": 502,
+    "largest_ten_sizes": [
+      502,
+      168,
+      99,
+      71,
+      49,
+      40,
+      40,
+      39,
+      34,
+      29
+    ],
+    "outside_largest": 1915
+  },
+  "literal_question_counts": {
+    "dev_excess": 5,
+    "train_dev_shared": 0,
+    "train_excess": 36
+  },
+  "overlap": {
+    "dev_gold_in_train_candidates": 693,
+    "gold": {
+      "dev_rows_with_overlap": 0,
+      "shared_keys": 0
+    },
+    "gold_group": {
+      "dev_rows_with_overlap": 0,
+      "shared_keys": 0
+    },
+    "hop_id": {
+      "dev_rows_with_overlap": 0,
+      "shared_keys": 0
+    },
+    "hop_text": {
+      "dev_rows_with_overlap": 921,
+      "shared_keys": 96
+    },
+    "paragraph": {
+      "dev_rows_with_overlap": 2250,
+      "shared_keys": 3696
+    },
+    "question": {
+      "dev_rows_with_overlap": 0,
+      "shared_keys": 0
+    },
+    "title": {
+      "dev_rows_with_overlap": 2403,
+      "shared_keys": 4262
+    },
+    "train_gold_in_dev_candidates": 965
+  },
+  "peak_working_set_bytes": 99762176,
+  "strict_dev": {
+    "components": 1,
+    "largest": 2417,
+    "largest_ten_sizes": [
+      2417
+    ],
+    "outside_largest": 0
+  },
+  "strict_dev_after_train_screen": {
+    "components": 5,
+    "largest": 2,
+    "largest_ten_sizes": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outside_largest": 4
+  },
+  "strict_dev_against_all_train": 6,
+  "strict_train_after_holding_all_dev": 655,
+  "train_records": 19938
+}

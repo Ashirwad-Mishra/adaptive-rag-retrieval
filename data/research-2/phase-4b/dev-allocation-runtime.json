@@ -1,0 +1,48 @@
+{
+  "seconds": 1.9430451999942306,
+  "peak_working_set_bytes": 144031744,
+  "packing": {
+    "rank": {
+      "development": {
+        "eligible": 231,
+        "ranked_complete": 153,
+        "complete": 97,
+        "rate": 0.4199134199134199,
+        "partial": 0.4393939393939394,
+        "pack_loss": 56,
+        "mean_tokens": 586.9970238095239,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 9892600.0,
+        "median_serializations": 13.0
+      }
+    },
+    "diverse": {
+      "development": {
+        "eligible": 231,
+        "ranked_complete": 153,
+        "complete": 101,
+        "rate": 0.43722943722943725,
+        "partial": 0.46724386724386724,
+        "pack_loss": 52,
+        "mean_tokens": 573.5119047619048,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 13451750.0,
+        "median_serializations": 24.0
+      }
+    },
+    "pairs": {
+      "development": {
+        "eligible": 231,
+        "ranked_complete": 153,
+        "complete": 98,
+        "rate": 0.42424242424242425,
+        "partial": 0.45930735930735933,
+        "pack_loss": 55,
+        "mean_tokens": 574.1994047619048,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 24373850.0,
+        "median_serializations": 51.0
+      }
+    }
+  }
+}

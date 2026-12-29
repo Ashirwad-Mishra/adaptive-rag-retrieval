@@ -1,0 +1,84 @@
+{
+  "seconds": 3.779878800007282,
+  "peak_working_set_bytes": 141451264,
+  "packing": {
+    "rank": {
+      "fold-a": {
+        "eligible": 259,
+        "ranked_complete": 140,
+        "complete": 82,
+        "rate": 0.3166023166023166,
+        "partial": 0.4037966537966538,
+        "pack_loss": 58,
+        "mean_tokens": 584.2470238095239,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 9838900.0,
+        "median_serializations": 13.0
+      },
+      "fold-b": {
+        "eligible": 224,
+        "ranked_complete": 111,
+        "complete": 66,
+        "rate": 0.29464285714285715,
+        "partial": 0.3539186507936508,
+        "pack_loss": 45,
+        "mean_tokens": 588.9672619047619,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 9852900.0,
+        "median_serializations": 13.0
+      }
+    },
+    "diverse": {
+      "fold-a": {
+        "eligible": 259,
+        "ranked_complete": 140,
+        "complete": 62,
+        "rate": 0.23938223938223938,
+        "partial": 0.32657657657657657,
+        "pack_loss": 78,
+        "mean_tokens": 571.0357142857143,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 13680650.0,
+        "median_serializations": 24.0
+      },
+      "fold-b": {
+        "eligible": 224,
+        "ranked_complete": 111,
+        "complete": 55,
+        "rate": 0.24553571428571427,
+        "partial": 0.3048115079365079,
+        "pack_loss": 56,
+        "mean_tokens": 578.6577380952381,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 13322400.0,
+        "median_serializations": 24.0
+      }
+    },
+    "pairs": {
+      "fold-a": {
+        "eligible": 259,
+        "ranked_complete": 140,
+        "complete": 60,
+        "rate": 0.23166023166023167,
+        "partial": 0.32207207207207206,
+        "pack_loss": 80,
+        "mean_tokens": 573.9136904761905,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 23475900.0,
+        "median_serializations": 51.0
+      },
+      "fold-b": {
+        "eligible": 224,
+        "ranked_complete": 111,
+        "complete": 66,
+        "rate": 0.29464285714285715,
+        "partial": 0.33308531746031744,
+        "pack_loss": 45,
+        "mean_tokens": 579.4017857142857,
+        "median_cpu_ns": 15625000.0,
+        "median_wall_ns": 24535200.0,
+        "median_serializations": 51.0
+      }
+    }
+  }
+}

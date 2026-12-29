@@ -1,0 +1,56 @@
+{
+  "commit": "09b7e9c6c664099e4d49a3468fa47ee8734eb8d0",
+  "design_lock_sha256": "deb6c253105abd2390967ec3eacb43e2d57529fb96a250f2753bd05f97217e12",
+  "dev_observations": 48,
+  "development_papers_overlap_with_training": 0,
+  "expected_new_namespaces": [
+    "app/research2_development",
+    "docs/research-2/phase-4",
+    "data/research-2/phase-4"
+  ],
+  "frozen_recommendation": "linucb",
+  "frozen_resources": {
+    "cap": 640,
+    "depth": 15,
+    "quota": 50
+  },
+  "heldout_queries_parsed": 0,
+  "heldout_queries_scored": 0,
+  "isolated_tests_passed": 26,
+  "matched_live_action_agreements": 42,
+  "paper1_manuscript": 125,
+  "paper1_research": 625,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "previous_differing_entries": [],
+  "prior_historical_classifications": {
+    "manuscript": {
+      "matches_after_CRLF_to_LF": 20,
+      "raw_match": 83,
+      "unexplained_mismatch": 22
+    },
+    "research": {
+      "matches_after_CRLF_to_LF": 273,
+      "raw_match": 346,
+      "unexplained_mismatch": 6
+    }
+  },
+  "prior_sealed_entries": {
+    "2": 27,
+    "3": 73
+  },
+  "python": "3.12.10",
+  "replay": {
+    "dev": {
+      "arrivals": 5760,
+      "cells": 120
+    },
+    "train": {
+      "arrivals": 54720,
+      "cells": 1140
+    }
+  },
+  "research2_phase0_1_files": 18,
+  "train_observations": 144,
+  "training_freeze_sha256": "e7ff39b1f0950379bcc182d8253f9f598cf68f17d44b44a1f683b69063d45cda",
+  "verification_utc": "2026-12-28T17:11:24.131916+00:00"
+}

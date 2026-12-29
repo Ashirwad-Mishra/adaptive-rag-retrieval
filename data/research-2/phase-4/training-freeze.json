@@ -1,0 +1,301 @@
+{
+  "analysis": {
+    "bootstrap": "2000 paired document draws conditional on realized trajectories",
+    "no_dev_selection": true,
+    "paired_by": "document",
+    "primary": "eligible complete evidence coverage",
+    "unit": "single selected question per paper"
+  },
+  "baseline_methods": [
+    "fixed-dense",
+    "fixed-bm25",
+    "fixed-hybrid",
+    "query-ridge",
+    "frozen",
+    "linucb",
+    "discounted-linucb",
+    "proposed"
+  ],
+  "best_simpler": "linucb",
+  "cut": [
+    8,
+    8010445433710003878,
+    "qasper:709a4993927187514701fe3cc491ac3030da1215"
+  ],
+  "design_lock_sha256": "deb6c253105abd2390967ec3eacb43e2d57529fb96a250f2753bd05f97217e12",
+  "improvement_against_simple": 0.0,
+  "proposed_options": {
+    "alpha": 0.15,
+    "cost": 0,
+    "epsilon": 0.05,
+    "feedback": "stress",
+    "gamma": 0.95,
+    "normalization": "raw",
+    "novel": 0,
+    "policy": "proposed",
+    "updates": true,
+    "use_probe": true
+  },
+  "recommendation": "linucb",
+  "resource_label": "640-q50",
+  "scenarios": [
+    "stationary",
+    "abrupt",
+    "gradual",
+    "cost",
+    "combined"
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "selected_resource": {
+    "cap": 640,
+    "depth": 15,
+    "quota": 50
+  },
+  "selected_setting": "raw",
+  "settings_grid": {
+    "tune-alpha-005": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.05,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-alpha-030": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.3,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-cost-reward": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0.05,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-depth-10": {
+      "profile": {
+        "cap": 640,
+        "depth": 10,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-epsilon-010": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.1,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-gamma-085": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.85,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-gamma-1": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 1,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-novelty": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0.25,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-raw": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "raw",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-reference": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "standard",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    },
+    "tune-standard-clipped": {
+      "profile": {
+        "cap": 640,
+        "depth": 15,
+        "quota": 50
+      },
+      "spec": {
+        "alpha": 0.15,
+        "cost": 0,
+        "epsilon": 0.05,
+        "feedback": "stress",
+        "gamma": 0.95,
+        "normalization": "clipped",
+        "novel": 0,
+        "policy": "proposed",
+        "updates": true,
+        "use_probe": true
+      }
+    }
+  },
+  "training_input_sha256": "3d093707b5466c727f9a8ebe9d6da865c0f699fec17283fafebc98ab0c972944",
+  "training_replay_sha256": "8f1f3e1958e9fd0c85d68b71db5837797a9d974dde13f81f05e032aab8827591",
+  "training_scores": {
+    "budget-384-q25": 0.14462274774774775,
+    "budget-384-q50": 0.14912725225225226,
+    "budget-512-q25": 0.2502252252252252,
+    "budget-512-q50": 0.26013513513513514,
+    "budget-512-q75": 0.25833333333333336,
+    "budget-640-q50": 0.2715934684684685,
+    "budget-640-q75": 0.2747747747747748,
+    "compare-discounted-linucb": 0.2743806306306306,
+    "compare-fixed-bm25": 0.2622466216216216,
+    "compare-fixed-dense": 0.3610641891891892,
+    "compare-fixed-hybrid": 0.3075731981981982,
+    "compare-frozen": 0.26680743243243243,
+    "compare-linucb": 0.275,
+    "compare-proposed": 0.275,
+    "compare-query-ridge": 0.34332770270270274,
+    "tune-alpha-005": 0.26722972972972975,
+    "tune-alpha-030": 0.27243806306306306,
+    "tune-cost-reward": 0.27021396396396397,
+    "tune-depth-10": 0.27021396396396397,
+    "tune-epsilon-010": 0.27035472972972974,
+    "tune-gamma-085": 0.2693130630630631,
+    "tune-gamma-1": 0.2693130630630631,
+    "tune-novelty": 0.27021396396396397,
+    "tune-raw": 0.275,
+    "tune-reference": 0.27021396396396397,
+    "tune-standard-clipped": 0.27125563063063063
+  },
+  "worst_scenario_difference": 0.0
+}

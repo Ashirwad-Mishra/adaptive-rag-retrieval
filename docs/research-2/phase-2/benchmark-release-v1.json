@@ -1,0 +1,59 @@
+{
+  "schema_version": "research2.dataset-release.v1",
+  "partition_policy": "Use original train/dev/test. Test records are available for integrity inspection only in Phase 2.",
+  "created_on_local_environment_utc": "2026-12-28",
+  "datasets": [
+    {
+      "id": "qasper",
+      "release": "0.3.0",
+      "license": "CC-BY-4.0",
+      "source": "https://allenai.org/data/qasper",
+      "metadata": "https://huggingface.co/datasets/allenai/qasper/blob/2614dfd2cfc0da26351d38e2f193eda7791970df/dataset_infos.json",
+      "partition_members": {
+        "train": "qasper-train-v0.3.json",
+        "dev": "qasper-dev-v0.3.json",
+        "test": "qasper-test-v0.3.json"
+      },
+      "archives": [
+        {
+          "filename": "qasper-train-dev-v0.3.tgz",
+          "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+          "bytes": 10835856,
+          "sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+          "source_s3_etag_matching_md5": "b83437b72f7a13f2d00da079288769df"
+        },
+        {
+          "filename": "qasper-test-and-evaluator-v0.3.tgz",
+          "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz",
+          "bytes": 3865061,
+          "sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72",
+          "source_s3_etag_matching_md5": "91e3efe0f6e2c787ed8b7d366ab85582"
+        }
+      ]
+    },
+    {
+      "id": "musique-ans",
+      "release": "1.0",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/StonyBrookNLP/musique#data",
+      "license_source": "https://github.com/StonyBrookNLP/musique/blob/main/LICENSE",
+      "publisher_download_link": "https://drive.google.com/file/d/1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h/view?usp=sharing",
+      "partition_members": {
+        "train": "data/musique_ans_v1.0_train.jsonl",
+        "dev": "data/musique_ans_v1.0_dev.jsonl",
+        "test": "data/musique_ans_v1.0_test.jsonl"
+      },
+      "test_label_availability": "No public answer, support flags, answerability, or decomposition in official Ans test member.",
+      "archives": [
+        {
+          "filename": "musique_data_v1.0.zip",
+          "url": "https://drive.usercontent.google.com/download?id=1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h&export=download&confirm=t",
+          "bytes": 272049578,
+          "sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+          "publisher_checksum": null,
+          "checked_zip_member_crc": true
+        }
+      ]
+    }
+  ]
+}

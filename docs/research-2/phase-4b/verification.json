@@ -1,0 +1,51 @@
+{
+  "utc": "2026-12-29T05:07:39.247268+00:00",
+  "isolated_tests": 32,
+  "observations": {
+    "train": 144,
+    "dev": 48
+  },
+  "seven_rankings_per_paper": 1344,
+  "baseline_replay_arrivals_reconciled": 6480,
+  "replay_decisions": 15120,
+  "live_trial_matches": 576,
+  "budget_violations": 0,
+  "train_freeze_sha256": "15e50670db22a046051a5ecd31730ab820d7abaf3690b6bc6312e407cb0e4bf6",
+  "train_selected": {
+    "packer": "rank",
+    "allocation": "reservation-reuse",
+    "profile": {
+      "cap": 640,
+      "quota": 50,
+      "depth": 15
+    },
+    "packing_sha256": "d172aaf4bd5371e670cfa8360a92170909373db9750855c5d0614e8d479c2944",
+    "allocation_sha256": "5ef27375be494a3b8374e37bf7eec2a9c72065247a91a894c8f987e6bf249084",
+    "design_sha256": "54dc7d073c9583c02719a88404dc46e13c1667bb4eb4d81155bf29f259d379ac"
+  },
+  "recommendation": "Retain Phase 4 rank and cumulative LinUCB reservation; reuse mechanism ablation only",
+  "preservation": {
+    "paper1_entries": 750,
+    "phase0_1_files": 18,
+    "inventories": {
+      "phase2": {
+        "items": 27,
+        "sha256": "a0c6d49610be029630df4c23cfb6ec1188d9b9214867a292f625c3c1648bc3b5"
+      },
+      "phase3": {
+        "items": 73,
+        "sha256": "eb58aec2daddd9b1c7925809a72c5ed223b3a28aa515edb6c5e4cd3d58a1c32e"
+      },
+      "phase4": {
+        "items": 35,
+        "sha256": "346c15c22ea09f73ed336e460f4c62b25492d9c97b11da3ffcc8ece1fece4cdf"
+      },
+      "patent-p0": {
+        "items": 11,
+        "sha256": "3c21bf8fd5e9250c88d101f7b7afc9c6d909a260746124590a7aec3dd94b4f6a"
+      }
+    }
+  },
+  "heldout_retrieval": 0,
+  "expenditure_inr": 0
+}

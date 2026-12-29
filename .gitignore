@@ -80,3 +80,5 @@ data/documents/*.pdf
 
 # Run-specific evaluation outputs
 /data/runs/
+# Confidential external research
+/rag-service/docs/patent-research/

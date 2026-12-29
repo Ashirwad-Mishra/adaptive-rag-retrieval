@@ -1,0 +1,91 @@
+{
+  "research_entries": 625,
+  "manuscript_entries": 125,
+  "failures": [],
+  "historical_classifications": {
+    "research": {
+      "raw_match": 346,
+      "matches_after_CRLF_to_LF": 273,
+      "unexplained_mismatch": 6
+    },
+    "manuscript": {
+      "unexplained_mismatch": 22,
+      "raw_match": 83,
+      "matches_after_CRLF_to_LF": 20
+    }
+  },
+  "research_2_entry_hashes": {
+    "docs/research-2/phase-0/benchmark-feasibility-report.md": {
+      "sha256": "2d025ecc5216b69dfe8da14e633458aaf5ddbe444ee57187dc229f8aa1020d24",
+      "bytes": 6345
+    },
+    "docs/research-2/phase-0/existing-system-audit.md": {
+      "sha256": "5ae91c21ad0267587a04b526bce42630ba0642bd6d8ffc3d9d9018743f6667f9",
+      "bytes": 8848
+    },
+    "docs/research-2/phase-0/methodology-and-experimental-roadmap.md": {
+      "sha256": "2faf83c33a3a3738eaf3ef61a4d02e3b391088b0819e1c80ba69e7cf580e78e8",
+      "bytes": 12175
+    },
+    "docs/research-2/phase-0/preservation-check.json": {
+      "sha256": "197284519892736b5449de03ba982936549f7449d21deeb7ee708f1f0f7ef61f",
+      "bytes": 135432
+    },
+    "docs/research-2/phase-0/recommended-research-direction.md": {
+      "sha256": "b3ac66307cf53665cbf5df53662267e068812464c68421a7ef955e8dec0d4139",
+      "bytes": 2413
+    },
+    "docs/research-2/phase-0/related-work-comparison-matrix.md": {
+      "sha256": "d3b9788b11068c7f19ce3d9353a0ed862b4cb30bcd3db8321043afd1ded2d13d",
+      "bytes": 3793
+    },
+    "docs/research-2/phase-0/research-gap-and-novelty-analysis.md": {
+      "sha256": "fd9f6bac5ee8c329e5017665dcee85e87a9a64f9f03fc151ec0f5b0add6857b4",
+      "bytes": 5614
+    },
+    "docs/research-2/phase-0/verified-literature-inventory.md": {
+      "sha256": "85a9e291f1ce3ddd93e939bd4efe64a3617ae2050b87468874c9a92b61fc98df",
+      "bytes": 12531
+    },
+    "docs/research-2/phase-1/architecture.md": {
+      "sha256": "71bfc020843ced190ee2ca710db7c70a0221a4f9a410794b370060217a400992",
+      "bytes": 5236
+    },
+    "docs/research-2/phase-1/baseline-definitions.md": {
+      "sha256": "4682223c18f47cd37a68b5aa9a63682ee9c7c44fa2b5dd2a94282a1cd136be59",
+      "bytes": 5194
+    },
+    "docs/research-2/phase-1/benchmark-protocol.md": {
+      "sha256": "b7a876984ce8a425b6f360979e30a99489539602fef9dfd84de2eb7bbf54a950",
+      "bytes": 9711
+    },
+    "docs/research-2/phase-1/evaluation-metrics.md": {
+      "sha256": "c002ffd6d3901df427c18a3bb9e54937f1c3356b57beac58b78afd16463e8102",
+      "bytes": 8378
+    },
+    "docs/research-2/phase-1/experimental-design.md": {
+      "sha256": "ff90d28e3404bb470377feda14fe4ca261be107622ec8c42574cc9db0d2637ff",
+      "bytes": 6493
+    },
+    "docs/research-2/phase-1/implementation-roadmap.md": {
+      "sha256": "4a78146b606e1633f7c4f81d5de15220041d1c76aae4ebd5b5ae53e8cf71cddf",
+      "bytes": 4989
+    },
+    "docs/research-2/phase-1/mathematical-framework.md": {
+      "sha256": "1c6016d307f74218968c4ae684cd6a4935979dabdd935b97dca370c5553b10b0",
+      "bytes": 5908
+    },
+    "docs/research-2/phase-1/problem-formulation.md": {
+      "sha256": "7500ff5e6fe4c467d2a440a19e954b9f79975c6f9980df2f7fb0c12ec010225c",
+      "bytes": 4319
+    },
+    "docs/research-2/phase-1/proposed-algorithm.md": {
+      "sha256": "02622c652394976c0781d89d65b1823a032640d99a3a1b94f43e7a39e2606516",
+      "bytes": 6701
+    },
+    "docs/research-2/phase-1/research-questions-and-hypotheses.md": {
+      "sha256": "7df3aff9f5ae09f0f3f3fe216d0a714476fed352359ea0f0a40f525651c0efbb",
+      "bytes": 4182
+    }
+  }
+}

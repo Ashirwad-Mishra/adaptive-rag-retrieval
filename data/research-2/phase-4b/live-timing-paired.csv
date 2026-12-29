@@ -1,0 +1,17 @@
+action,contrast,metric,papers,difference,lo,hi
+S,reuse minus original,retrieval_ms,12,0.0146625,0.0016746875000000006,0.028601145833333327
+S,reuse minus original,wall_ms,12,0.07112083333333333,-0.016453020833333335,0.1695580208333333
+S,reuse minus original,retrieval_cpu_ms,12,1.953125,0.0,3.90625
+S,reuse minus original,starts,12,0.0,0.0,0.0
+E,reuse minus original,retrieval_ms,12,-0.10976249999999999,-0.14335520833333337,-0.08037854166666668
+E,reuse minus original,wall_ms,12,-0.2360375,-1.3357210416666665,0.7779807291666659
+E,reuse minus original,retrieval_cpu_ms,12,-1.953125,-5.859375,0.0
+E,reuse minus original,starts,12,-1.0,-1.0,-1.0
+C,reuse minus original,retrieval_ms,12,0.10991249999999997,-0.4753777083333333,0.7107640624999999
+C,reuse minus original,wall_ms,12,0.2781125,-0.4970982291666667,1.0287378124999997
+C,reuse minus original,retrieval_cpu_ms,12,1.3020833333333333,-6.510416666666667,9.114583333333334
+C,reuse minus original,starts,12,0.0,0.0,0.0
+H,reuse minus original,retrieval_ms,12,-0.4361874999999999,-1.3263782291666666,0.36944499999999975
+H,reuse minus original,wall_ms,12,-0.5445208333333332,-1.6487348958333334,0.46505562499999986
+H,reuse minus original,retrieval_cpu_ms,12,3.2552083333333335,-4.557291666666667,10.432942708333243
+H,reuse minus original,starts,12,-1.0,-1.0,-1.0

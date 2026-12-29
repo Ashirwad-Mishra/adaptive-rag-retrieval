@@ -1,0 +1,15 @@
+{
+  "seconds": 15.664210500021,
+  "peak_working_set_bytes": 159092736,
+  "rows": 48,
+  "plan": {
+    "partition": "dev",
+    "freeze": "15e50670db22a046051a5ecd31730ab820d7abaf3690b6bc6312e407cb0e4bf6",
+    "source": "cf95b787c3acd09c0c48a0ad167ff5b09a1c11c014075a0565323310a06f09b6",
+    "design": "54dc7d073c9583c02719a88404dc46e13c1667bb4eb4d81155bf29f259d379ac",
+    "cap": 640,
+    "tokenizer": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "packing": "ba1935c68764577beb0b32fe4e08e296ad83b5cc5ff654531c426efbadd25ddf",
+    "collector": "62b4f718a8e4d1b572d99e8157e2a0af65cf4c711e5aea4d1bf68707deac1a4c"
+  }
+}

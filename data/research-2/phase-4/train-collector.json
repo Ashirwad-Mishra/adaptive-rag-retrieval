@@ -1,0 +1,21 @@
+{
+  "rows": 144,
+  "seconds": 359.7316678999923,
+  "peak_working_set_bytes": 876077056,
+  "available_start_bytes": 3504504832,
+  "model_load_seconds": 3.464155399997253,
+  "initially_reused": 0,
+  "plan": {
+    "partition": "train",
+    "design": "deb6c253105abd2390967ec3eacb43e2d57529fb96a250f2753bd05f97217e12",
+    "code": "56da56cbe9e20d0cefdba65ffbc1a0c1dbdde64d8f59955cde6558898fd24b17",
+    "selection_proof": null,
+    "cut": [
+      8,
+      8010445433710003878,
+      "qasper:709a4993927187514701fe3cc491ac3030da1215"
+    ],
+    "count": 144,
+    "fingerprint": "30b88ae8d90bf9316188dbf6ac74c271d77838562279616606ed80ad46c159dc"
+  }
+}

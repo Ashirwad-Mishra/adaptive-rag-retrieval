@@ -1,0 +1,80 @@
+{
+  "package_sha256": {
+    "COMPRESSED_EXECUTION_CORRECTNESS.md": "12bc329515ce677d198d3bb76cdea901194e1a1564df31666b490c2993dd7238",
+    "CONSOLIDATED_CANDIDATE_DECISIONS.md": "e27ea4bd77ca1c7f8a3ec9378d042dab386d2ac2a8977a3764e38cd11b4c9928",
+    "COUNTEREXAMPLES.md": "22af007050e9955124db31b102b09879f5e07024be5f0b59fe4ce9ec2caa5d2d",
+    "FINAL_SUMMARY.md": "8ec00c78f1bbb74c34dd6b8782b57b413efc9325f6baae87b5e402eb4b957545",
+    "MATHEMATICAL_VERIFICATION.md": "74ab3b64ea0e2741c8f6cc07e4a8f689623280d0091fd4fd54fe863a0c30f29d",
+    "README.md": "d8088acad77ea006312460a4e9b284150a159140f455729680f5e7cd080f6ec4",
+    "verification-results.json": "1470343ef2c8c0052a0a161ed0af3b77ed5f431ad98bd983c5ed7068779886ec",
+    "verify_small.py": "15293ae36a53dbca0ec302914b080c47c072c59c155bc83dfbc2c112f9fa85db"
+  },
+  "prior_seals": {
+    "p4": {
+      "manifest_sha256": "ff8202ed298b3b601d6d7c579c7f6e49d457ab9a0d8a978eff0cd31b1bd732ec",
+      "entries": 22,
+      "differences": []
+    },
+    "p2": {
+      "manifest_sha256": "ad6524458e4df61d60c9d9a03c2d457568f600743521b14a0e020f934372baac",
+      "entries": 18,
+      "differences": []
+    },
+    "p1": {
+      "manifest_sha256": "44a73527503e51bfb897b90c10a42958f602c9a4fc63b93fc4c759c9be1a54fb",
+      "entries": 18,
+      "differences": []
+    }
+  },
+  "external_receipts": {
+    "claude_p5a": {
+      "manifest_sha256": "28f97f057bc8952d9d9dd0627a516b0f2cbe6e1fecdd809354586b45fec7f93b",
+      "entries": 53,
+      "differences": []
+    },
+    "claude_pre_p5a": {
+      "manifest_sha256": "dc2dedcb12c495730ba606a9cb626fe8ac74eb1c832b768fbb2af08a3f033630",
+      "entries": 295,
+      "differences": [
+        "Paper2-Patent-Direction/exploration-log.md"
+      ]
+    }
+  },
+  "direct_sources_sha256": {
+    "../Claude/phase-p5a-mathematical-mechanism-development/CODEX_VERIFICATION_PACKAGE.md": "d38d83b333119be4cd54115b601b3aaba171856cc06cbc721a4c960611d2cbb2",
+    "../gemini/phase-p5b4-final-consolidation/CODEX_VERIFICATION_PACKAGE.md": "da6507084b8803b15e1e3eab8bc1f77503627889fccbc5f9d57319f9ab76d995",
+    "../Claude/phase-p5a-mathematical-mechanism-development/track-C/private-and-distributed-certification.md": "13c187d3e9f7ebe39f6ccf1e331066dc5cc37cefdcdfa7d05b2c6fa818869139",
+    "../Claude/phase-p5a-mathematical-mechanism-development/track-B/composition-and-repair.md": "cd90849e7583756501f356d5de34204cb4dc5f2db87eeba966d99b385323bc2b",
+    "../Claude/phase-p5a-mathematical-mechanism-development/track-A/certificate-construction.md": "62afbd64775270204f27c3ef831a7ef5789869d3aa63da137edc04376b7b250b",
+    "../Claude/phase-p5a-mathematical-mechanism-development/prototypes/c1_bm25_lower_bound.py": "08aa9ba985f026140d492f7da7a1c111a772f36db037aab2575eac63c22103ea",
+    "../Claude/phase-p5a-mathematical-mechanism-development/prototypes/b2_safe_freeze.py": "66a76186bfc681a0dbae341bf06056a5f4e9216bb7e12714aa08469f8ee52e10",
+    "../gemini/phase-p5b3-nonlinear-certification-and-index-invention/prototypes/p5b3_exception_alternatives.cpp": "fb3e9af032b2a82f2a08396c620499385826200b173d68798ea1a36128ae2c31",
+    "../gemini/phase-p5b3-nonlinear-certification-and-index-invention/prototypes/p5b3_gnl1_seq_and_mechanisms.cpp": "6b4545c77637054e72e8b3ae61841d4a69dd329848bb3eacb1435f751db2f4f5",
+    "../gemini/phase-p5b2-adversarial-mechanism-development/prototypes/p5b2_track1_2_compressed_exc.cpp": "fee9dc80af2a445e8c7814929bc88c0b208146e8e787e5403dde1ae1e35ccd2a",
+    "../gemini/phase-p5b2-adversarial-mechanism-development/proofs/p5b2_numerical_obligations.smt2": "8c86cd4efa8946372e05b4b7f20f88e114120c9c1b15a5e6c0ad08c0b3b0a3cf",
+    "../gemini/compressed-execution-final-feasibility/proofs/m3_boundary_proof.smt2": "d5be6c3c3aaf102aa23326a6b040fdb1fd004048b9a16f19e2d63586a4c82017"
+  },
+  "solver": {
+    "PATH_z3": false,
+    "PATH_cvc5": false,
+    "system_python_modules": false,
+    "project_venv_modules": false,
+    "SMT_executions": 0
+  },
+  "boundaries": {
+    "git_status_short": [
+      "?? app/research2_benchmarks/",
+      "?? app/research2_controller/",
+      "?? app/research2_development/",
+      "?? app/research2_optimization/",
+      "?? data/research-2/",
+      "?? docs/patent-research/",
+      "?? docs/research-2/"
+    ],
+    "p3": "unverified",
+    "official_held_out_access": false,
+    "external_benchmark_runs": 0,
+    "independent_script_receipt_reproduced": true,
+    "local_links_checked": 29
+  }
+}

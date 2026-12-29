@@ -1,0 +1,21 @@
+{
+  "dev_calibration_rows_to_quarantine": 88,
+  "dev_complement_rows": 1817,
+  "dev_components": 278,
+  "eligible_train": 18115,
+  "peak_working_set_bytes": 155418624,
+  "reserve_components": 87,
+  "reserve_identity_hash": "0e23be721163462a050152792d0809a175733d499254b84174511359b95f3dae",
+  "reserve_rows": 600,
+  "reserved_largest_component": 99,
+  "residual_dev_calibration_paragraph_exposure": 44,
+  "train": {
+    "candidate_paragraph_exposure": 3769,
+    "candidate_title_exposure": 16413,
+    "purged_target_supervised_or_lineage": 1823,
+    "train_candidate_exposes_reserve_gold": 956,
+    "train_gold_in_reserve_candidates": 1422,
+    "train_target_or_hop_link": 888,
+    "train_total": 19938
+  }
+}

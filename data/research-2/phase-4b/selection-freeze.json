@@ -1,0 +1,12 @@
+{
+  "packer": "rank",
+  "allocation": "reservation-reuse",
+  "profile": {
+    "cap": 640,
+    "quota": 50,
+    "depth": 15
+  },
+  "packing_sha256": "d172aaf4bd5371e670cfa8360a92170909373db9750855c5d0614e8d479c2944",
+  "allocation_sha256": "5ef27375be494a3b8374e37bf7eec2a9c72065247a91a894c8f987e6bf249084",
+  "design_sha256": "54dc7d073c9583c02719a88404dc46e13c1667bb4eb4d81155bf29f259d379ac"
+}

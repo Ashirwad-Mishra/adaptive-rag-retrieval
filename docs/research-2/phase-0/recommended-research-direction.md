@@ -1,0 +1,12 @@
+# Recommended direction for discussion
+
+**Working title:** Budgeted Evidence Recovery under Workload Shift: Delayed-Feedback Retrieval Policies for RAG.
+
+Study a retrieval-stage controller that chooses when and how to add evidence after a common inexpensive initial search. It updates from delayed labels for the **chosen** action and stays within hard, countable work and context limits. Use QASPER first and replicate on MuSiQue-Ans. In the minimum paper, evaluate the quality of supplied evidence and retrieval costs. The architecture can serve RAG without needing answer generation, a semantic judge, paid APIs or new human annotation in the core experiment.
+
+The substantive contribution would be a measurement and policy-design result: **when can an adapting retrieval controller recover complete annotated evidence under delayed selected-action feedback and shifting workloads, beyond a frozen cost-aware rule at the same resource limits?** The differentiating unit is a complementary/deeper retrieval decision on fixed lightweight backends. Feedback is annotation-derived evidence recovery and arrives only under a predeclared observation schedule. The label is neither answer correctness nor live user feedback.
+
+Closest precedent is [ParetoBandit](https://arxiv.org/html/2604.00136) for online budget pacing and drift, [PACE](https://arxiv.org/html/2608.25115) for pressure-adaptive evidence allocation, [SAGE](https://arxiv.org/html/2608.08237) for learned dynamic retrieval budgets, [MBA-RAG](https://aclanthology.org/2025.coling-main.218/) for cost-aware bandit retrieval workflows, and [S2G-RAG](https://aclanthology.org/2026.acl-long.1185/) for separate iterative evidence judging. The component algorithms already have precedents. Paper 2 must show the effect of feedback, delay and enforcement separately. A simple forgetting policy beside a strong static feedback-free controller is enough to ask that question. A new algorithmic regret theorem is outside scope.
+
+**Decision for discussion:** approve the delayed-feedback evidence recovery question and the two public benchmarks as the core, or choose the fixed-policy evaluation-only fallback. The latter is appropriate if the benchmark mapping fails, few complete groups can be recovered, labelled groups are too sparse, or adaptive policies add no practical value. Do not revive the old held-out cohort or use its artifacts as tuning data.
+

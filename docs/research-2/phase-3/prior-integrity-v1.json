@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-28T16:51:52.067834+00:00",
+  "paper1_research": 625,
+  "paper1_manuscript": 125,
+  "historical": {
+    "research": {
+      "raw_match": 346,
+      "matches_after_CRLF_to_LF": 273,
+      "unexplained_mismatch": 6
+    },
+    "manuscript": {
+      "unexplained_mismatch": 22,
+      "raw_match": 83,
+      "matches_after_CRLF_to_LF": 20
+    }
+  },
+  "phase01": 18,
+  "phase2": 27,
+  "prior_failures": [],
+  "phase2_inventory_sha256": "a0c6d49610be029630df4c23cfb6ec1188d9b9214867a292f625c3c1648bc3b5",
+  "commit": "09b7e9c6c664099e4d49a3468fa47ee8734eb8d0",
+  "git_status": [
+    "?? app/research2_benchmarks/",
+    "?? app/research2_controller/",
+    "?? data/research-2/",
+    "?? docs/research-2/"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "archive_members": {
+    "musique_data_v1.0.zip": {
+      "data/": 0,
+      "data/.DS_Store": 6148,
+      "data/dev_test_singlehop_questions_v1.0.json": 915921,
+      "data/musique_ans_v1.0_dev.jsonl": 30439728,
+      "data/musique_ans_v1.0_test.jsonl": 28366572,
+      "data/musique_ans_v1.0_train.jsonl": 241046755,
+      "data/musique_full_v1.0_dev.jsonl": 59422562,
+      "data/musique_full_v1.0_test.jsonl": 55558292,
+      "data/musique_full_v1.0_train.jsonl": 476696984
+    },
+    "qasper-test-and-evaluator-v0.3.tgz": {
+      "README-test.md": 916,
+      "qasper-test-v0.3.json": 18078957,
+      "qasper_evaluator.py": 6345
+    },
+    "qasper-train-dev-v0.3.tgz": {
+      "README.md": 4099,
+      "qasper-dev-v0.3.json": 11398686,
+      "qasper-train-v0.3.json": 31969387
+    }
+  },
+  "disk_free_bytes": 6092419072,
+  "mapping_exception_rows": {
+    "dev": 318,
+    "test": 582,
+    "train": 491
+  },
+  "musique_source_lineage": {
+    "author_dev_or_test_seed_ids": 6371,
+    "dev": {
+      "normalized_hop_text_matches": 1444,
+      "rows_with_normalized_hop_text_match": 1312
+    },
+    "id_join": "Official decomposition IDs do not expose the same namespaced source IDs as the author seed list.",
+    "source_counts": {
+      "mlqaen": 128,
+      "natural_questions": 1202,
+      "squad2": 1122,
+      "trex": 2944,
+      "zerore": 975
+    },
+    "train": {
+      "normalized_hop_text_matches": 0,
+      "rows_with_normalized_hop_text_match": 0
+    }
+  },
+  "release_bytes": 286750495,
+  "verification_peak_working_set_bytes": 108294144
+}

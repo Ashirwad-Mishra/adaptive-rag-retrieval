@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="395" viewBox="0 0 790 395" role="img">
+<title>QASPER training budget sensitivity</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#132738">
+<text x="22" y="33" font-size="22" font-weight="bold">QASPER training budget sensitivity</text>
+<text x="23" y="54" font-size="12" fill="#465969">Matched frozen controller across two paper folds, five workloads and three seeds</text>
+<line x1="75" x2="735" y1="328.00" y2="328.00" stroke="#d9e3e9"/>
+<text text-anchor="end" x="66" y="332.00" font-size="11">0.00</text>
+<text text-anchor="middle" x="75.00" y="345" font-size="11">279.52</text>
+<line x1="75" x2="735" y1="266.50" y2="266.50" stroke="#d9e3e9"/>
+<text text-anchor="end" x="66" y="270.50" font-size="11">0.12</text>
+<text text-anchor="middle" x="240.00" y="345" font-size="11">368.03</text>
+<line x1="75" x2="735" y1="205.00" y2="205.00" stroke="#d9e3e9"/>
+<text text-anchor="end" x="66" y="209.00" font-size="11">0.25</text>
+<text text-anchor="middle" x="405.00" y="345" font-size="11">456.55</text>
+<line x1="75" x2="735" y1="143.50" y2="143.50" stroke="#d9e3e9"/>
+<text text-anchor="end" x="66" y="147.50" font-size="11">0.38</text>
+<text text-anchor="middle" x="570.00" y="345" font-size="11">545.06</text>
+<line x1="75" x2="735" y1="82.00" y2="82.00" stroke="#d9e3e9"/>
+<text text-anchor="end" x="66" y="86.00" font-size="11">0.50</text>
+<text text-anchor="middle" x="735.00" y="345" font-size="11">633.57</text>
+<path d="M75 82 V328 H735" fill="none" stroke="#203746"/>
+<text x="405.0" y="366" text-anchor="middle" font-size="12">Mean packed evidence tokens</text>
+<text x="18" y="205.0" transform="rotate(-90 18 205.0)" text-anchor="middle" font-size="12">Complete packed-evidence coverage</text>
+<circle cx="169.29" cy="256.85" r="4.4" fill="#155e75"/>
+<text x="176.29" y="249.85" text-anchor="start" font-size="10" fill="#155e75">384-q25</text>
+<circle cx="179.45" cy="254.63" r="4.4" fill="#b45309"/>
+<text x="186.45" y="238.63" text-anchor="start" font-size="10" fill="#b45309">384-q50</text>
+<circle cx="389.78" cy="204.89" r="4.4" fill="#6049a6"/>
+<text x="396.78" y="197.89" text-anchor="start" font-size="10" fill="#6049a6">512-q25</text>
+<circle cx="396.61" cy="200.01" r="4.4" fill="#167346"/>
+<text x="403.61" y="184.01" text-anchor="start" font-size="10" fill="#167346">512-q50</text>
+<circle cx="404.40" cy="200.90" r="4.4" fill="#9f2942"/>
+<text x="411.40" y="193.90" text-anchor="start" font-size="10" fill="#9f2942">512-q75</text>
+<circle cx="627.17" cy="194.38" r="4.4" fill="#324e83"/>
+<text x="634.17" y="178.38" text-anchor="start" font-size="10" fill="#324e83">640-q50</text>
+<circle cx="640.71" cy="192.81" r="4.4" fill="#884174"/>
+<text x="647.71" y="185.81" text-anchor="start" font-size="10" fill="#884174">640-q75</text>
+</g></svg>

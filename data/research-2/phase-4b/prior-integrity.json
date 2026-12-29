@@ -1,0 +1,22 @@
+{
+  "paper1_entries": 750,
+  "phase0_1_files": 18,
+  "inventories": {
+    "phase2": {
+      "items": 27,
+      "sha256": "a0c6d49610be029630df4c23cfb6ec1188d9b9214867a292f625c3c1648bc3b5"
+    },
+    "phase3": {
+      "items": 73,
+      "sha256": "eb58aec2daddd9b1c7925809a72c5ed223b3a28aa515edb6c5e4cd3d58a1c32e"
+    },
+    "phase4": {
+      "items": 35,
+      "sha256": "346c15c22ea09f73ed336e460f4c62b25492d9c97b11da3ffcc8ece1fece4cdf"
+    },
+    "patent-p0": {
+      "items": 11,
+      "sha256": "3c21bf8fd5e9250c88d101f7b7afc9c6d909a260746124590a7aec3dd94b4f6a"
+    }
+  }
+}

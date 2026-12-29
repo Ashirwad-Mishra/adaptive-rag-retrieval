@@ -1,0 +1,203 @@
+{
+  "available_ram_after_bytes": 3872690176,
+  "available_ram_before_bytes": 4378230784,
+  "checks": [
+    {
+      "action": "S",
+      "backend_starts": 1,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 5,
+      "scope": "qasper-document",
+      "supplied_candidate_count": 57
+    },
+    {
+      "action": "E",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 20,
+      "scope": "qasper-document",
+      "supplied_candidate_count": 57
+    },
+    {
+      "action": "C",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 15,
+      "scope": "qasper-document",
+      "supplied_candidate_count": 57
+    },
+    {
+      "action": "H",
+      "backend_starts": 3,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 25,
+      "scope": "qasper-document",
+      "supplied_candidate_count": 57
+    },
+    {
+      "action": "S",
+      "backend_starts": 1,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 5,
+      "scope": "qasper-corpus",
+      "supplied_candidate_count": 135
+    },
+    {
+      "action": "E",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 20,
+      "scope": "qasper-corpus",
+      "supplied_candidate_count": 135
+    },
+    {
+      "action": "C",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 15,
+      "scope": "qasper-corpus",
+      "supplied_candidate_count": 135
+    },
+    {
+      "action": "H",
+      "backend_starts": 3,
+      "coverage_defined": true,
+      "packed_tokens": 495,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "qasper:753990d0b621d390ed58f20c4d9e4f065f0dc672",
+      "returned_rows": 25,
+      "scope": "qasper-corpus",
+      "supplied_candidate_count": 135
+    },
+    {
+      "action": "S",
+      "backend_starts": 1,
+      "coverage_defined": true,
+      "packed_tokens": 388,
+      "packed_units": 4,
+      "partition": "train",
+      "question_id": "musique-ans:2hop__482757_12019",
+      "returned_rows": 5,
+      "scope": "musique-supplied",
+      "supplied_candidate_count": 20
+    },
+    {
+      "action": "E",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 453,
+      "packed_units": 5,
+      "partition": "train",
+      "question_id": "musique-ans:2hop__482757_12019",
+      "returned_rows": 20,
+      "scope": "musique-supplied",
+      "supplied_candidate_count": 20
+    },
+    {
+      "action": "C",
+      "backend_starts": 2,
+      "coverage_defined": true,
+      "packed_tokens": 511,
+      "packed_units": 6,
+      "partition": "train",
+      "question_id": "musique-ans:2hop__482757_12019",
+      "returned_rows": 15,
+      "scope": "musique-supplied",
+      "supplied_candidate_count": 20
+    },
+    {
+      "action": "H",
+      "backend_starts": 3,
+      "coverage_defined": true,
+      "packed_tokens": 511,
+      "packed_units": 6,
+      "partition": "train",
+      "question_id": "musique-ans:2hop__482757_12019",
+      "returned_rows": 25,
+      "scope": "musique-supplied",
+      "supplied_candidate_count": 20
+    }
+  ],
+  "dependencies": {
+    "chromadb": "1.5.9",
+    "langchain-core": "1.5.6",
+    "rank-bm25": "0.2.2"
+  },
+  "elapsed_s": 36.07506209998974,
+  "final_rss_bytes": 533471232,
+  "load_seconds": 9.6656533999776,
+  "model": {
+    "batch_size": 32,
+    "dependencies": {
+      "langchain-huggingface": "1.2.2",
+      "numpy": "2.5.2",
+      "safetensors": "0.8.0",
+      "sentence-transformers": "6.0.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.13.0",
+      "transformers": "5.15.0"
+    },
+    "device": "cpu",
+    "dimension": 384,
+    "embedding_input_transform": "replace line-feed characters with spaces",
+    "encode_normalize_embeddings": false,
+    "max_sequence_tokens_including_special_tokens": 256,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_modules": [
+      "Transformer",
+      "Pooling",
+      "Normalize"
+    ],
+    "model_normalize_module": true,
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "parameter_dtype": "torch.float32",
+    "precision": "float32",
+    "revision_resolution": "loaded directly by locally cached snapshot directory",
+    "snapshot_artifact_sha256": {
+      "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "torch_interop_threads": 8,
+    "torch_threads": 2
+  },
+  "peak_working_set_bytes": 737722368,
+  "physical_ram_bytes": 16866881536,
+  "python": "3.12.10"
+}

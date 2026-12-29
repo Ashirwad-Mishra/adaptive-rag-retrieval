@@ -1,0 +1,11 @@
+# Reproducibility and integrity
+
+Phase 4 preserved the existing Adaptive RAG repo artifacts. The Paper 1 check covers 625 research entries and 125 manuscript entries against their previously observed baseline hashes. It preserves the unresolved historical differences. The 18 Phase 0–1 files and all sealed Phase 2 and Phase 3 entries verified. No tracked repository files were edited or staged. Phase 4 used new development source, documentation and data paths.
+
+- QASPER data collection completed 144 train and 48 official dev papers. Peak process working set was 0.82 GiB for training collection and 0.75 GiB for dev. Wall-clock collection took 359.73 s and 118.97 s respectively on this host with the existing cached MiniLM snapshot and two OpenMP threads. These times include load, per-paper index construction, retrieval and token accounting, plus training-only matched checks.
+- Training replay completed 1,140 cells and 54,720 decisions in 31.01 s at 0.15 GiB peak. The bounded dev replay completed 120 cells and 5,760 decisions in 2.98 s at 0.13 GiB peak. Zero virtual resource violations were observed. Replay runtime includes the offline oracle and journaling and is not serving latency.
+- Twenty-six isolated tests passed, comprising five Phase 4 tests and 21 sealed Phase 2–3 tests. Six training papers provided 42 independently dispatched live replay matches. The prior source and seals, cohort separation, hash-bound training freeze, checkpoint plans, packed-token caps, scenario result counts, replay configuration hashes and SVG parseability were verified.
+- The first orchestration wrapper passed a malformed PowerShell argument and exited before any experiment executed under it. The explicit sequential command then completed the authorized phases. The pre-existing MiniLM wrapper emitted a deprecation warning. No dependencies or models were installed.
+- No official QASPER test question was opened, embedded, retrieved or scored. Existing archived input binaries were hash-checked as opaque bytes as part of prior-inventory verification. No external inference or payments occurred. Expenditure was ₹0.
+
+[Preservation and execution receipt](integrity-verification.json) · [Output SHA-256 inventory](SHA256SUMS-v1.txt) · [Reproduction instructions](observation-and-reproduction-protocol.md)
